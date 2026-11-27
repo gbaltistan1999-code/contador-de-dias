@@ -56,8 +56,12 @@ export function BetweenDates({
   const [optionsOpen, setOptionsOpen] = useState(variant === "uteis");
   const resultRef = useRef<HTMLDivElement>(null);
 
-  const start = startInput ?? params.get("inicio") ?? toISO(today);
-  const end = endInput ?? params.get("fim") ?? toISO(today + 30);
+  // Campos começam vazios: o visitante informa as duas datas (links compartilhados ainda preenchem pela URL).
+  const [showEmptyErrors, setShowEmptyErrors] = useState(false);
+  const start = startInput ?? params.get("inicio") ?? "";
+  const end = endInput ?? params.get("fim") ?? "";
+  const fieldError = (check: ReturnType<typeof validateDate>) =>
+    check.ok || (check.empty && !showEmptyErrors) ? null : check.error;
   const inclusive = inclusiveInput ?? params.get("inclusivo") === "1";
   const pf = pfInput ?? params.get("pf") === "1";
   const workweek: Workweek = workweekInput ?? (params.get("semana") === "seg-sab" ? "seg-sab" : "seg-sex");
@@ -129,6 +133,7 @@ export function BetweenDates({
       <InputCard
         title="Datas de entrada"
         onClear={() => {
+          setShowEmptyErrors(false);
           setStartInput("");
           setEndInput("");
         }}
@@ -139,14 +144,14 @@ export function BetweenDates({
             value={start}
             onChange={setStartInput}
             onToday={() => setStartInput(toISO(today))}
-            error={startCheck.ok ? null : startCheck.error}
+            error={fieldError(startCheck)}
           />
           <DateField
             label="Data final"
             value={end}
             onChange={setEndInput}
             onToday={() => setEndInput(toISO(today))}
-            error={endCheck.ok ? null : endCheck.error}
+            error={fieldError(endCheck)}
           />
         </div>
 
@@ -187,7 +192,7 @@ export function BetweenDates({
           )}
         </div>
 
-        <ShowResultButton target={resultRef} />
+        <ShowResultButton target={resultRef} onClick={() => setShowEmptyErrors(true)} />
       </InputCard>
 
       <ResultCard

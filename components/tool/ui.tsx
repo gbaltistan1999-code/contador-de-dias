@@ -234,11 +234,12 @@ export function Notice({ tone = "amber", children }: { tone?: "amber" | "info"; 
   );
 }
 
-export function ShowResultButton({ target }: { target: RefObject<HTMLDivElement | null> }) {
+export function ShowResultButton({ target, onClick }: { target: RefObject<HTMLDivElement | null>; onClick?: () => void }) {
   return (
     <button
       type="button"
       onClick={() => {
+        onClick?.();
         const el = target.current;
         if (!el) return;
         const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;

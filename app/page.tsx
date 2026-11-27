@@ -57,7 +57,7 @@ export default function HomePage() {
             },
             {
               title: "Informe as datas",
-              text: "A data inicial já vem com o dia de hoje. Digite ou escolha a data final no calendário — o botão “Hoje” preenche a data atual.",
+              text: "Digite ou escolha no calendário a data inicial e a data final. Se uma delas for hoje, basta tocar no botão “Hoje” ao lado do campo.",
             },
             {
               title: "Ajuste as opções",
@@ -91,7 +91,7 @@ export default function HomePage() {
               Isso equivale a <strong>1.444 semanas e 5 dias</strong>, ou <strong>27 anos, 8 meses e 6 dias</strong>.
             </IconItem>
             <IconItem icon={Info}>
-              Para fazer a sua conta, coloque a data de nascimento como data inicial e deixe a data final como hoje.
+              Para fazer a sua conta, coloque a data de nascimento como data inicial e toque em “Hoje” na data final.
             </IconItem>
           </ul>
         </Split>
