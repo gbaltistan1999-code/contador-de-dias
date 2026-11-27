@@ -17,6 +17,7 @@ export const metadata: Metadata = {
   description: siteConfig.description,
   applicationName: siteConfig.name,
   formatDetection: { telephone: false, date: false, address: false, email: false },
+  verification: siteConfig.googleSiteVerification ? { google: siteConfig.googleSiteVerification } : undefined,
 };
 
 export const viewport: Viewport = {

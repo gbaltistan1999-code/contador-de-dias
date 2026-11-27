@@ -26,6 +26,9 @@ export const siteConfig = {
     "calculadora de datas",
   ],
 
+  /** Código de verificação do Google Search Console (meta google-site-verification). */
+  googleSiteVerification: "3euyemrhoIMAzN9d_0efHdgp5lWW2_6gZszUTRa9bfQ",
+
   /** E-mail de contato. Enquanto estiver vazio, o site mostra "e-mail em breve". Nunca invente um endereço. */
   contactEmail: "",
 
