@@ -1,0 +1,402 @@
+"use client";
+
+import { forwardRef, useId, useRef, useState, type ReactNode, type RefObject } from "react";
+import { usePathname } from "next/navigation";
+import { AlertTriangle, ArrowRight, CalendarDays, Check, Copy, Info, Link2, MessageCircle } from "lucide-react";
+import { buildToolUrl, whatsappUrl, withSlash } from "@/lib/links";
+import { siteConfig } from "@/lib/site-config";
+
+/* ---------- Cartão de entrada ---------- */
+
+export function InputCard({ title, onClear, children }: { title: string; onClear?: () => void; children: ReactNode }) {
+  return (
+    <div className="rounded-2xl bg-white p-4 shadow-soft sm:p-6">
+      <div className="mb-4 flex items-center justify-between gap-3">
+        <h2 className="flex items-center gap-2 font-display text-lg font-bold text-brand-dark">
+          <Info className="h-5 w-5 text-accent" aria-hidden="true" />
+          {title}
+        </h2>
+        {onClear && (
+          <button
+            type="button"
+            onClick={onClear}
+            className="min-h-11 rounded-lg px-2 text-sm font-semibold text-accent-strong underline-offset-4 hover:underline"
+          >
+            Limpar
+          </button>
+        )}
+      </div>
+      <div className="space-y-4">{children}</div>
+    </div>
+  );
+}
+
+export const labelClass = "mb-1.5 block text-xs font-semibold uppercase tracking-wider text-muted";
+export const inputClass =
+  "h-12 w-full min-w-0 rounded-xl border border-line bg-field px-3 text-base text-ink outline-none transition focus:border-accent focus:bg-white focus:ring-2 focus:ring-accent/25 aria-[invalid=true]:border-red-600";
+
+export function FieldError({ id, message }: { id: string; message?: string | null }) {
+  if (!message) return null;
+  return (
+    <p id={id} className="mt-1.5 text-sm font-medium text-red-700">
+      {message}
+    </p>
+  );
+}
+
+export function DateField({
+  label,
+  value,
+  onChange,
+  onToday,
+  error,
+  hint,
+}: {
+  label: string;
+  value: string;
+  onChange: (value: string) => void;
+  onToday?: () => void;
+  error?: string | null;
+  hint?: string;
+}) {
+  const id = useId();
+  const errorId = `${id}-erro`;
+  return (
+    <div>
+      <label htmlFor={id} className={labelClass}>
+        {label}
+      </label>
+      <div className="flex gap-2">
+        <input
+          id={id}
+          type="date"
+          min="1000-01-01"
+          max="9999-12-31"
+          value={value}
+          onChange={(e) => onChange(e.target.value)}
+          aria-invalid={error ? true : undefined}
+          aria-describedby={error ? errorId : undefined}
+          className={inputClass}
+        />
+        {onToday && (
+          <button
+            type="button"
+            onClick={onToday}
+            className="h-12 shrink-0 rounded-xl border border-line bg-white px-3 text-sm font-semibold text-accent-strong hover:border-accent"
+          >
+            Hoje
+          </button>
+        )}
+      </div>
+      {hint && !error && <p className="mt-1.5 text-xs text-muted">{hint}</p>}
+      <FieldError id={errorId} message={error} />
+    </div>
+  );
+}
+
+export function Switch({
+  label,
+  description,
+  checked,
+  onChange,
+}: {
+  label: string;
+  description?: string;
+  checked: boolean;
+  onChange: (value: boolean) => void;
+}) {
+  const id = useId();
+  return (
+    <div className="flex items-start gap-3">
+      <button
+        id={id}
+        type="button"
+        role="switch"
+        aria-checked={checked}
+        aria-describedby={description ? `${id}-d` : undefined}
+        onClick={() => onChange(!checked)}
+        className={`relative mt-0.5 inline-flex h-7 w-12 shrink-0 items-center rounded-full transition-colors ${
+          checked ? "bg-accent" : "bg-line-strong"
+        }`}
+      >
+        <span className="sr-only">{label}</span>
+        <span
+          aria-hidden="true"
+          className={`inline-block h-5 w-5 rounded-full bg-white shadow transition-transform ${
+            checked ? "translate-x-6" : "translate-x-1"
+          }`}
+        />
+      </button>
+      <div className="min-w-0">
+        <label htmlFor={id} className="cursor-pointer text-[15px] font-semibold text-ink">
+          {label}
+        </label>
+        {description && (
+          <p id={`${id}-d`} className="mt-0.5 text-sm leading-snug text-muted">
+            {description}
+          </p>
+        )}
+      </div>
+    </div>
+  );
+}
+
+export function Segmented<T extends string>({
+  label,
+  value,
+  options,
+  onChange,
+}: {
+  label: string;
+  value: T;
+  options: { value: T; label: string }[];
+  onChange: (value: T) => void;
+}) {
+  const id = useId();
+  return (
+    <div role="radiogroup" aria-labelledby={id}>
+      <span id={id} className={labelClass}>
+        {label}
+      </span>
+      <div className="grid gap-1 rounded-xl bg-field p-1" style={{ gridTemplateColumns: `repeat(${options.length}, minmax(0, 1fr))` }}>
+        {options.map((option) => {
+          const active = option.value === value;
+          return (
+            <button
+              key={option.value}
+              type="button"
+              role="radio"
+              aria-checked={active}
+              onClick={() => onChange(option.value)}
+              className={`min-h-11 rounded-lg px-2 text-sm font-semibold transition ${
+                active ? "bg-white text-accent-strong shadow-soft" : "text-ink-soft hover:text-ink"
+              }`}
+            >
+              {option.label}
+            </button>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+
+export function Pills<T extends string>({
+  label,
+  options,
+  value,
+  onSelect,
+}: {
+  label: string;
+  options: { value: T; label: string }[];
+  value: T | null;
+  onSelect: (value: T) => void;
+}) {
+  return (
+    <div>
+      <p className={labelClass}>{label}</p>
+      <div className="flex flex-wrap gap-2">
+        {options.map((option) => {
+          const active = option.value === value;
+          return (
+            <button
+              key={option.value}
+              type="button"
+              aria-pressed={active}
+              onClick={() => onSelect(option.value)}
+              className={`min-h-11 rounded-full border px-4 text-sm font-semibold transition ${
+                active ? "border-accent bg-accent text-white" : "border-line bg-white text-ink-soft hover:border-accent hover:text-accent-strong"
+              }`}
+            >
+              {option.label}
+            </button>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+
+export function Notice({ tone = "amber", children }: { tone?: "amber" | "info"; children: ReactNode }) {
+  return (
+    <div
+      className={`flex gap-2.5 rounded-xl p-3 text-sm leading-snug ${
+        tone === "amber" ? "bg-amber-soft text-ink" : "bg-accent-soft text-ink"
+      }`}
+    >
+      {tone === "amber" ? (
+        <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-[#8a6100]" aria-hidden="true" />
+      ) : (
+        <Info className="mt-0.5 h-4 w-4 shrink-0 text-accent" aria-hidden="true" />
+      )}
+      <div className="min-w-0">{children}</div>
+    </div>
+  );
+}
+
+export function ShowResultButton({ target }: { target: RefObject<HTMLDivElement | null> }) {
+  return (
+    <button
+      type="button"
+      onClick={() => {
+        const el = target.current;
+        if (!el) return;
+        const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        el.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+        el.focus({ preventScroll: true });
+      }}
+      className="flex h-14 w-full items-center justify-center gap-2 rounded-xl bg-accent font-display text-lg font-bold text-white shadow-glow transition hover:bg-accent-strong"
+    >
+      <ArrowRight className="h-5 w-5" aria-hidden="true" />
+      Mostrar resultado
+    </button>
+  );
+}
+
+/* ---------- Cartão de resultado ---------- */
+
+type CopyStatus = { kind: "ok" | "erro"; text: string } | null;
+
+async function copyText(text: string): Promise<boolean> {
+  try {
+    if (!navigator.clipboard?.writeText) return false;
+    await navigator.clipboard.writeText(text);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+export function ResultActions({ summary, params }: { summary: string | null; params: Record<string, string | undefined> }) {
+  const pathname = withSlash(usePathname() || "/");
+  const [status, setStatus] = useState<CopyStatus>(null);
+  const timer = useRef<number | undefined>(undefined);
+
+  const show = (next: CopyStatus) => {
+    setStatus(next);
+    window.clearTimeout(timer.current);
+    timer.current = window.setTimeout(() => setStatus(null), 3000);
+  };
+
+  const shareLink = buildToolUrl(siteConfig.url, pathname, params);
+  const disabled = !summary;
+  const btn =
+    "inline-flex min-h-11 items-center gap-1.5 rounded-lg border border-line bg-white px-2.5 text-[13px] font-semibold transition hover:border-accent disabled:cursor-not-allowed disabled:opacity-50";
+
+  return (
+    <div className="flex flex-col items-start gap-1 @lg:items-end">
+      <div className="flex flex-wrap gap-1.5 @lg:justify-end">
+        {disabled ? (
+          <span className={`${btn} text-whatsapp opacity-50`} aria-disabled="true">
+            <MessageCircle className="h-4 w-4" aria-hidden="true" />
+            WhatsApp
+          </span>
+        ) : (
+          <a
+            href={whatsappUrl(`${summary}\n${shareLink}`)}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={`${btn} text-whatsapp`}
+          >
+            <MessageCircle className="h-4 w-4" aria-hidden="true" />
+            WhatsApp
+            <span className="sr-only">(abre em nova aba)</span>
+          </a>
+        )}
+        <button
+          type="button"
+          disabled={disabled}
+          className={`${btn} text-ink-soft`}
+          onClick={async () => {
+            const url = buildToolUrl(window.location.origin, window.location.pathname, params);
+            show((await copyText(url)) ? { kind: "ok", text: "Link copiado!" } : { kind: "erro", text: "Não foi possível copiar o link. Copie pela barra de endereço." });
+          }}
+        >
+          <Link2 className="h-4 w-4" aria-hidden="true" />
+          Copiar link
+        </button>
+        <button
+          type="button"
+          disabled={disabled}
+          className={`${btn} text-ink-soft`}
+          onClick={async () => {
+            if (!summary) return;
+            show((await copyText(summary)) ? { kind: "ok", text: "Resultado copiado!" } : { kind: "erro", text: "Não foi possível copiar. Selecione o texto e copie manualmente." });
+          }}
+        >
+          <Copy className="h-4 w-4" aria-hidden="true" />
+          Copiar resultado
+        </button>
+      </div>
+      <p role="status" aria-live="polite" className={`min-h-5 text-xs font-semibold ${status?.kind === "erro" ? "text-red-700" : "text-accent-strong"}`}>
+        {status && (
+          <span className="inline-flex items-center gap-1">
+            {status.kind === "ok" && <Check className="h-3.5 w-3.5" aria-hidden="true" />}
+            {status.text}
+          </span>
+        )}
+      </p>
+    </div>
+  );
+}
+
+export const ResultCard = forwardRef<
+  HTMLDivElement,
+  { actions?: ReactNode; srSummary: string; children: ReactNode; title?: string }
+>(function ResultCard({ actions, srSummary, children, title = "Resultado" }, ref) {
+  return (
+    <div ref={ref} tabIndex={-1} className="@container overflow-hidden rounded-2xl bg-white shadow-soft outline-none focus-visible:ring-2 focus-visible:ring-accent">
+      <div className="flex flex-col gap-2 border-b border-line bg-field px-4 py-3 @lg:flex-row @lg:items-start @lg:justify-between sm:px-6">
+        <h2 className="pt-2 font-display text-lg font-bold text-brand-dark">{title}</h2>
+        {actions}
+      </div>
+      <p className="sr-only" aria-live="polite">
+        {srSummary}
+      </p>
+      <div className="p-4 sm:p-6">{children}</div>
+    </div>
+  );
+});
+
+export function Highlight({ label, value, sub }: { label: string; value: string; sub?: ReactNode }) {
+  return (
+    <div className="rounded-2xl bg-accent-soft p-5 text-center sm:p-6">
+      <p className="text-xs font-semibold uppercase tracking-wider text-accent-strong">{label}</p>
+      <p className="mt-1 break-words font-display text-4xl font-extrabold leading-tight text-brand-dark sm:text-5xl">{value}</p>
+      {sub && <div className="mt-1.5 text-[15px] text-ink-soft">{sub}</div>}
+    </div>
+  );
+}
+
+export function Rows({ rows }: { rows: { label: string; value: ReactNode }[] }) {
+  return (
+    <dl className="mt-4 overflow-hidden rounded-xl border border-line">
+      {rows.map((row, i) => (
+        <div
+          key={row.label}
+          className={`flex flex-col gap-0.5 px-4 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4 ${i % 2 ? "bg-field" : "bg-white"}`}
+        >
+          <dt className="text-sm text-muted">{row.label}</dt>
+          <dd className="text-[15px] font-semibold text-ink sm:text-right">{row.value}</dd>
+        </div>
+      ))}
+    </dl>
+  );
+}
+
+export function EmptyState({ message }: { message: string }) {
+  return (
+    <div className="flex flex-col items-center gap-3 py-10 text-center text-muted">
+      <CalendarDays className="h-12 w-12 text-line-strong" aria-hidden="true" />
+      <p className="max-w-xs text-[15px]">{message}</p>
+    </div>
+  );
+}
+
+export function PrivacyLine() {
+  return (
+    <p className="mt-3 px-1 text-center text-sm text-muted">
+      Os cálculos são feitos no seu navegador. Nenhuma data é enviada ou armazenada. Não é preciso cadastro.
+    </p>
+  );
+}

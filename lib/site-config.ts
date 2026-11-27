@@ -1,0 +1,49 @@
+/**
+ * Configuração central do site. Altere aqui o domínio, o e-mail de contato e
+ * os serviços opcionais — o resto do site lê tudo deste arquivo.
+ */
+export const siteConfig = {
+  name: "Contador de Dias",
+  /** Domínio de produção, sem barra no final. */
+  url: "https://contadordediases.com",
+  locale: "pt-BR",
+  ogLocale: "pt_BR",
+  description:
+    "Contador de dias online e gratuito: conte dias entre datas, dias úteis com feriados nacionais, some dias a uma data e veja quantos dias faltam.",
+  primaryKeyword: "contador de dias",
+  secondaryKeywords: [
+    "contar dias",
+    "contagem de dias",
+    "contar dias entre datas",
+    "calculadora de dias",
+    "contador de dias úteis",
+    "dias corridos",
+    "quantos dias faltam",
+    "somar dias a uma data",
+    "dias a partir de uma data",
+    "90 dias a partir de uma data",
+    "contar semanas entre datas",
+    "calculadora de datas",
+  ],
+
+  /** E-mail de contato. Enquanto estiver vazio, o site mostra "e-mail em breve". Nunca invente um endereço. */
+  contactEmail: "",
+
+  /** Data da última revisão das páginas legais (dd/mm/aaaa). */
+  legalLastUpdated: "28/11/2026",
+
+  /** Conferência do calendário de feriados (revisar todo mês de dezembro). */
+  holidaysVerifiedOn: "28/11/2026",
+  holidaysSource: "Portaria MGI nº 11.460, de 29 de dezembro de 2025 (calendário de feriados nacionais e pontos facultativos de 2026)",
+
+  /** Espaços de anúncio: desligados no lançamento. */
+  showAdSlots: false,
+
+  /** Serviços opcionais de terceiros. Só são carregados após consentimento (components/consent/ConsentScripts.tsx). */
+  optionalServices: {
+    analytics: false,
+    marketing: false,
+  },
+} as const;
+
+export type SiteConfig = typeof siteConfig;

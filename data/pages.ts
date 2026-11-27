@@ -1,0 +1,168 @@
+/**
+ * Lista única de todas as páginas do site. Usada pelo rodapé, pelo sitemap,
+ * pelos links relacionados e pelos metadados. Ao criar uma página nova,
+ * adicione-a aqui para que ela nunca fique órfã.
+ */
+
+export type PageGroup = "home" | "ferramenta" | "guia" | "institucional" | "legal";
+
+export interface SitePage {
+  path: string;
+  /** Rótulo curto para menus e rodapé. */
+  label: string;
+  /** <title> (≤ ~60 caracteres; o nome do site não é acrescentado). */
+  title: string;
+  /** Meta description (≤ ~160 caracteres). */
+  description: string;
+  /** Texto curto para cartões de páginas relacionadas. */
+  summary: string;
+  group: PageGroup;
+  /** true para páginas com a ferramenta embutida (recebem schema WebApplication). */
+  hasTool?: boolean;
+  priority: number;
+}
+
+export const PAGES = {
+  home: {
+    path: "/",
+    label: "Início",
+    title: "Contador de Dias – Conte Dias Entre Datas (Corridos e Úteis)",
+    description:
+      "Contador de dias grátis: conte dias entre datas, dias úteis com feriados nacionais, some ou subtraia dias e veja quantos dias faltam. Sem cadastro.",
+    summary: "Conte dias corridos e úteis entre duas datas, com feriados nacionais.",
+    group: "home",
+    hasTool: true,
+    priority: 1,
+  },
+  uteis: {
+    path: "/contador-de-dias-uteis/",
+    label: "Dias úteis",
+    title: "Contador de Dias Úteis com Feriados Nacionais",
+    description:
+      "Conte dias úteis entre duas datas ou some dias úteis a uma data, descontando fins de semana e feriados nacionais. Opção de segunda a sábado.",
+    summary: "Dias úteis entre datas e prazos em dias úteis, sem fins de semana e feriados.",
+    group: "ferramenta",
+    hasTool: true,
+    priority: 0.9,
+  },
+  somar: {
+    path: "/somar-dias-a-uma-data/",
+    label: "Somar dias",
+    title: "Somar Dias a uma Data – Calculadora de Datas",
+    description:
+      "Some ou subtraia dias de uma data e descubra a data final com o dia da semana. Dias corridos ou úteis, com atalhos para 30, 60 e 90 dias.",
+    summary: "Descubra a data daqui a 30, 60 ou 90 dias — ou qualquer outro prazo.",
+    group: "ferramenta",
+    hasTool: true,
+    priority: 0.9,
+  },
+  faltam: {
+    path: "/quantos-dias-faltam/",
+    label: "Quantos dias faltam",
+    title: "Quantos Dias Faltam? Contagem Regressiva Online",
+    description:
+      "Veja quantos dias faltam para o Natal, Ano Novo, Carnaval ou qualquer data, com contagem regressiva em dias, horas, minutos e segundos.",
+    summary: "Contagem regressiva para datas comemorativas ou para o seu evento.",
+    group: "ferramenta",
+    hasTool: true,
+    priority: 0.8,
+  },
+  semanas: {
+    path: "/contar-semanas-entre-datas/",
+    label: "Semanas entre datas",
+    title: "Contar Semanas Entre Datas – Calculadora de Semanas",
+    description:
+      "Calcule quantas semanas e dias existem entre duas datas, com exemplos de contagem para projetos, cursos e acompanhamento de gestação.",
+    summary: "Quantas semanas e dias há entre duas datas.",
+    group: "ferramenta",
+    hasTool: true,
+    priority: 0.7,
+  },
+  corridosUteis: {
+    path: "/dias-corridos-e-dias-uteis/",
+    label: "Dias corridos x úteis",
+    title: "Dias Corridos e Dias Úteis: Diferença e Como Contar",
+    description:
+      "Entenda a diferença entre dias corridos e dias úteis, veja exemplos e quais prazos costumam usar cada regra (CPC, CLT, CDC e salário).",
+    summary: "A diferença entre as duas regras e quais prazos usam cada uma.",
+    group: "guia",
+    hasTool: true,
+    priority: 0.7,
+  },
+  feriados: {
+    path: "/feriados-nacionais/",
+    label: "Feriados nacionais",
+    title: "Feriados Nacionais do Brasil – Calendário Completo",
+    description:
+      "Lista dos feriados nacionais e pontos facultativos do Brasil deste ano e do próximo, com dia da semana, datas móveis e base legal.",
+    summary: "Calendário de feriados e pontos facultativos deste ano e do próximo.",
+    group: "guia",
+    priority: 0.7,
+  },
+  sobre: {
+    path: "/sobre/",
+    label: "Sobre",
+    title: "Sobre o Contador de Dias",
+    description:
+      "Conheça o Contador de Dias: o que a ferramenta faz, como os cálculos funcionam, quais regras seguimos e como mantemos os feriados atualizados.",
+    summary: "Como o site funciona e como os cálculos são feitos.",
+    group: "institucional",
+    priority: 0.4,
+  },
+  contato: {
+    path: "/contato/",
+    label: "Contato",
+    title: "Contato – Contador de Dias",
+    description: "Fale com o Contador de Dias para relatar erros de cálculo, sugerir melhorias ou tirar dúvidas sobre o site.",
+    summary: "Relate erros ou envie sugestões.",
+    group: "institucional",
+    priority: 0.3,
+  },
+  privacidade: {
+    path: "/politica-de-privacidade/",
+    label: "Política de Privacidade",
+    title: "Política de Privacidade – Contador de Dias",
+    description:
+      "Saiba como o Contador de Dias trata dados pessoais conforme a LGPD: cálculos no navegador, sem cadastro e sem armazenamento de datas.",
+    summary: "Como tratamos dados pessoais (LGPD).",
+    group: "legal",
+    priority: 0.2,
+  },
+  termos: {
+    path: "/termos-de-uso/",
+    label: "Termos de Uso",
+    title: "Termos de Uso – Contador de Dias",
+    description: "Condições de uso do Contador de Dias: serviço oferecido, uso permitido, precisão das informações e responsabilidades.",
+    summary: "Condições de uso do site.",
+    group: "legal",
+    priority: 0.2,
+  },
+  cookies: {
+    path: "/politica-de-cookies/",
+    label: "Política de Cookies",
+    title: "Política de Cookies – Contador de Dias",
+    description:
+      "Veja o que o Contador de Dias armazena no seu navegador, quais categorias de cookies existem e como alterar a sua escolha a qualquer momento.",
+    summary: "O que fica salvo no seu navegador.",
+    group: "legal",
+    priority: 0.2,
+  },
+  aviso: {
+    path: "/aviso-legal/",
+    label: "Aviso Legal",
+    title: "Aviso Legal – Contador de Dias",
+    description:
+      "Os resultados do Contador de Dias são informativos. Veja o que os cálculos consideram e quando confirmar prazos com um profissional.",
+    summary: "Limites dos cálculos e quando confirmar prazos.",
+    group: "legal",
+    priority: 0.2,
+  },
+} satisfies Record<string, SitePage>;
+
+export type PageKey = keyof typeof PAGES;
+
+export const ALL_PAGES: SitePage[] = Object.values(PAGES);
+
+export const MAIN_NAV: PageKey[] = ["home", "uteis", "somar", "faltam", "sobre"];
+export const FOOTER_TOOLS: PageKey[] = ["home", "uteis", "somar", "faltam", "semanas", "corridosUteis", "feriados"];
+export const FOOTER_INSTITUTIONAL: PageKey[] = ["sobre", "contato", "privacidade", "termos", "cookies", "aviso"];

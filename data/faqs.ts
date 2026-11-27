@@ -1,0 +1,204 @@
+/** Perguntas frequentes. O mesmo texto é exibido na página e usado no schema FAQPage. */
+
+export interface FaqItem {
+  question: string;
+  answer: string;
+}
+
+export const HOME_FAQS: FaqItem[] = [
+  {
+    question: "O que é contador de dias?",
+    answer:
+      "Um contador de dias é uma ferramenta que calcula quantos dias existem entre duas datas. O nosso também separa dias úteis, fins de semana e feriados nacionais, soma ou subtrai dias de uma data e mostra quantos dias faltam para um evento.",
+  },
+  {
+    question: "Como fazer contador de dias?",
+    answer:
+      "Basta subtrair a data inicial da data final. Na prática, o jeito mais simples é usar a ferramenta desta página: informe a data inicial e a final e o resultado aparece na hora. Se preferir uma planilha, digite as datas em duas células e use =DIAS(data_final; data_inicial) no Excel ou no Google Sheets.",
+  },
+  {
+    question: "Quanto é 90 dias a partir de uma data?",
+    answer:
+      "Some 90 dias corridos à data de partida, sem contar o próprio dia de partida. Por exemplo, 90 dias a partir de 27/11/2026 caem em 25/02/2027. Use o modo “Adicionar dias” com o atalho 90 para calcular a partir de qualquer data, em dias corridos ou úteis.",
+  },
+  {
+    question: "Sábado é dia útil?",
+    answer:
+      "Depende da regra. Para prazos processuais e bancários, o sábado normalmente não é dia útil. Já para o pagamento de salário até o 5º dia útil, o sábado costuma ser contado como dia útil. Por isso a ferramenta permite escolher a semana de trabalho de segunda a sexta ou de segunda a sábado.",
+  },
+  {
+    question: "Fevereiro tem quantos dias?",
+    answer:
+      "Fevereiro tem 28 dias nos anos comuns e 29 nos anos bissextos. São bissextos os anos divisíveis por 4, exceto os terminados em 00 que não são divisíveis por 400. Assim, 2028 é bissexto e 2100 não será. O contador já aplica essa regra automaticamente.",
+  },
+  {
+    question: "Como contar semanas entre datas?",
+    answer:
+      "Conte os dias entre as datas e divida por 7: o resultado inteiro são as semanas e o resto são os dias. De 02/03/2026 a 14/05/2026 há 73 dias, ou seja, 10 semanas e 3 dias. O contador mostra esse número automaticamente.",
+  },
+  {
+    question: "A data inicial entra na contagem?",
+    answer:
+      "Por padrão, não: a contagem exclui o dia inicial e inclui o dia final, regra usada na maioria dos prazos no Brasil. Se você quer contar os dois dias (por exemplo, a duração de um evento de 01/10 a 31/10), ative a opção “Contar também o dia inicial (+1 dia)”.",
+  },
+  {
+    question: "O contador considera feriados estaduais e municipais?",
+    answer:
+      "Não. O cálculo de dias úteis considera os feriados nacionais e, se você ativar a opção, os pontos facultativos nacionais. Feriados estaduais, municipais, recessos forenses e pontos facultativos extras de cada ano não entram, então confirme prazos locais com o órgão responsável.",
+  },
+  {
+    question: "Quantos dias úteis tem um mês?",
+    answer:
+      "Normalmente entre 19 e 23, dependendo de quantos fins de semana e feriados caem no mês. Outubro de 2026, por exemplo, tem 31 dias corridos e 21 dias úteis. Para saber o número exato de qualquer mês, informe o primeiro e o último dia e ative “Contar também o dia inicial”.",
+  },
+  {
+    question: "Meus dados ficam salvos?",
+    answer:
+      "Não. Os cálculos são feitos no seu navegador e nenhuma data é enviada ou armazenada pelo site. Só guardamos no seu navegador a sua escolha sobre cookies. Se você copiar um link de compartilhamento, as datas ficam no próprio endereço do link.",
+  },
+];
+
+export const UTEIS_FAQS: FaqItem[] = [
+  {
+    question: "Quais dias não contam como dias úteis?",
+    answer:
+      "Sábados, domingos e feriados nacionais. Se você escolher a semana de segunda a sábado, só o domingo é descanso. Pontos facultativos (Carnaval, Quarta-feira de Cinzas e Corpus Christi) só deixam de ser úteis quando você ativa essa opção.",
+  },
+  {
+    question: "Quantos dias úteis tem 2026?",
+    answer:
+      "Considerando apenas os feriados nacionais e a semana de segunda a sexta, 2026 tem 252 dias úteis. Se os pontos facultativos de Carnaval, Quarta-feira de Cinzas e Corpus Christi também forem considerados, são 248.",
+  },
+  {
+    question: "Como somar dias úteis a uma data?",
+    answer:
+      "Use a aba “Adicionar dias úteis”. A data de partida não conta: a contagem começa no próximo dia útil, pulando fins de semana e feriados. Exemplo: 15 dias úteis depois de 16/11/2026 caem em 08/12/2026, porque 20/11 é feriado.",
+  },
+  {
+    question: "Feriado que cai no sábado ou domingo muda a conta?",
+    answer:
+      "Não. Um feriado no fim de semana não reduz os dias úteis, porque o dia já não seria útil. Na lista de feriados do resultado ele aparece marcado como “cai no fim de semana — não altera a conta”.",
+  },
+  {
+    question: "Por que meu resultado é diferente do da empresa ou do tribunal?",
+    answer:
+      "Normalmente por causa de feriados locais, recessos, pontos facultativos extras ou de uma regra diferente sobre o dia inicial. O contador usa apenas feriados nacionais. Para prazos com consequências jurídicas ou financeiras, confirme com um profissional.",
+  },
+];
+
+export const SOMAR_FAQS: FaqItem[] = [
+  {
+    question: "A data de partida conta quando somo dias?",
+    answer:
+      "Não. Somar 1 dia a 15/01/2026 resulta em 16/01/2026. É a mesma lógica de “daqui a X dias”: o dia de hoje é o ponto de partida e não entra na contagem.",
+  },
+  {
+    question: "Qual a data daqui a 90 dias?",
+    answer:
+      "Abra o modo “Adicionar dias”, deixe a data inicial como hoje e toque no atalho 90. O resultado mostra a data e o dia da semana. A partir de 15/01/2026, por exemplo, 90 dias corridos caem em 15/04/2026.",
+  },
+  {
+    question: "Como subtrair dias de uma data?",
+    answer:
+      "Escolha a operação “Subtrair”. Assim você descobre, por exemplo, que 45 dias antes de 10/03/2026 é sábado, 24/01/2026. Funciona com dias corridos e com dias úteis.",
+  },
+  {
+    question: "E se o resultado cair num fim de semana ou feriado?",
+    answer:
+      "O contador avisa. Muitos prazos vencidos em dia não útil são prorrogados para o próximo dia útil, mas isso depende da regra do contrato, da lei ou do órgão. Confirme sempre a regra aplicável.",
+  },
+  {
+    question: "Qual a quantidade máxima de dias?",
+    answer: "Você pode somar ou subtrair até 36.500 dias, cerca de 100 anos. Aceitamos números inteiros, com ou sem ponto de milhar (1.000).",
+  },
+];
+
+export const FALTAM_FAQS: FaqItem[] = [
+  {
+    question: "Como é calculado quantos dias faltam?",
+    answer:
+      "Contamos os dias de calendário entre a data de hoje no seu dispositivo e a data do evento. Se o evento é amanhã, falta 1 dia. A contagem regressiva em horas, minutos e segundos usa o horário de Brasília.",
+  },
+  {
+    question: "Quantos dias faltam para o Natal?",
+    answer:
+      "Toque em “Natal” na ferramenta para ver o número atualizado. A tabela de próximos eventos desta página também mostra os dias restantes para Natal, Ano Novo, Carnaval e outras datas.",
+  },
+  {
+    question: "Por que o horário é o de Brasília?",
+    answer:
+      "Para que a contagem regressiva seja igual para todos os visitantes. Se você está em outro fuso, ajuste o horário informado. O número de dias restantes usa a data do seu próprio dispositivo.",
+  },
+  {
+    question: "A contagem funciona com a tela bloqueada?",
+    answer:
+      "A contagem pausa quando a aba não está visível, para economizar bateria, e se atualiza assim que você volta. O resultado é sempre recalculado a partir do relógio do dispositivo.",
+  },
+];
+
+export const SEMANAS_FAQS: FaqItem[] = [
+  {
+    question: "Como converter dias em semanas?",
+    answer: "Divida o número de dias por 7. A parte inteira são as semanas e o resto são os dias. Exemplo: 73 dias = 10 semanas e 3 dias.",
+  },
+  {
+    question: "Quantas semanas tem um ano?",
+    answer:
+      "Um ano comum tem 52 semanas e 1 dia; um ano bissexto tem 52 semanas e 2 dias. No calendário ISO, alguns anos, como 2026, chegam a ter 53 semanas numeradas.",
+  },
+  {
+    question: "Posso usar a contagem de semanas para a gestação?",
+    answer:
+      "Como estimativa, sim: a idade gestacional costuma ser contada em semanas a partir da data da última menstruação, e 40 semanas equivalem a 280 dias. A data provável do parto, porém, deve ser definida e acompanhada pelo seu médico.",
+  },
+  {
+    question: "A semana ISO é a mesma semana do calendário?",
+    answer:
+      "Não necessariamente. A semana ISO começa na segunda-feira e a semana 1 é a que contém a primeira quinta-feira do ano. Por isso 31/12/2026 e 01/01/2027 estão na semana 53 de 2026.",
+  },
+];
+
+export const CORRIDOS_FAQS: FaqItem[] = [
+  {
+    question: "O que são dias corridos?",
+    answer: "São todos os dias do calendário, sem exceção: dias de semana, sábados, domingos e feriados.",
+  },
+  {
+    question: "O que são dias úteis?",
+    answer:
+      "São os dias de trabalho, normalmente de segunda a sexta, excluindo feriados. Em algumas regras, como o pagamento de salário, o sábado também é considerado dia útil.",
+  },
+  {
+    question: "O prazo do CDC para devolver uma compra online é em dias úteis?",
+    answer:
+      "Não. O direito de arrependimento do art. 49 do Código de Defesa do Consumidor é de 7 dias corridos, contados da assinatura ou do recebimento do produto.",
+  },
+  {
+    question: "Prazos processuais são em dias corridos ou úteis?",
+    answer:
+      "Pelo art. 219 do CPC, prazos processuais fixados em dias contam apenas os dias úteis. Na Justiça do Trabalho, o art. 775 da CLT tem regra semelhante. Recessos e feriados forenses locais também influenciam, então confirme com um advogado.",
+  },
+];
+
+export const FERIADOS_FAQS: FaqItem[] = [
+  {
+    question: "Quantos feriados nacionais existem?",
+    answer:
+      "Em 2026 o calendário federal tem 10 feriados nacionais, incluindo a Paixão de Cristo e o Dia Nacional de Zumbi e da Consciência Negra, que se tornou feriado nacional em 2024.",
+  },
+  {
+    question: "Carnaval é feriado nacional?",
+    answer:
+      "Não. No calendário federal, a segunda e a terça de Carnaval são pontos facultativos, assim como a Quarta-feira de Cinzas (até as 14h) e Corpus Christi. Alguns estados e municípios os declaram feriado por lei própria.",
+  },
+  {
+    question: "Por que algumas datas mudam todo ano?",
+    answer:
+      "Porque dependem da Páscoa, que cai no primeiro domingo após a primeira lua cheia do outono no hemisfério sul. Carnaval, Paixão de Cristo e Corpus Christi são calculados a partir dela.",
+  },
+  {
+    question: "Os feriados estaduais estão na lista?",
+    answer:
+      "Não. A tabela mostra apenas feriados e pontos facultativos nacionais. Feriados estaduais e municipais variam conforme o local e devem ser consultados no calendário oficial do seu estado ou cidade.",
+  },
+];
