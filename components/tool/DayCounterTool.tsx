@@ -65,8 +65,8 @@ export function DayCounterTool({
     select(modes[next], true);
   };
 
-  // Sem barra lateral há mais espaço: entrada e resultado lado a lado já no tablet.
-  const twoColumns = showSidebar ? "xl:grid-cols-2" : "md:grid-cols-2";
+  // Cartão de entrada em cima e resultado em largura total embaixo: mais fácil de usar do que dois cartões estreitos lado a lado.
+  const twoColumns = "";
 
   const panels: Record<ToolMode, ReactNode> = {
     entre: <BetweenDates today={today} params={params} variant={variant} twoColumns={twoColumns} />,

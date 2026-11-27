@@ -133,20 +133,22 @@ export function BetweenDates({
           setEndInput("");
         }}
       >
-        <DateField
-          label="Data inicial"
-          value={start}
-          onChange={setStartInput}
-          onToday={() => setStartInput(toISO(today))}
-          error={startCheck.ok ? null : startCheck.error}
-        />
-        <DateField
-          label="Data final"
-          value={end}
-          onChange={setEndInput}
-          onToday={() => setEndInput(toISO(today))}
-          error={endCheck.ok ? null : endCheck.error}
-        />
+        <div className="grid gap-4 sm:grid-cols-2">
+          <DateField
+            label="Data inicial"
+            value={start}
+            onChange={setStartInput}
+            onToday={() => setStartInput(toISO(today))}
+            error={startCheck.ok ? null : startCheck.error}
+          />
+          <DateField
+            label="Data final"
+            value={end}
+            onChange={setEndInput}
+            onToday={() => setEndInput(toISO(today))}
+            error={endCheck.ok ? null : endCheck.error}
+          />
+        </div>
 
         <div className="rounded-xl border border-line">
           <button

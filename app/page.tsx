@@ -76,8 +76,8 @@ export default function HomePage() {
           <h2 className="font-display text-3xl font-extrabold leading-tight text-brand-dark sm:text-4xl">Use nosso contador de dias online</h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink-soft">
             Contar dias de cabeça parece simples até aparecer um mês de 31 dias, um fevereiro de ano bissexto ou um feriado no meio do
-            caminho. O contador faz a conta exata com o calendário real e mostra o mesmo resultado de várias formas: em dias, em
-            semanas, em anos, meses e dias e em horas aproximadas.
+            caminho. Esta calculadora de dias faz a conta exata com o calendário real e mostra o mesmo resultado de várias formas: em
+            dias, em semanas, em anos, meses e dias e em horas aproximadas.
           </p>
           <div className="mt-6">
             <Ribbon>Exemplo: quantos dias você já viveu?</Ribbon>
@@ -201,7 +201,7 @@ export default function HomePage() {
             completos dos meses do meio e, por fim, some o dia do mês da data final. De <strong>31/01/2026 a 01/03/2026</strong>, por
             exemplo, sobram 0 dias de janeiro, fevereiro de 2026 tem 28 dias e março contribui com 1: são <strong>29 dias</strong>. Em
             2028, que é bissexto, o mesmo intervalo daria <strong>30 dias</strong>. É justamente nesses detalhes que a conta de cabeça
-            costuma errar.
+            costuma errar — e é por isso que vale a pena usar uma calculadora de dias.
           </p>
 
           <h2>Incluir ou não a data inicial?</h2>

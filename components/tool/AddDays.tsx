@@ -59,7 +59,14 @@ export function AddDays({
   const result = startCheck.ok && amountCheck.ok ? addDays(startCheck.value, amountCheck.value, op, type, options) : null;
   const ok = result && result.ok ? result : null;
 
-  const unit = type === "uteis" ? (amountCheck.ok && amountCheck.value === 1 ? "dia útil" : "dias úteis") : amountCheck.ok && amountCheck.value === 1 ? "dia corrido" : "dias corridos";
+  const unit =
+    type === "uteis"
+      ? amountCheck.ok && amountCheck.value === 1
+        ? "dia útil"
+        : "dias úteis"
+      : amountCheck.ok && amountCheck.value === 1
+        ? "dia corrido"
+        : "dias corridos";
 
   let summary: string | null = null;
   if (ok && amountCheck.ok) {
@@ -91,30 +98,32 @@ export function AddDays({
           setAmountInput("");
         }}
       >
-        <DateField
-          label="Data inicial"
-          value={start}
-          onChange={setStartInput}
-          onToday={() => setStartInput(toISO(today))}
-          error={startCheck.ok ? null : startCheck.error}
-          hint="A data de partida não entra na contagem."
-        />
-        <div>
-          <label htmlFor={amountId} className={labelClass}>
-            Quantidade de dias
-          </label>
-          <input
-            id={amountId}
-            type="text"
-            inputMode="numeric"
-            autoComplete="off"
-            value={amount}
-            onChange={(e) => setAmountInput(e.target.value)}
-            aria-invalid={amountCheck.ok || amountCheck.empty ? undefined : true}
-            aria-describedby={amountCheck.ok ? undefined : `${amountId}-erro`}
-            className={inputClass}
+        <div className="grid gap-4 sm:grid-cols-2">
+          <DateField
+            label="Data inicial"
+            value={start}
+            onChange={setStartInput}
+            onToday={() => setStartInput(toISO(today))}
+            error={startCheck.ok ? null : startCheck.error}
+            hint="A data de partida não entra na contagem."
           />
-          <FieldError id={`${amountId}-erro`} message={amountCheck.ok ? null : amountCheck.error} />
+          <div>
+            <label htmlFor={amountId} className={labelClass}>
+              Quantidade de dias
+            </label>
+            <input
+              id={amountId}
+              type="text"
+              inputMode="numeric"
+              autoComplete="off"
+              value={amount}
+              onChange={(e) => setAmountInput(e.target.value)}
+              aria-invalid={amountCheck.ok || amountCheck.empty ? undefined : true}
+              aria-describedby={amountCheck.ok ? undefined : `${amountId}-erro`}
+              className={inputClass}
+            />
+            <FieldError id={`${amountId}-erro`} message={amountCheck.ok ? null : amountCheck.error} />
+          </div>
         </div>
         <Pills
           label="Atalhos"
@@ -122,24 +131,26 @@ export function AddDays({
           value={amountCheck.ok ? String(amountCheck.value) : null}
           onSelect={setAmountInput}
         />
-        <Segmented
-          label="Operação"
-          value={op}
-          onChange={setOp}
-          options={[
-            { value: "somar", label: "Somar" },
-            { value: "subtrair", label: "Subtrair" },
-          ]}
-        />
-        <Segmented
-          label="Tipo"
-          value={type}
-          onChange={setType}
-          options={[
-            { value: "corridos", label: "Dias corridos" },
-            { value: "uteis", label: "Dias úteis" },
-          ]}
-        />
+        <div className="grid gap-4 sm:grid-cols-2">
+          <Segmented
+            label="Operação"
+            value={op}
+            onChange={setOp}
+            options={[
+              { value: "somar", label: "Somar" },
+              { value: "subtrair", label: "Subtrair" },
+            ]}
+          />
+          <Segmented
+            label="Tipo"
+            value={type}
+            onChange={setType}
+            options={[
+              { value: "corridos", label: "Dias corridos" },
+              { value: "uteis", label: "Dias úteis" },
+            ]}
+          />
+        </div>
         {type === "uteis" && (
           <div className="space-y-4 rounded-xl border border-line p-4">
             <Segmented

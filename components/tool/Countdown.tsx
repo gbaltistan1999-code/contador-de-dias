@@ -112,29 +112,31 @@ export function Countdown({ today, params, twoColumns }: { today: DayNumber; par
             setEventInput(id);
           }}
         />
-        <DateField
-          label="Data do evento"
-          value={date}
-          onChange={(value) => {
-            setEventInput(null);
-            setDateInput(value);
-          }}
-          error={dateCheck.ok ? null : dateCheck.error}
-          hint={event ? `${event.name}: ${event.rule}.` : undefined}
-        />
-        <div>
-          <label htmlFor={timeId} className={labelClass}>
-            Horário (opcional) — Horário de Brasília
-          </label>
-          <input
-            id={timeId}
-            type="time"
-            value={time}
-            onChange={(e) => setTimeInput(e.target.value)}
-            aria-invalid={timeCheck.ok ? undefined : true}
-            className={inputClass}
+        <div className="grid gap-4 sm:grid-cols-2">
+          <DateField
+            label="Data do evento"
+            value={date}
+            onChange={(value) => {
+              setEventInput(null);
+              setDateInput(value);
+            }}
+            error={dateCheck.ok ? null : dateCheck.error}
+            hint={event ? `${event.name}: ${event.rule}.` : undefined}
           />
-          <FieldError id={`${timeId}-erro`} message={timeCheck.ok ? null : timeCheck.error} />
+          <div>
+            <label htmlFor={timeId} className={labelClass}>
+              Horário (opcional, Brasília)
+            </label>
+            <input
+              id={timeId}
+              type="time"
+              value={time}
+              onChange={(e) => setTimeInput(e.target.value)}
+              aria-invalid={timeCheck.ok ? undefined : true}
+              className={inputClass}
+            />
+            <FieldError id={`${timeId}-erro`} message={timeCheck.ok ? null : timeCheck.error} />
+          </div>
         </div>
         <ShowResultButton target={resultRef} />
       </InputCard>
@@ -156,7 +158,11 @@ export function Countdown({ today, params, twoColumns }: { today: DayNumber; par
       >
         {target === null || daysLeft === null ? (
           <EmptyState
-            message={dateCheck.ok || dateCheck.empty ? "Escolha um evento ou informe uma data para ver a contagem." : "Corrija a data do evento para ver a contagem."}
+            message={
+              dateCheck.ok || dateCheck.empty
+                ? "Escolha um evento ou informe uma data para ver a contagem."
+                : "Corrija a data do evento para ver a contagem."
+            }
           />
         ) : (
           <>
