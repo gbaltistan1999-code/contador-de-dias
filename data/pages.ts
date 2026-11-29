@@ -99,6 +99,16 @@ export const PAGES = {
     group: "guia",
     priority: 0.7,
   },
+  blog: {
+    path: "/blog/",
+    label: "Blog",
+    title: "Blog – Prazos, Datas e Calendário | Contador de Dias",
+    description:
+      "Artigos práticos sobre contagem de prazos, dias úteis, feriados e datas importantes, com exemplos e links para as ferramentas do site.",
+    summary: "Artigos sobre prazos, dias úteis, feriados e datas.",
+    group: "guia",
+    priority: 0.6,
+  },
   sobre: {
     path: "/sobre/",
     label: "Sobre",

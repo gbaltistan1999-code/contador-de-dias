@@ -3,6 +3,7 @@ import "@fontsource-variable/saira";
 import "./globals.css";
 import { siteConfig } from "@/lib/site-config";
 import { getBuildDay } from "@/lib/build-date";
+import { hasPosts } from "@/lib/blog";
 import { toCivil } from "@/lib/dates";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
@@ -28,6 +29,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const year = toCivil(getBuildDay()).year;
+  const showBlog = hasPosts();
   return (
     <html lang="pt-BR">
       <body className="flex min-h-screen flex-col antialiased">
@@ -38,11 +40,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           >
             Pular para o conteúdo
           </a>
-          <Header />
+          <Header showBlog={showBlog} />
           <main id="conteudo" className="flex-1">
             {children}
           </main>
-          <Footer year={year} />
+          <Footer year={year} showBlog={showBlog} />
           <CookieBanner />
           <CookieSettings />
           <ConsentScripts />

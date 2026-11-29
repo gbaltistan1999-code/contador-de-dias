@@ -29,6 +29,13 @@ export default function FeriadosPage() {
           Fonte de conferência: {siteConfig.holidaysSource}. Conferido em {siteConfig.holidaysVerifiedOn}. Os anos seguintes são
           calculados pelas mesmas regras; confirme sempre no calendário oficial publicado pelo governo federal no fim de cada ano.
         </p>
+        <p className="mt-3 max-w-3xl text-[15px]">
+          Planejando o próximo ano? Veja os feriadões e os dias úteis mês a mês no artigo{" "}
+          <Link href="/blog/feriados-2027/" className="font-semibold text-accent-strong underline underline-offset-2">
+            Feriados 2027: calendário completo e feriados prolongados
+          </Link>
+          .
+        </p>
       </Container>
 
       <AdSlot id="feriados-tabela" />

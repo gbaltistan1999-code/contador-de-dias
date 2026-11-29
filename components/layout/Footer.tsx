@@ -1,12 +1,13 @@
 import Link from "next/link";
-import { FOOTER_INSTITUTIONAL, FOOTER_TOOLS, PAGES } from "@/data/pages";
+import { FOOTER_INSTITUTIONAL, FOOTER_TOOLS, PAGES, type PageKey } from "@/data/pages";
 import { siteConfig } from "@/lib/site-config";
 import { CookieSettingsButton } from "@/components/consent/CookieSettingsButton";
 import { Logo } from "./Logo";
 
 const linkClass = "inline-flex min-h-9 items-center text-white/80 hover:text-white hover:underline underline-offset-4";
 
-export function Footer({ year }: { year: number }) {
+export function Footer({ year, showBlog = false }: { year: number; showBlog?: boolean }) {
+  const tools: PageKey[] = showBlog ? [...FOOTER_TOOLS, "blog"] : FOOTER_TOOLS;
   return (
     <footer className="mt-20 bg-brand-dark text-white">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-3">
@@ -27,7 +28,7 @@ export function Footer({ year }: { year: number }) {
         <nav aria-label="Ferramentas e guias">
           <h2 className="font-display text-sm font-extrabold uppercase tracking-widest text-amber">Ferramentas e guias</h2>
           <ul className="mt-4 space-y-1 text-[15px]">
-            {FOOTER_TOOLS.map((key) => (
+            {tools.map((key) => (
               <li key={key}>
                 <Link href={PAGES[key].path} className={linkClass}>
                   {key === "home" ? "Contador de dias" : PAGES[key].label}

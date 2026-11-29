@@ -1,0 +1,120 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { ChevronRight } from "lucide-react";
+import { PAGES } from "@/data/pages";
+import { formatPostDate, getAllPosts, getPost } from "@/lib/blog";
+import { absoluteUrl } from "@/lib/links";
+import { buildMetadata } from "@/lib/seo";
+import { siteConfig } from "@/lib/site-config";
+import { Container, JsonLd, NextStep, Prose, Section } from "@/components/content/blocks";
+import { Hero } from "@/components/content/visuals";
+
+export const dynamicParams = false;
+
+/** Com "output: export" o Next exige pelo menos uma rota. Sem artigos, gera só um marcador que mostra a página 404. */
+const PLACEHOLDER = "em-breve";
+
+export function generateStaticParams() {
+  const posts = getAllPosts();
+  return posts.length ? posts.map((post) => ({ slug: post.slug })) : [{ slug: PLACEHOLDER }];
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const post = getPost((await params).slug);
+  if (!post) return {};
+  const meta = buildMetadata({ path: post.path, title: post.title, description: post.description });
+  return {
+    ...meta,
+    openGraph: {
+      ...meta.openGraph,
+      type: "article",
+      publishedTime: post.date,
+      modifiedTime: post.updated ?? post.date,
+    },
+  };
+}
+
+export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {
+  const post = getPost((await params).slug);
+  if (!post) notFound();
+  const others = getAllPosts()
+    .filter((p) => p.slug !== post.slug)
+    .slice(0, 4);
+  const tool = post.tool ? PAGES[post.tool] : PAGES.home;
+
+  const articleSchema = {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline: post.title,
+    description: post.description,
+    datePublished: post.date,
+    dateModified: post.updated ?? post.date,
+    inLanguage: siteConfig.locale,
+    mainEntityOfPage: absoluteUrl(post.path),
+    author: { "@type": "Organization", name: siteConfig.name, url: absoluteUrl("/") },
+    publisher: { "@type": "Organization", name: siteConfig.name, url: absoluteUrl("/") },
+  };
+
+  return (
+    <>
+      <JsonLd data={articleSchema} />
+      <Hero
+        breadcrumbs={[
+          { name: "Blog", path: PAGES.blog.path },
+          { name: post.title, path: post.path },
+        ]}
+        title={post.title}
+        intro={post.description}
+        meta={
+          <>
+            Publicado em <time dateTime={post.date}>{formatPostDate(post.date)}</time>
+            {post.updated && post.updated !== post.date && (
+              <>
+                {" "}
+                · Atualizado em <time dateTime={post.updated}>{formatPostDate(post.updated)}</time>
+              </>
+            )}{" "}
+            · {post.readingMinutes} min de leitura
+          </>
+        }
+      />
+
+      <Container className="mt-12">
+        <article>
+          <Prose className="mx-auto">
+            <div dangerouslySetInnerHTML={{ __html: post.html }} className="prose-content" />
+          </Prose>
+        </article>
+      </Container>
+
+      {others.length > 0 && (
+        <Section id="outros-artigos" title="Leia também">
+          <ul className="grid gap-4 md:grid-cols-2">
+            {others.map((p) => (
+              <li key={p.slug}>
+                <Link
+                  href={p.path}
+                  className="group flex h-full items-center justify-between gap-4 rounded-2xl border border-line bg-white p-5 shadow-soft transition hover:border-accent"
+                >
+                  <span>
+                    <span className="block font-display text-lg font-bold text-brand-dark group-hover:text-accent-strong">{p.title}</span>
+                    <span className="mt-1 block text-[15px] text-muted">{p.description}</span>
+                  </span>
+                  <ChevronRight className="h-5 w-5 shrink-0 text-accent" aria-hidden="true" />
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </Section>
+      )}
+
+      <NextStep
+        title={post.tool ? `Calcule agora: ${tool.label.toLowerCase()}` : "Faça a conta na hora"}
+        text={tool.summary}
+        href={tool.path}
+        cta={post.tool ? "Abrir ferramenta" : "Contar dias"}
+      />
+    </>
+  );
+}

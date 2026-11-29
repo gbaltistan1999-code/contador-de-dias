@@ -1,0 +1,100 @@
+import fs from "node:fs";
+import path from "node:path";
+import { marked } from "marked";
+import { PAGES, type PageKey } from "@/data/pages";
+import { formatDayMonthYear, parseISO } from "./dates";
+
+/**
+ * Blog em arquivos Markdown: content/blog/<slug>.md
+ * Só roda no build (Server Components). Veja content/blog/README.md para o formato.
+ */
+
+export interface BlogPost {
+  slug: string;
+  path: string;
+  title: string;
+  description: string;
+  /** "aaaa-mm-dd" */
+  date: string;
+  updated?: string;
+  /** Ferramenta recomendada no fim do artigo (chave de data/pages.ts). */
+  tool?: PageKey;
+  readingMinutes: number;
+  html: string;
+}
+
+const BLOG_DIR = path.join(process.cwd(), "content", "blog");
+const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+
+/** Lê o bloco "---" do topo do arquivo (chave: valor por linha). */
+function parseFrontmatter(raw: string, file: string): { data: Record<string, string>; body: string } {
+  const match = /^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/.exec(raw);
+  if (!match) throw new Error(`${file}: falta o cabeçalho --- no início do arquivo.`);
+  const data: Record<string, string> = {};
+  for (const line of match[1].split(/\r?\n/)) {
+    if (!line.trim() || line.trim().startsWith("#")) continue;
+    const i = line.indexOf(":");
+    if (i < 0) throw new Error(`${file}: linha inválida no cabeçalho: "${line}"`);
+    data[line.slice(0, i).trim()] = line.slice(i + 1).trim().replace(/^["']|["']$/g, "");
+  }
+  return { data, body: match[2] };
+}
+
+function readPost(file: string): (BlogPost & { draft: boolean }) | null {
+  const slug = file.replace(/\.md$/, "");
+  if (!SLUG_RE.test(slug)) throw new Error(`content/blog/${file}: use só letras minúsculas, números e hífens no nome do arquivo.`);
+  const raw = fs.readFileSync(path.join(BLOG_DIR, file), "utf8");
+  const { data, body } = parseFrontmatter(raw, `content/blog/${file}`);
+
+  for (const key of ["title", "description", "date"]) {
+    if (!data[key]) throw new Error(`content/blog/${file}: falta o campo "${key}" no cabeçalho.`);
+  }
+  for (const key of ["date", "updated"]) {
+    if (data[key] && parseISO(data[key]) === null) throw new Error(`content/blog/${file}: "${key}" deve estar no formato aaaa-mm-dd.`);
+  }
+  if (data.tool && !(data.tool in PAGES)) {
+    throw new Error(`content/blog/${file}: tool "${data.tool}" não existe. Use: ${Object.keys(PAGES).join(", ")}.`);
+  }
+
+  const words = body.split(/\s+/).filter(Boolean).length;
+  return {
+    slug,
+    path: `/blog/${slug}/`,
+    title: data.title,
+    description: data.description,
+    date: data.date,
+    updated: data.updated || undefined,
+    tool: (data.tool as PageKey) || undefined,
+    readingMinutes: Math.max(1, Math.round(words / 200)),
+    // Tabelas ficam dentro de uma caixa com rolagem horizontal própria (no celular a página não "vaza" para o lado).
+    html: (marked.parse(body, { gfm: true, async: false }) as string)
+      .replace(/<table>/g, '<div class="table-wrap"><table>')
+      .replace(/<\/table>/g, "</table></div>"),
+    draft: data.draft === "true",
+  };
+}
+
+/** Artigos publicados (sem rascunhos), do mais recente para o mais antigo. */
+export function getAllPosts(): BlogPost[] {
+  if (!fs.existsSync(BLOG_DIR)) return [];
+  return fs
+    .readdirSync(BLOG_DIR)
+    .filter((f) => f.endsWith(".md") && f.toLowerCase() !== "readme.md")
+    .map(readPost)
+    .filter((p): p is BlogPost & { draft: boolean } => p !== null && !p.draft)
+    .sort((a, b) => b.date.localeCompare(a.date));
+}
+
+export function getPost(slug: string): BlogPost | undefined {
+  return getAllPosts().find((p) => p.slug === slug);
+}
+
+export function hasPosts(): boolean {
+  return getAllPosts().length > 0;
+}
+
+/** "28 de novembro de 2026" */
+export function formatPostDate(iso: string): string {
+  const day = parseISO(iso);
+  return day === null ? iso : formatDayMonthYear(day);
+}

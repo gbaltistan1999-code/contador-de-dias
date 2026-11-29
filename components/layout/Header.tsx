@@ -4,11 +4,13 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
-import { MAIN_NAV, PAGES } from "@/data/pages";
+import { MAIN_NAV, PAGES, type PageKey } from "@/data/pages";
 import { withSlash } from "@/lib/links";
 import { Logo } from "./Logo";
 
-export function Header() {
+export function Header({ showBlog = false }: { showBlog?: boolean }) {
+  // O link do Blog só aparece quando houver pelo menos um artigo publicado.
+  const nav: PageKey[] = showBlog ? [...MAIN_NAV.slice(0, -1), "blog", MAIN_NAV[MAIN_NAV.length - 1]] : MAIN_NAV;
   const pathname = withSlash(usePathname() || "/");
   // O menu fica aberto apenas na rota em que foi aberto: mudar de página o fecha.
   const [openOn, setOpenOn] = useState<string | null>(null);
@@ -21,7 +23,7 @@ export function Header() {
         <Logo onClick={close} />
 
         <nav aria-label="Principal" className="hidden items-center gap-1 lg:flex">
-          {MAIN_NAV.map((key) => {
+          {nav.map((key) => {
             const page = PAGES[key];
             const active = pathname === page.path;
             return (
@@ -59,7 +61,7 @@ export function Header() {
 
       <div id="menu-movel" hidden={!open} className="border-t border-white/10 bg-brand-dark lg:hidden">
         <nav aria-label="Menu móvel" className="mx-auto flex max-w-6xl flex-col gap-1 px-4 py-4">
-          {MAIN_NAV.map((key) => {
+          {nav.map((key) => {
             const page = PAGES[key];
             const active = pathname === page.path;
             return (
