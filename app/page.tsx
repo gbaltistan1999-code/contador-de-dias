@@ -3,7 +3,7 @@ import { Baby, Briefcase, CalendarCheck, FolderKanban, Info, ListChecks, PartyPo
 import { PAGES } from "@/data/pages";
 import { HOME_FAQS } from "@/data/faqs";
 import { getBuildDay } from "@/lib/build-date";
-import { pageMetadata, webApplicationSchema, webPageSchema, websiteSchema } from "@/lib/seo";
+import { organizationSchema, pageMetadata, webApplicationSchema, webPageSchema, websiteSchema } from "@/lib/seo";
 import { siteConfig } from "@/lib/site-config";
 import { DayCounterTool } from "@/components/tool/DayCounterTool";
 import { AdSlot, Faq, JsonLd, NextStep, Prose, RelatedPages, Section, ShortcutsCard } from "@/components/content/blocks";
@@ -33,7 +33,7 @@ export default function HomePage() {
 
   return (
     <>
-      <JsonLd data={[websiteSchema(), webPageSchema(page), webApplicationSchema(page, "Contador de Dias")]} />
+      <JsonLd data={[websiteSchema(), organizationSchema(), webPageSchema(page), webApplicationSchema(page, "Contador de Dias")]} />
 
       <Hero
         home

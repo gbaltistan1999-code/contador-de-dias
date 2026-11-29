@@ -29,6 +29,11 @@ export const siteConfig = {
   /** Código de verificação do Google Search Console (meta google-site-verification). */
   googleSiteVerification: "3euyemrhoIMAzN9d_0efHdgp5lWW2_6gZszUTRa9bfQ",
 
+  /** Perfis oficiais nas redes sociais (rodapé + schema Organization "sameAs"). Deixe vazio o que não existir. */
+  socialLinks: {
+    pinterest: "https://www.pinterest.com/cdedias/",
+  } as Record<string, string>,
+
   /** E-mail de contato. Enquanto estiver vazio, o site mostra "e-mail em breve". Nunca invente um endereço. */
   contactEmail: "",
 

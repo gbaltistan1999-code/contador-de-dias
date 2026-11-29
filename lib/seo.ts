@@ -39,6 +39,20 @@ export function websiteSchema() {
   };
 }
 
+/** Organização por trás do site, com os perfis oficiais (sameAs) para o Google ligar site e redes sociais. */
+export function organizationSchema() {
+  const sameAs = Object.values(siteConfig.socialLinks).filter(Boolean);
+  return {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": `${siteConfig.url}/#organization`,
+    name: siteConfig.name,
+    url: absoluteUrl("/"),
+    logo: absoluteUrl("/icon.svg").replace(/\/$/, ""),
+    ...(sameAs.length ? { sameAs } : {}),
+  };
+}
+
 export function webPageSchema(page: SitePage) {
   return {
     "@context": "https://schema.org",
