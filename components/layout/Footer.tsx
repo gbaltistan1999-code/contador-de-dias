@@ -1,11 +1,20 @@
 import Link from "next/link";
-import { ExternalLink } from "lucide-react";
+import type { CSSProperties } from "react";
+import { siFacebook, siInstagram, siPinterest, siTiktok, siX, siYoutube, type SimpleIcon } from "simple-icons";
 import { FOOTER_INSTITUTIONAL, FOOTER_TOOLS, PAGES, type PageKey } from "@/data/pages";
 import { siteConfig } from "@/lib/site-config";
 import { CookieSettingsButton } from "@/components/consent/CookieSettingsButton";
 import { Logo } from "./Logo";
 
-const SOCIAL_LABELS: Record<string, string> = { pinterest: "Pinterest", instagram: "Instagram", facebook: "Facebook", youtube: "YouTube", tiktok: "TikTok", x: "X" };
+/** Ícones oficiais das redes (Simple Icons, licença CC0). A chave é a mesma de siteConfig.socialLinks. */
+const SOCIAL_ICONS: Record<string, SimpleIcon> = {
+  instagram: siInstagram,
+  facebook: siFacebook,
+  pinterest: siPinterest,
+  youtube: siYoutube,
+  tiktok: siTiktok,
+  x: siX,
+};
 
 const linkClass = "inline-flex min-h-9 items-center text-white/80 hover:text-white hover:underline underline-offset-4";
 
@@ -59,21 +68,36 @@ export function Footer({ year, showBlog = false }: { year: number; showBlog?: bo
           {socials.length > 0 && (
             <>
               <h2 className="mt-8 font-display text-sm font-extrabold uppercase tracking-widest text-amber">Siga-nos</h2>
-              <ul className="mt-3 flex flex-wrap gap-2">
-                {socials.map(([name, url]) => (
-                  <li key={name}>
-                    <a
-                      href={url}
-                      target="_blank"
-                      rel="me noopener noreferrer"
-                      className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-white/20 px-4 text-[15px] font-semibold text-white/90 hover:border-amber hover:text-white"
-                    >
-                      <ExternalLink className="h-4 w-4" aria-hidden="true" />
-                      {SOCIAL_LABELS[name] ?? name}
-                      <span className="sr-only">(abre em nova aba)</span>
-                    </a>
-                  </li>
-                ))}
+              <ul className="mt-4 flex flex-wrap gap-3">
+                {socials.map(([name, url]) => {
+                  const icon = SOCIAL_ICONS[name];
+                  const label = icon?.title ?? name;
+                  return (
+                    <li key={name}>
+                      <a
+                        href={url}
+                        target="_blank"
+                        rel="me noopener noreferrer"
+                        title={`${label} do ${siteConfig.name}`}
+                        style={{ "--brand": icon ? `#${icon.hex}` : "var(--color-accent)" } as CSSProperties}
+                        className="flex h-12 w-12 items-center justify-center rounded-full bg-white/10 text-white ring-1 ring-white/15 transition hover:-translate-y-0.5 hover:bg-[var(--brand)] hover:ring-transparent focus-visible:bg-[var(--brand)]"
+                      >
+                        {icon ? (
+                          <svg viewBox="0 0 24 24" className="h-5 w-5" fill="currentColor" aria-hidden="true">
+                            <path d={icon.path} />
+                          </svg>
+                        ) : (
+                          <span aria-hidden="true" className="text-sm font-bold uppercase">
+                            {name.slice(0, 2)}
+                          </span>
+                        )}
+                        <span className="sr-only">
+                          {label} (abre em nova aba)
+                        </span>
+                      </a>
+                    </li>
+                  );
+                })}
               </ul>
             </>
           )}
