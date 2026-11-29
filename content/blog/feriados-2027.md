@@ -3,6 +3,9 @@ title: Feriados 2027: Calendário Completo e Feriados Prolongados
 description: Veja todos os feriados nacionais de 2027 com dia da semana, os feriados prolongados do ano, os pontos facultativos e quantos dias úteis 2027 terá.
 date: 2026-11-29
 tool: feriados
+coverLabel: Feriados 2027
+coverMonth: 2027-11
+coverCaption: Novembro de 2027 concentra três feriados nacionais: Finados (terça, 2/11), Proclamação da República (segunda, 15/11) e Consciência Negra (sábado, 20/11).
 ---
 
 Quem planeja viagens, férias ou prazos de trabalho começa o ano olhando para o calendário de feriados. Em 2027, o Brasil terá **10 feriados nacionais**, mas três deles caem em um sábado — então, na prática, são **7 feriados em dias de semana**. Abaixo você encontra a lista completa, os feriados prolongados do ano, os pontos facultativos e quantos dias úteis cada mês terá.

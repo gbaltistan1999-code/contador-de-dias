@@ -9,6 +9,7 @@ import { buildMetadata } from "@/lib/seo";
 import { siteConfig } from "@/lib/site-config";
 import { Container, JsonLd, NextStep, Prose, Section } from "@/components/content/blocks";
 import { Hero } from "@/components/content/visuals";
+import { BlogCover } from "@/components/content/BlogCover";
 
 export const dynamicParams = false;
 
@@ -26,9 +27,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const meta = buildMetadata({ path: post.path, title: post.title, description: post.description });
   return {
     ...meta,
+    twitter: { card: "summary_large_image", title: post.title, description: post.description, images: [{ url: absoluteUrl(post.path) + "cover.png", alt: post.coverAlt }] },
     openGraph: {
       ...meta.openGraph,
       type: "article",
+      images: [{ url: absoluteUrl(post.path) + "cover.png", width: 1200, height: 630, alt: post.coverAlt }],
       publishedTime: post.date,
       modifiedTime: post.updated ?? post.date,
     },
@@ -52,6 +55,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     dateModified: post.updated ?? post.date,
     inLanguage: siteConfig.locale,
     mainEntityOfPage: absoluteUrl(post.path),
+    image: absoluteUrl(post.path) + "cover.png",
     author: { "@type": "Organization", name: siteConfig.name, url: absoluteUrl("/") },
     publisher: { "@type": "Organization", name: siteConfig.name, url: absoluteUrl("/") },
   };
@@ -62,7 +66,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       <Hero
         breadcrumbs={[
           { name: "Blog", path: PAGES.blog.path },
-          { name: post.title, path: post.path },
+          { name: post.coverLabel, path: post.path },
         ]}
         title={post.title}
         intro={post.description}
@@ -78,7 +82,12 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             · {post.readingMinutes} min de leitura
           </>
         }
+        overlap
       />
+
+      <Container className="relative -mt-24">
+        <BlogCover label={post.coverLabel} month={post.coverMonth} alt={post.coverAlt} caption={post.coverCaption} className="mx-auto max-w-4xl" />
+      </Container>
 
       <Container className="mt-12">
         <article>

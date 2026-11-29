@@ -2,7 +2,9 @@ import fs from "node:fs";
 import path from "node:path";
 import { marked } from "marked";
 import { PAGES, type PageKey } from "@/data/pages";
-import { formatDayMonthYear, parseISO } from "./dates";
+import { MONTHS, formatDayMonthYear, parseISO } from "./dates";
+import { joinPt } from "./format";
+import { monthGrid, parseYearMonth } from "./month-grid";
 
 /**
  * Blog em arquivos Markdown: content/blog/<slug>.md
@@ -21,6 +23,28 @@ export interface BlogPost {
   tool?: PageKey;
   readingMinutes: number;
   html: string;
+  /** Capa: texto curto em destaque na imagem (ex.: "Feriados 2027"). Padrão: o título. */
+  coverLabel: string;
+  /** Capa: mês do calendário mostrado na imagem ("aaaa-mm"). */
+  coverMonth?: { year: number; month: number };
+  /** Legenda visível abaixo da capa (explica o que a imagem mostra). */
+  coverCaption?: string;
+  /** Texto alternativo da capa: descreve a imagem (gerado automaticamente ou definido em coverAlt). */
+  coverAlt: string;
+}
+
+/** Descreve a capa para quem não pode vê-la, a partir do calendário real do mês. */
+function describeCover(label: string, month: { year: number; month: number } | null): string {
+  const base = `Capa “${label}”`;
+  if (!month) return `${base}.`;
+  const cells = monthGrid(month.year, month.month).flat();
+  const feriados = cells.filter((c) => c?.kind === "feriado").map((c) => String(c!.day));
+  const pontos = cells.filter((c) => c?.kind === "ponto-facultativo").map((c) => String(c!.day));
+  const name = `${MONTHS[month.month - 1]} de ${month.year}`;
+  const parts: string[] = [];
+  if (feriados.length) parts.push(`${feriados.length === 1 ? "o feriado do dia" : "os feriados dos dias"} ${joinPt(feriados)} em destaque`);
+  if (pontos.length) parts.push(`${pontos.length === 1 ? "o ponto facultativo do dia" : "os pontos facultativos dos dias"} ${joinPt(pontos)}`);
+  return `${base}: calendário de ${name}${parts.length ? " com " + joinPt(parts) : ""}.`;
 }
 
 const BLOG_DIR = path.join(process.cwd(), "content", "blog");
@@ -56,6 +80,10 @@ function readPost(file: string): (BlogPost & { draft: boolean }) | null {
     throw new Error(`content/blog/${file}: tool "${data.tool}" não existe. Use: ${Object.keys(PAGES).join(", ")}.`);
   }
 
+  if (data.coverMonth && !parseYearMonth(data.coverMonth)) {
+    throw new Error(`content/blog/${file}: "coverMonth" deve estar no formato aaaa-mm.`);
+  }
+
   const words = body.split(/\s+/).filter(Boolean).length;
   return {
     slug,
@@ -70,6 +98,10 @@ function readPost(file: string): (BlogPost & { draft: boolean }) | null {
     html: (marked.parse(body, { gfm: true, async: false }) as string)
       .replace(/<table>/g, '<div class="table-wrap"><table>')
       .replace(/<\/table>/g, "</table></div>"),
+    coverLabel: data.coverLabel || data.title,
+    coverMonth: parseYearMonth(data.coverMonth) ?? undefined,
+    coverCaption: data.coverCaption || undefined,
+    coverAlt: data.coverAlt || describeCover(data.coverLabel || data.title, parseYearMonth(data.coverMonth)),
     draft: data.draft === "true",
   };
 }

@@ -37,7 +37,21 @@ Texto, **negrito**, [link interno](/contador-de-dias-uteis/) e listas:
 | `date`        | sim         | Data de publicação, formato `aaaa-mm-dd`                                    |
 | `updated`     | não         | Data da última atualização, formato `aaaa-mm-dd`                            |
 | `tool`        | não         | Ferramenta recomendada no fim: `home`, `uteis`, `somar`, `faltam`, `semanas`, `corridosUteis`, `feriados` |
+| `coverLabel`  | não         | Texto curto em destaque na imagem de capa (ex.: `Feriados 2027`). Padrão: o título |
+| `coverMonth`  | não         | Mês do calendário desenhado na capa, formato `aaaa-mm` (feriados destacados automaticamente) |
+| `coverCaption`| não         | Legenda visível abaixo da capa (explica o que a imagem mostra)              |
+| `coverAlt`    | não         | Texto alternativo da capa. Se ficar vazio, é gerado automaticamente a partir do calendário |
 | `draft`       | não         | `true` para esconder o artigo (rascunho)                                    |
+
+## Imagens
+
+A capa de cada artigo e a imagem de compartilhamento (WhatsApp, Facebook) são geradas automaticamente a partir de `coverLabel` e `coverMonth`.
+
+Para imagens extras dentro do texto, coloque o arquivo em `public/blog/` (de preferência `.webp` ou `.png`, até ~200 KB) e use:
+
+```markdown
+![Descrição da imagem para quem não pode vê-la](/blog/nome-do-arquivo.webp)
+```
 
 ## Regras
 
