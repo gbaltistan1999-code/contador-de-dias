@@ -31,6 +31,7 @@ export const siteConfig = {
 
   /** Perfis oficiais nas redes sociais (rodapé + schema Organization "sameAs"). Deixe vazio o que não existir. */
   socialLinks: {
+    facebook: "https://www.facebook.com/profile.php?id=61597188805140",
     pinterest: "https://www.pinterest.com/cdedias/",
   } as Record<string, string>,
 
