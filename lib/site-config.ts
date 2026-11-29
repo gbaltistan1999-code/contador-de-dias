@@ -34,6 +34,7 @@ export const siteConfig = {
     instagram: "https://www.instagram.com/contadordedias1/",
     facebook: "https://www.facebook.com/profile.php?id=61597188805140",
     pinterest: "https://www.pinterest.com/cdedias/",
+    youtube: "https://www.youtube.com/channel/UCqiZ0ww8PVZQhMTLpMDt1TQ",
   } as Record<string, string>,
 
   /** E-mail de contato. Enquanto estiver vazio, o site mostra "e-mail em breve". Nunca invente um endereço. */
