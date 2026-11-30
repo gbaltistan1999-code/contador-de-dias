@@ -157,6 +157,42 @@ summary::-webkit-details-marker {
   display: none;
 }
 
+/* "Salvar PDF": imprime só o cartão de resultado copiado para #print-root */
+#print-root {
+  display: none;
+}
+@media print {
+  html[data-printing] body > *:not(#print-root) {
+    display: none !important;
+  }
+  html[data-printing] #print-root {
+    display: block;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  #print-root [data-print-hide],
+  #print-root .sr-only {
+    display: none !important;
+  }
+  #print-root [data-result-card] {
+    box-shadow: none;
+    border: 1px solid var(--color-line-strong);
+  }
+  #print-root .print-brand {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 18px;
+    color: var(--color-brand-dark);
+    margin: 0 0 12px;
+  }
+  #print-root .print-note {
+    font-size: 11px;
+    color: var(--color-muted);
+    margin-top: 12px;
+    word-break: break-all;
+  }
+}
+
 dialog::backdrop {
   background: rgb(8 42 32 / 0.55);
 }

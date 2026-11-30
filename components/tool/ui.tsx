@@ -2,7 +2,7 @@
 
 import { forwardRef, useId, useRef, useState, type ReactNode, type RefObject } from "react";
 import { usePathname } from "next/navigation";
-import { AlertTriangle, ArrowRight, CalendarDays, Check, Copy, Info, Link2, MessageCircle } from "lucide-react";
+import { AlertTriangle, ArrowRight, CalendarDays, Check, Copy, FileDown, Info, Link2, MessageCircle } from "lucide-react";
 import { buildToolUrl, whatsappUrl, withSlash } from "@/lib/links";
 import { siteConfig } from "@/lib/site-config";
 
@@ -328,6 +328,39 @@ export function ResultActions({ summary, params }: { summary: string | null; par
           <Copy className="h-4 w-4" aria-hidden="true" />
           Copiar resultado
         </button>
+        <button
+          type="button"
+          disabled={disabled}
+          className={`${btn} text-ink-soft`}
+          title="Abre a janela de impressão: escolha “Salvar como PDF”"
+          onClick={(e) => {
+            // Imprime só este cartão de resultado (o navegador oferece "Salvar como PDF"). Sem biblioteca extra.
+            const card = e.currentTarget.closest<HTMLElement>("[data-result-card]");
+            if (!card) return;
+            document.getElementById("print-root")?.remove();
+            const root = document.createElement("div");
+            root.id = "print-root";
+            const header = document.createElement("p");
+            header.className = "print-brand";
+            header.textContent = `${siteConfig.name} · ${siteConfig.url.replace("https://", "")}`;
+            const footer = document.createElement("p");
+            footer.className = "print-note";
+            footer.textContent = `Gerado em ${new Date().toLocaleDateString("pt-BR")}. Resultado informativo: confirme prazos importantes. Link: ${buildToolUrl(siteConfig.url, pathname, params)}`;
+            root.append(header, card.cloneNode(true), footer);
+            document.body.append(root);
+            document.documentElement.setAttribute("data-printing", "");
+            const cleanup = () => {
+              root.remove();
+              document.documentElement.removeAttribute("data-printing");
+              window.removeEventListener("afterprint", cleanup);
+            };
+            window.addEventListener("afterprint", cleanup);
+            window.print();
+          }}
+        >
+          <FileDown className="h-4 w-4" aria-hidden="true" />
+          Salvar PDF
+        </button>
       </div>
       <p role="status" aria-live="polite" className={`min-h-5 text-xs font-semibold ${status?.kind === "erro" ? "text-red-700" : "text-accent-strong"}`}>
         {status && (
@@ -346,10 +379,15 @@ export const ResultCard = forwardRef<
   { actions?: ReactNode; srSummary: string; children: ReactNode; title?: string }
 >(function ResultCard({ actions, srSummary, children, title = "Resultado" }, ref) {
   return (
-    <div ref={ref} tabIndex={-1} className="@container overflow-hidden rounded-2xl bg-white shadow-soft outline-none focus-visible:ring-2 focus-visible:ring-accent">
+    <div
+      ref={ref}
+      tabIndex={-1}
+      data-result-card=""
+      className="@container overflow-hidden rounded-2xl bg-white shadow-soft outline-none focus-visible:ring-2 focus-visible:ring-accent"
+    >
       <div className="flex flex-col gap-2 border-b border-line bg-field px-4 py-3 @lg:flex-row @lg:items-start @lg:justify-between sm:px-6">
         <h2 className="pt-2 font-display text-lg font-bold text-brand-dark">{title}</h2>
-        {actions}
+        <div data-print-hide="">{actions}</div>
       </div>
       <p className="sr-only" aria-live="polite">
         {srSummary}

@@ -38,12 +38,33 @@ export default function HomePage() {
       <Hero
         home
         overlap
-        eyebrow="Contar dias entre datas"
-        title="Contador de Dias"
+        eyebrow="Dias corridos e dias úteis"
+        title="Contador de Dias entre Datas"
         intro="Descubra quantos dias existem entre duas datas, quantos são dias úteis, que data cai daqui a X dias e quanto falta para o seu próximo evento — grátis e sem cadastro."
       />
       <ToolOverlap>
         <DayCounterTool buildDay={buildDay} sidebarExtra={<ShortcutsCard />} />
+        <nav aria-label="Outras ferramentas" className="mt-5 flex flex-wrap items-center justify-center gap-2">
+          <span className="mr-1 text-sm font-semibold text-muted">Outras ferramentas:</span>
+          {(["uteis", "somar", "faltam", "semanas", "feriados"] as const).map((key) => {
+            const label = {
+              uteis: "Contador de dias úteis",
+              somar: "Somar dias a uma data",
+              faltam: "Quantos dias faltam",
+              semanas: "Semanas entre datas",
+              feriados: "Feriados nacionais",
+            }[key];
+            return (
+              <Link
+                key={key}
+                href={PAGES[key].path}
+                className="inline-flex min-h-11 items-center rounded-full border border-line bg-white px-4 text-sm font-semibold text-ink-soft shadow-soft hover:border-accent hover:text-accent-strong"
+              >
+                {label}
+              </Link>
+            );
+          })}
+        </nav>
       </ToolOverlap>
 
       <AdSlot id="home-ferramenta" />
