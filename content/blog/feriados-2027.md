@@ -2,6 +2,7 @@
 title: Feriados 2027: Calendário Completo e Feriados Prolongados
 description: Veja todos os feriados nacionais de 2027 com dia da semana, os feriados prolongados do ano, os pontos facultativos e quantos dias úteis 2027 terá.
 date: 2026-11-29
+updated: 2026-12-01
 tool: feriados
 coverLabel: Feriados 2027
 coverMonth: 2027-11
@@ -117,7 +118,7 @@ São 10 feriados nacionais. Como três deles caem no sábado, apenas 7 caem em d
 
 ### Carnaval é feriado em 2027?
 
-Não em âmbito nacional. A segunda e a terça de Carnaval (8 e 9 de fevereiro) são pontos facultativos no calendário federal. Em alguns estados e cidades, porém, o Carnaval é feriado por lei local.
+Não em âmbito nacional. A segunda e a terça de Carnaval (8 e 9 de fevereiro) são pontos facultativos no calendário federal. Em alguns estados e cidades, porém, o Carnaval é feriado por lei local. Veja o calendário dia a dia e as datas dos próximos anos em [Carnaval 2027: datas, quando começa e quantos dias faltam](/blog/carnaval-2027/).
 
 ### Quando é a Páscoa em 2027?
 
