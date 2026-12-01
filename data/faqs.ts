@@ -202,3 +202,29 @@ export const FERIADOS_FAQS: FaqItem[] = [
       "Não. A tabela mostra apenas feriados e pontos facultativos nacionais. Feriados estaduais e municipais variam conforme o local e devem ser consultados no calendário oficial do seu estado ou cidade.",
   },
 ];
+
+export const DIA_SEMANA_FAQS: FaqItem[] = [
+  {
+    question: "Como descobrir o dia da semana de uma data?",
+    answer:
+      "Informe a data na ferramenta desta página e o dia da semana aparece na hora, junto com a data por extenso, o dia do ano e a semana ISO. Funciona para datas passadas e futuras, de 1000 a 9999.",
+  },
+  {
+    question: "Em que dia da semana foi a Independência do Brasil?",
+    answer: "O 7 de setembro de 1822 foi um sábado. A Lei Áurea foi assinada em um domingo, 13 de maio de 1888, e a República foi proclamada em uma sexta-feira, 15 de novembro de 1889.",
+  },
+  {
+    question: "Em que dia da semana cai o Natal de 2027?",
+    answer: "O Natal de 2027, 25 de dezembro, cai em um sábado. Em 2026, o Natal é numa sexta-feira.",
+  },
+  {
+    question: "Por que a mesma data muda de dia da semana a cada ano?",
+    answer:
+      "Porque um ano comum tem 365 dias, ou seja, 52 semanas e 1 dia. Por isso a mesma data avança um dia da semana por ano, e dois dias quando passa por um 29 de fevereiro de ano bissexto.",
+  },
+  {
+    question: "A ferramenta funciona para datas muito antigas?",
+    answer:
+      "Sim, mas com uma ressalva: datas anteriores a 15 de outubro de 1582 são calculadas no calendário gregoriano estendido para trás. Na época, Portugal e o Brasil usavam o calendário juliano, então documentos históricos podem trazer outro dia da semana. A chegada de Cabral, em 22 de abril de 1500, por exemplo, foi uma quarta-feira no calendário da época.",
+  },
+];

@@ -12,6 +12,9 @@ import {
   toISO,
   weekday,
   weekdayName,
+  weekdayWithArticle,
+  sameDateInYears,
+  GREGORIAN_START,
 } from "../lib/dates";
 import { formatPeriod, formatWeeks } from "../lib/format";
 import { countBetween } from "../lib/calculations";
@@ -65,6 +68,32 @@ describe("conversão de datas", () => {
     expect(formatBR(d("2027-02-25"))).toBe("25/02/2027");
     expect(formatLong(d("2027-02-25"))).toBe("quinta-feira, 25 de fevereiro de 2027");
     expect(formatLong(d("2026-12-01"))).toBe("terça-feira, 1º de dezembro de 2026");
+  });
+});
+
+describe("dia da semana de datas históricas e futuras", () => {
+  it("bate com datas conhecidas", () => {
+    expect(weekdayName(d("1822-09-07"))).toBe("sábado"); // Independência
+    expect(weekdayName(d("1888-05-13"))).toBe("domingo"); // Lei Áurea
+    expect(weekdayName(d("1889-11-15"))).toBe("sexta-feira"); // Proclamação da República
+    expect(weekdayName(d("2027-12-25"))).toBe("sábado");
+  });
+
+  it("usa artigo correto", () => {
+    expect(weekdayWithArticle(d("1998-05-14"))).toBe("uma quinta-feira");
+    expect(weekdayWithArticle(d("2027-12-25"))).toBe("um sábado");
+    expect(weekdayWithArticle(d("1888-05-13"))).toBe("um domingo");
+  });
+
+  it("mesma data em outros anos, inclusive 29/02", () => {
+    const list = sameDateInYears(d("2028-02-29"), 2028, 5);
+    expect(list.map((x) => (x.date === null ? null : toISO(x.date)))).toEqual(["2028-02-29", null, null, null, "2032-02-29"]);
+    expect(sameDateInYears(d("1998-05-14"), 2027, 1)[0].date).toBe(d("2027-05-14"));
+  });
+
+  it("marca o início do calendário gregoriano", () => {
+    expect(toISO(GREGORIAN_START)).toBe("1582-10-15");
+    expect(weekdayName(GREGORIAN_START)).toBe("sexta-feira");
   });
 });
 

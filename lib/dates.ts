@@ -197,6 +197,24 @@ export function diffYearsMonthsDays(a: DayNumber, b: DayNumber): YearsMonthsDays
   return { years: Math.floor(months / 12), months: months % 12, days };
 }
 
+/** Primeiro dia do calendário gregoriano (15/10/1582). Antes disso, Portugal e o Brasil usavam o calendário juliano. */
+export const GREGORIAN_START: DayNumber = fromCivil(1582, 10, 15);
+
+/** Artigo + nome do dia: "uma quinta-feira", "um sábado". */
+export function weekdayWithArticle(dayNumber: DayNumber): string {
+  const wd = weekday(dayNumber);
+  return `${wd === 0 || wd === 6 ? "um" : "uma"} ${WEEKDAYS[wd]}`;
+}
+
+/** A mesma data (dia/mês) em vários anos; null quando a data não existe naquele ano (29/02 em ano comum). */
+export function sameDateInYears(dayNumber: DayNumber, fromYear: number, count: number): { year: number; date: DayNumber | null }[] {
+  const { month, day } = toCivil(dayNumber);
+  return Array.from({ length: count }, (_, i) => {
+    const year = fromYear + i;
+    return { year, date: isValidCivil(year, month, day) ? fromCivil(year, month, day) : null };
+  });
+}
+
 export function todayLocal(now: Date = new Date()): DayNumber {
   return fromCivil(now.getFullYear(), now.getMonth() + 1, now.getDate());
 }

@@ -78,6 +78,17 @@ export const PAGES = {
     hasTool: true,
     priority: 0.7,
   },
+  diaSemana: {
+    path: "/dia-da-semana/",
+    label: "Dia da semana",
+    title: "Que Dia da Semana Foi? Descubra o Dia de Qualquer Data",
+    description:
+      "Descubra em que dia da semana caiu ou vai cair qualquer data: aniversário, data histórica ou feriado. Veja também o dia do ano e a semana.",
+    summary: "Em que dia da semana caiu (ou vai cair) qualquer data.",
+    group: "ferramenta",
+    hasTool: true,
+    priority: 0.8,
+  },
   corridosUteis: {
     path: "/dias-corridos-e-dias-uteis/",
     label: "Dias corridos x úteis",
@@ -174,5 +185,5 @@ export type PageKey = keyof typeof PAGES;
 export const ALL_PAGES: SitePage[] = Object.values(PAGES);
 
 export const MAIN_NAV: PageKey[] = ["home", "uteis", "somar", "faltam", "sobre"];
-export const FOOTER_TOOLS: PageKey[] = ["home", "uteis", "somar", "faltam", "semanas", "corridosUteis", "feriados"];
+export const FOOTER_TOOLS: PageKey[] = ["home", "uteis", "somar", "faltam", "semanas", "diaSemana", "corridosUteis", "feriados"];
 export const FOOTER_INSTITUTIONAL: PageKey[] = ["sobre", "contato", "privacidade", "termos", "cookies", "aviso"];
