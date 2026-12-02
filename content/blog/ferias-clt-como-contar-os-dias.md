@@ -1,0 +1,110 @@
+---
+title: "Férias CLT: Como Contar os Dias e Calcular as Datas"
+description: Veja como contar os 30 dias de férias, quando é a data de retorno, os prazos de aviso e pagamento, a divisão em até 3 períodos e os dias proibidos.
+date: 2026-12-02
+tool: somar
+coverLabel: Férias CLT
+coverMonth: 2027-01
+coverAlt: Capa “Férias CLT”: calendário de janeiro de 2027, com o feriado do dia 1º em destaque.
+coverCaption: Exemplo: férias de 30 dias começando na segunda-feira, 4 de janeiro de 2027, terminam em 2 de fevereiro, com retorno no dia 3.
+---
+
+Pela CLT, quem trabalha com carteira assinada tem direito a **30 dias corridos de férias** a cada 12 meses de trabalho. A contagem parece simples, mas gera muitas dúvidas: quando termina o período, qual é o dia de voltar, até quando a empresa precisa avisar e pagar, e em quais dias as férias não podem começar. Este guia responde a tudo isso, com exemplos de datas de 2027.
+
+## Férias são contadas em dias corridos
+
+Os dias de férias são **corridos**: entram na conta sábados, domingos e feriados que caírem no período. O primeiro dia de férias já conta como o dia 1.
+
+**Exemplo:** férias de 30 dias começando na **segunda-feira, 4 de janeiro de 2027**:
+
+- **Último dia de férias:** terça-feira, 2 de fevereiro de 2027;
+- **Retorno ao trabalho:** quarta-feira, 3 de fevereiro de 2027.
+
+Um jeito fácil de achar o dia de retorno é **somar a quantidade de dias de férias à data de início**. Faça a conta na calculadora de somar dias: [04/01/2027 + 30 dias = 03/02/2027](/somar-dias-a-uma-data/?modo=somar&data=2027-01-04&dias=30#contador). O resultado é o dia em que você volta ao trabalho.
+
+## Período aquisitivo e período concessivo
+
+- **Período aquisitivo:** são os 12 meses de trabalho que dão direito às férias (art. 130 da CLT). Se você foi contratado em 10 de março de 2026, completa o primeiro período aquisitivo em 9 de março de 2027.
+- **Período concessivo:** são os 12 meses seguintes, dentro dos quais a empresa deve conceder as férias (art. 134). No exemplo acima, as férias precisam ser concedidas até março de 2028.
+
+Se a empresa conceder as férias **depois** do fim do período concessivo, ela deve pagá-las **em dobro** (art. 137 da CLT).
+
+## Faltas podem reduzir os dias de férias
+
+O número de dias depende das faltas **sem justificativa** durante o período aquisitivo (art. 130 da CLT):
+
+| Faltas injustificadas no período aquisitivo | Dias de férias |
+| --- | --- |
+| até 5 | 30 dias corridos |
+| de 6 a 14 | 24 dias corridos |
+| de 15 a 23 | 18 dias corridos |
+| de 24 a 32 | 12 dias corridos |
+| mais de 32 | perde o direito às férias daquele período |
+
+Faltas justificadas, como as previstas em lei ou abonadas por atestado médico, não entram nessa conta.
+
+## Prazos de aviso e de pagamento
+
+Dois prazos são contados para trás a partir do primeiro dia de férias:
+
+- **Aviso:** a empresa deve comunicar as férias **por escrito, com pelo menos 30 dias de antecedência** (art. 135 da CLT);
+- **Pagamento:** o valor das férias, com o **adicional de um terço** garantido pela Constituição, deve ser pago **até 2 dias antes do início** (art. 145 da CLT).
+
+| Início das férias | Avisar até | Pagar até |
+| --- | --- | --- |
+| seg 04/01/2027 | 05/12/2026 | 02/01/2027 |
+| seg 01/03/2027 | 30/01/2027 | 27/02/2027 |
+| seg 05/07/2027 | 05/06/2027 | 03/07/2027 |
+
+Para fazer essa conta com outras datas, use a opção “Subtrair” na [calculadora de somar dias](/somar-dias-a-uma-data/): informe o primeiro dia de férias e subtraia 30 dias (aviso) ou 2 dias (pagamento).
+
+## Dá para dividir as férias?
+
+Sim. Desde a reforma trabalhista de 2017, com a **concordância do empregado**, as férias podem ser divididas em **até três períodos** (art. 134, § 1º, da CLT):
+
+- um período precisa ter **pelo menos 14 dias corridos**;
+- os outros dois, **pelo menos 5 dias corridos** cada.
+
+Exemplos válidos para 30 dias: 14 + 10 + 6, 15 + 15, ou 20 + 5 + 5. Já 10 + 10 + 10 **não é permitido**, porque nenhum período chega a 14 dias.
+
+**Exemplo:** um período de 14 dias começando na segunda-feira, 1º de março de 2027, termina no domingo, 14 de março, e o retorno é na segunda-feira, 15 de março.
+
+## Os dias em que as férias não podem começar
+
+A CLT proíbe que as férias comecem nos **2 dias que antecedem um feriado ou o dia de descanso semanal remunerado** (art. 134, § 3º). Para quem descansa aos domingos, isso significa que as férias não podem começar na **sexta-feira nem no sábado**.
+
+Em dezembro de 2027, por exemplo, o Natal cai em um sábado. Por isso, as férias não podem começar na **quinta-feira, 23/12**, nem na **sexta-feira, 24/12**. O mesmo vale para **30 e 31/12**, por causa do Ano Novo de 2028, que também cai em um sábado. Veja todos os feriados do próximo ano em [Feriados 2027: calendário completo e feriados prolongados](/blog/feriados-2027/).
+
+## Vender 10 dias de férias (abono pecuniário)
+
+O trabalhador pode **converter um terço das férias em dinheiro** — nas férias de 30 dias, isso equivale a 10 dias. É o chamado abono pecuniário (art. 143 da CLT). O pedido precisa ser feito **até 15 dias antes do fim do período aquisitivo**. Nesse caso, o descanso é de 20 dias, e os outros 10 são trabalhados e pagos.
+
+## Férias coletivas
+
+A empresa também pode dar **férias coletivas** a todos os funcionários ou a um setor (arts. 139 a 141 da CLT). Elas podem ser divididas em até **dois períodos por ano**, desde que nenhum tenha menos de **10 dias corridos**, e precisam ser comunicadas ao órgão do Ministério do Trabalho e ao sindicato com pelo menos **15 dias de antecedência**. São comuns entre o Natal e o Ano Novo.
+
+## Perguntas frequentes
+
+### Férias são contadas em dias corridos ou úteis?
+
+Em dias corridos. Sábados, domingos e feriados dentro do período de férias entram na contagem.
+
+### Como calcular o dia de volta das férias?
+
+Some a quantidade de dias de férias à data de início. Férias de 30 dias que começam em 04/01/2027 terminam em 02/02/2027, e o retorno é em 03/02/2027.
+
+### Férias podem começar na sexta-feira?
+
+Para quem tem o domingo como dia de descanso semanal, não: as férias não podem começar nos 2 dias antes do descanso semanal ou de um feriado, ou seja, na sexta e no sábado.
+
+### Quando a empresa deve pagar as férias?
+
+Até 2 dias antes do início das férias, incluindo o adicional de um terço sobre o salário.
+
+### Posso dividir as férias em três vezes?
+
+Sim, se você concordar. Um dos períodos precisa ter pelo menos 14 dias corridos, e os demais, pelo menos 5 dias corridos cada.
+
+---
+
+*Este artigo é informativo e resume as regras gerais da CLT. Convenções coletivas, contratos e situações específicas (como empregados domésticos ou trabalho em regime de tempo parcial) podem ter regras próprias. Em caso de dúvida, consulte o RH da empresa, o sindicato da sua categoria ou um advogado trabalhista.*
