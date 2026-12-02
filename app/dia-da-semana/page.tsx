@@ -116,6 +116,11 @@ export default function DiaDaSemanaPage() {
             seria um domingo.
           </p>
 
+          <p>
+            Quer saber por que em português os dias se chamam segunda, terça e quarta-feira? Leia o artigo{" "}
+            <Link href="/blog/dias-da-semana/">dias da semana: nomes, ordem e origem</Link>, que também traz os nomes em inglês e espanhol.
+          </p>
+
           <h2>Outras ferramentas de datas</h2>
           <p>
             Para saber quantos dias existem entre duas datas, use o <Link href={PAGES.home.path}>contador de dias</Link>. Para descobrir a
