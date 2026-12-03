@@ -69,7 +69,7 @@ export default function DiasUteisPage() {
             Consciência Negra), o 15º dia útil cai em <strong>terça-feira, 08/12/2026</strong>. Se fossem 15 dias corridos, a data
             seria 01/12/2026 — uma semana de diferença.
           </p>
-          <h3>Quantos dias úteis tem 2026?</h3>
+          <h3>O ano de 2026 inteiro: 252 dias úteis</h3>
           <p>
             Com semana de segunda a sexta e apenas feriados nacionais, 2026 tem <strong>252 dias úteis</strong>: 365 dias, menos 104
             dias de fim de semana, menos 9 feriados que caem em dias de semana (o 15 de novembro cai num domingo). Considerando também
