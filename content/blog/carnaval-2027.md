@@ -36,7 +36,7 @@ Na prática, isso significa:
 - **Estados e municípios:** cada um decide. Alguns declaram o Carnaval feriado por lei local; outros apenas decretam ponto facultativo para seus servidores.
 - **Empresas privadas:** se não houver feriado estadual ou municipal nem regra em acordo ou convenção coletiva, o Carnaval é **dia normal de trabalho**. A empresa pode liberar os funcionários, combinar compensação de horas ou manter o expediente.
 
-Como as regras mudam de cidade para cidade, confira o calendário oficial do seu município e as regras da sua categoria antes de planejar a folga. A lista completa de feriados e pontos facultativos do ano está no artigo [Feriados 2027: calendário completo e feriados prolongados](/blog/feriados-2027/).
+Como as regras mudam de cidade para cidade, confira o calendário oficial do seu município e as regras da sua categoria antes de planejar a folga. A lista completa de feriados e pontos facultativos do ano está no artigo [Feriados 2027: calendário completo e feriados prolongados](/blog/feriados-2027/). Os feriados nacionais deste ano e do próximo, com o dia da semana de cada um, estão na página de [feriados nacionais](/feriados-nacionais/).
 
 ## Por que a data do Carnaval muda todo ano?
 

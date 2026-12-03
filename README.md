@@ -58,7 +58,8 @@ Cores e fontes são tokens em [`app/globals.css`](app/globals.css) (`@theme`). A
 1. Leia a portaria do Ministério da Gestão (MGI) com os feriados e pontos facultativos do ano seguinte.
 2. Se houver feriado nacional novo ou alterado, edite `FIXED_HOLIDAYS` ou os móveis em [`lib/holidays.ts`](lib/holidays.ts) e adicione um teste em `tests/holidays.test.ts`.
 3. Atualize `holidaysVerifiedOn` e `holidaysSource` em `lib/site-config.ts`.
-4. Rode `npm test`, depois `npm run build`, e publique.
+4. Revise os artigos do blog com ano no título (hoje: `feriados-2027`, `quinto-dia-util-2027`, `carnaval-2027`). Confira as datas com a portaria e preencha `updated:` no artigo alterado. Para o ano seguinte, escreva um artigo novo (por exemplo, `feriados-2028`) em vez de trocar o ano no endereço antigo, e ligue o artigo antigo ao novo.
+5. Rode `npm test`, depois `npm run build`, e publique.
 
 Pontos facultativos extras de cada ano (emendas, Dia do Servidor, tardes de 24/12 e 31/12) **não** são incluídos de propósito. Feriados estaduais podem ser adicionados com um `HolidayProvider` passado em `extraHolidays`.
 

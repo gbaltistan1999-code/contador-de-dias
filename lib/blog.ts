@@ -121,6 +121,35 @@ export function getPost(slug: string): BlogPost | undefined {
   return getAllPosts().find((p) => p.slug === slug);
 }
 
+/** Caminhos internos (sem query nem âncora) para os quais o artigo aponta. */
+function internalLinks(post: BlogPost): Set<string> {
+  const links = new Set<string>();
+  for (const match of post.html.matchAll(/href="(\/[^"#?]*)/g)) links.add(match[1]);
+  return links;
+}
+
+/**
+ * Artigos relacionados por assunto: links entre os dois artigos, mesma ferramenta
+ * e ferramentas em comum. Empates ficam com o mais recente.
+ */
+export function getRelatedPosts(post: BlogPost, limit = 4): BlogPost[] {
+  const own = internalLinks(post);
+  return getAllPosts()
+    .filter((p) => p.slug !== post.slug)
+    .map((p) => {
+      const theirs = internalLinks(p);
+      let score = 0;
+      if (own.has(p.path)) score += 3;
+      if (theirs.has(post.path)) score += 2;
+      if (post.tool && p.tool === post.tool) score += 2;
+      for (const link of theirs) if (!link.startsWith("/blog/") && own.has(link)) score += 1;
+      return { p, score };
+    })
+    .sort((a, b) => b.score - a.score) // sort estável: mantém a ordem por data nos empates
+    .slice(0, limit)
+    .map(({ p }) => p);
+}
+
 export function hasPosts(): boolean {
   return getAllPosts().length > 0;
 }

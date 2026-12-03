@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ChevronRight } from "lucide-react";
 import { PAGES } from "@/data/pages";
-import { formatPostDate, getAllPosts, getPost } from "@/lib/blog";
+import { formatPostDate, getAllPosts, getPost, getRelatedPosts } from "@/lib/blog";
 import { absoluteUrl } from "@/lib/links";
 import { buildMetadata } from "@/lib/seo";
 import { siteConfig } from "@/lib/site-config";
@@ -41,9 +41,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {
   const post = getPost((await params).slug);
   if (!post) notFound();
-  const others = getAllPosts()
-    .filter((p) => p.slug !== post.slug)
-    .slice(0, 4);
+  const others = getRelatedPosts(post, 4);
   const tool = post.tool ? PAGES[post.tool] : PAGES.home;
 
   const articleSchema = {

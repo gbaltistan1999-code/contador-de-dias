@@ -62,7 +62,7 @@ Na prática, isso faz diferença em vários meses de 2027. Veja a comparação:
 | setembro de 2027 | 06/09 (segunda) | 08/09 (quarta) |
 | novembro de 2027 | 06/11 (sábado) | 08/11 (segunda) |
 
-Mesmo que a empresa não funcione aos sábados, a orientação é que o sábado continue entrando na contagem do prazo do salário.
+Mesmo que a empresa não funcione aos sábados, a orientação é que o sábado continue entrando na contagem do prazo do salário. Para ver quais prazos usam dias úteis e quais usam dias corridos, consulte o guia [dias corridos e dias úteis](/dias-corridos-e-dias-uteis/).
 
 ## E quando o quinto dia útil cai em um sábado?
 

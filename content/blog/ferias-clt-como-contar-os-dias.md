@@ -13,7 +13,7 @@ Pela CLT, quem trabalha com carteira assinada tem direito a **30 dias corridos d
 
 ## Férias são contadas em dias corridos
 
-Os dias de férias são **corridos**: entram na conta sábados, domingos e feriados que caírem no período. O primeiro dia de férias já conta como o dia 1.
+Os dias de férias são **corridos**: entram na conta sábados, domingos e feriados que caírem no período. O primeiro dia de férias já conta como o dia 1. A diferença entre as duas formas de contar está explicada no guia [dias corridos e dias úteis](/dias-corridos-e-dias-uteis/).
 
 **Exemplo:** férias de 30 dias começando na **segunda-feira, 4 de janeiro de 2027**:
 

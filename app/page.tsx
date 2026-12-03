@@ -1,7 +1,9 @@
 import Link from "next/link";
-import { Baby, Briefcase, CalendarCheck, FolderKanban, Info, ListChecks, PartyPopper, Plane, Receipt } from "lucide-react";
+import { Baby, Briefcase, CalendarCheck, ChevronRight, FolderKanban, Info, ListChecks, PartyPopper, Plane, Receipt } from "lucide-react";
 import { PAGES } from "@/data/pages";
 import { HOME_FAQS } from "@/data/faqs";
+import { getAllPosts } from "@/lib/blog";
+import { BlogCover } from "@/components/content/BlogCover";
 import { getBuildDay } from "@/lib/build-date";
 import { organizationSchema, pageMetadata, webApplicationSchema, webPageSchema, websiteSchema } from "@/lib/seo";
 import { siteConfig } from "@/lib/site-config";
@@ -30,6 +32,7 @@ export const metadata = pageMetadata("home");
 export default function HomePage() {
   const buildDay = getBuildDay();
   const page = PAGES.home;
+  const posts = getAllPosts().slice(0, 3);
 
   return (
     <>
@@ -270,6 +273,44 @@ export default function HomePage() {
           <UpcomingEvents buildDay={buildDay} limit={5} />
         </div>
       </Section>
+
+      {posts.length > 0 && (
+        <Section
+          id="artigos-recentes"
+          title="Artigos recentes"
+          intro="Guias práticos sobre feriados, dias úteis e datas, com exemplos e tabelas prontas."
+        >
+          <ul className="grid gap-5 md:grid-cols-3">
+            {posts.map((post) => (
+              <li key={post.slug}>
+                <Link
+                  href={post.path}
+                  className="group flex h-full flex-col rounded-3xl border border-line bg-white p-4 shadow-soft transition hover:border-accent"
+                >
+                  <BlogCover label={post.coverLabel} month={post.coverMonth} showCaption={false} />
+                  <h3 className="mt-4 px-1 font-display text-lg font-bold leading-snug text-brand-dark group-hover:text-accent-strong">
+                    {post.title}
+                  </h3>
+                  <p className="mt-2 flex-1 px-1 text-[15px] leading-relaxed text-ink-soft">{post.description}</p>
+                  <span className="mt-4 inline-flex items-center gap-1 px-1 text-sm font-semibold text-accent-strong">
+                    Ler artigo
+                    <ChevronRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-6 text-center">
+            <Link
+              href={PAGES.blog.path}
+              className="inline-flex min-h-11 items-center gap-1 rounded-full border border-line bg-white px-5 text-sm font-semibold text-accent-strong shadow-soft hover:border-accent"
+            >
+              Ver todos os artigos do blog
+              <ChevronRight className="h-4 w-4" aria-hidden="true" />
+            </Link>
+          </p>
+        </Section>
+      )}
 
       <AdSlot id="home-faq" />
 
