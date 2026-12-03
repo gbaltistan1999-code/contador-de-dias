@@ -125,6 +125,16 @@ export const FALTAM_FAQS: FaqItem[] = [
       "Toque em “Natal” na ferramenta para ver o número atualizado. A tabela de próximos eventos desta página também mostra os dias restantes para Natal, Ano Novo, Carnaval e outras datas.",
   },
   {
+    question: "Faltam quantos dias para uma data específica, como 20 de dezembro?",
+    answer:
+      "Informe a data no campo “Data do evento” e o resultado aparece na hora: quantos dias faltam e a contagem regressiva em horas, minutos e segundos. Funciona para qualquer data, como o dia 20 de dezembro, 31 de outubro, um aniversário ou o fim de um prazo.",
+  },
+  {
+    question: "Quantos dias faltam para acabar o ano?",
+    answer:
+      "Os “Fatos rápidos”, ao lado da ferramenta, mostram quantos dias faltam até 31 de dezembro. Para ver quantos dias faltam para o Ano Novo (1º de janeiro), toque em “Ano Novo” na lista de datas: o número é um dia a mais, porque conta também a virada.",
+  },
+  {
     question: "Por que o horário é o de Brasília?",
     answer:
       "Para que a contagem regressiva seja igual para todos os visitantes. Se você está em outro fuso, ajuste o horário informado. O número de dias restantes usa a data do seu próprio dispositivo.",

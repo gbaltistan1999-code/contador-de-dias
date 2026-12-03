@@ -2,25 +2,27 @@
 title: "Carnaval 2027: Datas, Quando Começa e Quantos Dias Faltam"
 description: Carnaval 2027 cai em 8 e 9 de fevereiro. Veja todos os dias da folia, se é feriado, como a data é calculada e o Carnaval de 2028 a 2031.
 date: 2026-12-01
+updated: 2026-12-03
 tool: faltam
 coverLabel: Carnaval 2027
 coverMonth: 2027-02
 coverCaption: Fevereiro de 2027: segunda (8) e terça-feira (9) de Carnaval e a Quarta-feira de Cinzas (10) são pontos facultativos.
 ---
 
-O **Carnaval 2027** acontece na **segunda e na terça-feira, 8 e 9 de fevereiro de 2027**. Somando o fim de semana anterior, a folia vai de **sábado, 6 de fevereiro**, até a **Quarta-feira de Cinzas, 10 de fevereiro**. Abaixo você encontra o calendário dia a dia, a resposta para a dúvida “Carnaval é feriado?”, como a data é calculada e quando cai o Carnaval nos próximos anos.
+O **Carnaval de 2027** vai ser na **segunda e na terça-feira, 8 e 9 de fevereiro de 2027**. Somando o fim de semana anterior, a folia vai de **sábado, 6 de fevereiro**, até a **Quarta-feira de Cinzas, 10 de fevereiro**. Abaixo você encontra o calendário dia a dia, a resposta para a dúvida “Carnaval é feriado?”, como a data é calculada e quando cai o Carnaval nos próximos anos.
 
 ## Calendário do Carnaval 2027, dia a dia
 
 | Dia | Data | Situação no calendário federal |
 | --- | --- | --- |
+| Sexta-feira pré-Carnaval | 05/02/2027 | dia normal de trabalho |
 | Sábado de Carnaval | 06/02/2027 | fim de semana |
 | Domingo de Carnaval | 07/02/2027 | fim de semana |
 | Segunda-feira de Carnaval | 08/02/2027 | ponto facultativo |
 | Terça-feira de Carnaval | 09/02/2027 | ponto facultativo |
 | Quarta-feira de Cinzas | 10/02/2027 | ponto facultativo até as 14h |
 
-Para quem tem folga na segunda e na terça, são **quatro dias seguidos de descanso**, de sábado a terça. A Quarta-feira de Cinzas marca o fim da festa e o início da Quaresma; no serviço público federal, o expediente costuma começar às 14h.
+Para quem tem folga na segunda e na terça, são **quatro dias seguidos de descanso**, de sábado a terça. A **sexta-feira, 5 de fevereiro**, é um dia normal de trabalho: muitos blocos e festas já começam nela, mas ela não é feriado nem ponto facultativo no calendário federal. A Quarta-feira de Cinzas marca o fim da festa e o início da Quaresma; no serviço público federal, o expediente costuma começar às 14h.
 
 Quer acompanhar a contagem regressiva? Abra a ferramenta [quantos dias faltam para o Carnaval](/quantos-dias-faltam/?evento=carnaval#contador), que mostra os dias, horas, minutos e segundos até a terça-feira de Carnaval.
 
@@ -72,6 +74,10 @@ Uma curiosidade: em **2028**, a terça-feira de Carnaval cai em **29 de fevereir
 ### Quando é o Carnaval 2027?
 
 A segunda e a terça-feira de Carnaval são 8 e 9 de fevereiro de 2027. A festa começa no sábado, 6 de fevereiro, e termina na Quarta-feira de Cinzas, 10 de fevereiro.
+
+### A sexta-feira de Carnaval é feriado em 2027?
+
+Não. A sexta-feira, 5 de fevereiro de 2027, é um dia normal de trabalho. No calendário federal, apenas a segunda (8), a terça (9) e a manhã da Quarta-feira de Cinzas (10) são pontos facultativos.
 
 ### Quantos dias faltam para o Carnaval 2027?
 

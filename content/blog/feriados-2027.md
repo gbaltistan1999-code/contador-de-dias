@@ -2,7 +2,7 @@
 title: Feriados 2027: Calendário Completo e Feriados Prolongados
 description: Veja todos os feriados nacionais de 2027 com dia da semana, os feriados prolongados do ano, os pontos facultativos e quantos dias úteis 2027 terá.
 date: 2026-11-29
-updated: 2026-12-01
+updated: 2026-12-03
 tool: feriados
 coverLabel: Feriados 2027
 coverMonth: 2027-11
@@ -66,6 +66,25 @@ O destaque de 2027 é a sequência de **três feriados na terça-feira** (7 de s
 
 Em 2027, **Dia do Trabalho (1º de maio), Consciência Negra (20 de novembro) e Natal (25 de dezembro)** caem em um sábado. Para quem trabalha de segunda a sexta, eles não geram folga extra — a lei não transfere o feriado para outro dia. Para quem trabalha aos sábados, o descanso continua garantido nessas datas.
 
+## Feriados de 2027 mês a mês
+
+| Mês | Feriados nacionais | Pontos facultativos |
+| --- | --- | --- |
+| janeiro | 1º (sexta) — Confraternização Universal | — |
+| fevereiro | — | 8 e 9 (Carnaval), 10 (Cinzas, até 14h) |
+| março | 26 (sexta) — Paixão de Cristo | — |
+| abril | 21 (quarta) — Tiradentes | — |
+| maio | 1º (sábado) — Dia do Trabalho | 27 (quinta) — Corpus Christi |
+| junho | **nenhum** | — |
+| julho | **nenhum** | — |
+| agosto | **nenhum** | — |
+| setembro | 7 (terça) — Independência | — |
+| outubro | 12 (terça) — Nossa Senhora Aparecida | — |
+| novembro | 2 (terça) — Finados; 15 (segunda) — Proclamação da República; 20 (sábado) — Consciência Negra | — |
+| dezembro | 25 (sábado) — Natal | — |
+
+**Junho, julho e agosto de 2027 não têm nenhum feriado nacional.** Em 2026, Corpus Christi caiu em 4 de junho, mas em 2027 ele chega antes, em **27 de maio**, porque a Páscoa de 2027 é mais cedo (28 de março). Nesses meses, só podem existir feriados estaduais ou municipais — como as festas juninas, que em algumas cidades têm feriado próprio.
+
 ## Quantos dias úteis tem 2027?
 
 Contando de segunda a sexta-feira e descontando apenas os feriados nacionais, **2027 terá 254 dias úteis** — dois a mais do que 2026, que tem 252. A diferença vem do calendário: em 2027, três feriados caem no sábado, enquanto em 2026 só um caiu no fim de semana.
@@ -119,6 +138,10 @@ São 10 feriados nacionais. Como três deles caem no sábado, apenas 7 caem em d
 ### Carnaval é feriado em 2027?
 
 Não em âmbito nacional. A segunda e a terça de Carnaval (8 e 9 de fevereiro) são pontos facultativos no calendário federal. Em alguns estados e cidades, porém, o Carnaval é feriado por lei local. Veja o calendário dia a dia e as datas dos próximos anos em [Carnaval 2027: datas, quando começa e quantos dias faltam](/blog/carnaval-2027/).
+
+### Tem feriado em junho de 2027?
+
+Não há feriado nacional em junho de 2027. Corpus Christi, que em alguns anos cai em junho, será em 27 de maio de 2027. Julho e agosto de 2027 também não têm feriados nacionais.
 
 ### Quando é a Páscoa em 2027?
 
