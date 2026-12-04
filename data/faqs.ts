@@ -174,6 +174,11 @@ export const CORRIDOS_FAQS: FaqItem[] = [
     answer: "São todos os dias do calendário, sem exceção: dias de semana, sábados, domingos e feriados.",
   },
   {
+    question: "Dias corridos contam sábado e domingo?",
+    answer:
+      "Sim. Em dias corridos, sábados, domingos e feriados entram na contagem. É o caso das férias CLT: 30 dias de férias incluem os fins de semana e os feriados do período.",
+  },
+  {
     question: "O que são dias úteis?",
     answer:
       "São os dias de trabalho, normalmente de segunda a sexta, excluindo feriados. Em algumas regras, como o pagamento de salário, o sábado também é considerado dia útil.",

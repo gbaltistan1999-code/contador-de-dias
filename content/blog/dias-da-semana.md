@@ -2,6 +2,7 @@
 title: "Dias da Semana: Nomes, Ordem, Origem e em Inglês"
 description: Veja os dias da semana em ordem, por que em português eles terminam em “feira”, como abreviar, o plural correto e os nomes em inglês e espanhol.
 date: 2026-12-02
+updated: 2026-12-04
 tool: diaSemana
 coverLabel: Dias da semana
 coverMonth: 2026-12
@@ -24,6 +25,24 @@ A semana tem **sete dias**: domingo, segunda-feira, terça-feira, quarta-feira, 
 | 7º | sábado | sáb. | S |
 
 Nos calendários brasileiros, a semana costuma começar no **domingo** — por isso a segunda-feira é a “segunda” e a sexta-feira, a “sexta”. Já o padrão internacional **ISO 8601**, usado em agendas digitais e em muitas empresas, começa a semana na **segunda-feira**.
+
+## Abreviação dos dias da semana
+
+Em português, a abreviação usa as **três primeiras letras seguidas de ponto**. Em inglês, também são três letras, mas com inicial maiúscula e, em geral, sem ponto:
+
+| Dia | Abreviação | Com número | Em inglês | Abreviação em inglês |
+| --- | --- | --- | --- | --- |
+| domingo | dom. | — | Sunday | Sun |
+| segunda-feira | seg. | 2ª-feira | Monday | Mon |
+| terça-feira | ter. | 3ª-feira | Tuesday | Tue |
+| quarta-feira | qua. | 4ª-feira | Wednesday | Wed |
+| quinta-feira | qui. | 5ª-feira | Thursday | Thu |
+| sexta-feira | sex. | 6ª-feira | Friday | Fri |
+| sábado | sáb. | — | Saturday | Sat |
+
+- **Sábado mantém o acento** na abreviação: **sáb.**
+- **Quarta e quinta** começam com as mesmas letras, então a abreviação precisa das três letras: **qua.** e **qui.**
+- **Só a inicial** (D, S, T, Q, Q, S, S) funciona no topo de calendários, onde a posição mostra qual é o dia. Em textos, prefira as três letras, porque segunda, sexta e sábado têm a mesma inicial.
 
 ## Por que os dias da semana terminam em “feira”?
 
@@ -93,6 +112,10 @@ Segundas-feiras. Nos nomes compostos dos dias da semana, as duas partes vão par
 ### Como se abrevia sábado e domingo?
 
 Sábado se abrevia **sáb.** e domingo, **dom.** Nos calendários, é comum usar só a inicial: S para sábado e D para domingo.
+
+### Friday é que dia?
+
+Friday é **sexta-feira** em inglês. Ele costuma ser confundido com Thursday, que é a **quinta-feira**. A abreviação de Friday é **Fri**, e a de Thursday, **Thu**.
 
 ### Quantos dias úteis tem uma semana?
 
