@@ -9,7 +9,7 @@ import { Hero } from "@/components/content/visuals";
 
 export const metadata = pageMetadata("corridosUteis");
 
-const RULES = [
+const RULES: { prazo: string; regra: string; base: string; link?: { href: string; label: string } }[] = [
   {
     prazo: "Prazos processuais (Justiça comum)",
     regra: "Dias úteis",
@@ -24,6 +24,7 @@ const RULES = [
     prazo: "Arrependimento de compra fora da loja",
     regra: "Dias corridos",
     base: "CDC, art. 49: 7 dias a contar da assinatura ou do recebimento do produto ou serviço.",
+    link: { href: "/blog/direito-de-arrependimento-7-dias/", label: "Como contar os 7 dias do arrependimento" },
   },
   {
     prazo: "Reclamar de defeito aparente",
@@ -34,6 +35,7 @@ const RULES = [
     prazo: "Pagamento de salário mensal",
     regra: "Dias úteis (sábado conta)",
     base: "CLT, art. 459, § 1º: até o 5º dia útil do mês seguinte. Para esse fim, o sábado é considerado dia útil; domingos e feriados não.",
+    link: { href: "/blog/quinto-dia-util-2027/", label: "Veja o quinto dia útil de cada mês de 2027" },
   },
   {
     prazo: "Contratos em geral",
@@ -121,6 +123,13 @@ export default function CorridosUteisPage() {
               <p className="font-display text-lg font-bold text-brand-dark">{rule.prazo}</p>
               <p className="mt-1 inline-block rounded-full bg-accent-soft px-2.5 py-0.5 text-sm font-semibold text-accent-strong">{rule.regra}</p>
               <p className="mt-2 text-[15px] leading-relaxed text-ink-soft">{rule.base}</p>
+              {rule.link && (
+                <p className="mt-2 text-[15px]">
+                  <Link href={rule.link.href} className="font-semibold text-accent-strong underline underline-offset-2">
+                    {rule.link.label}
+                  </Link>
+                </p>
+              )}
             </li>
           ))}
         </ul>
