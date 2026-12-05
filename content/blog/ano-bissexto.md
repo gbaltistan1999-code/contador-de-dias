@@ -67,7 +67,7 @@ O nome vem do latim. No calendário romano, o dia extra não era colocado no fim
 ## Curiosidades sobre o 29 de fevereiro
 
 - **Carnaval no dia 29:** em 2028, a terça-feira de Carnaval cai exatamente em 29 de fevereiro. Veja as datas em [Carnaval 2027: datas, quando começa e quantos dias faltam](/blog/carnaval-2027/), que traz o Carnaval até 2031.
-- **Aniversário a cada quatro anos:** quem nasceu em 29 de fevereiro costuma comemorar em 28 de fevereiro ou em 1º de março nos anos comuns.
+- **Aniversário a cada quatro anos:** quem nasceu em 29 de fevereiro costuma comemorar em 28 de fevereiro ou em 1º de março nos anos comuns. Para documentos e direitos, como a maioridade, o ano se completa em 1º de março. A [calculadora de idade](/calculadora-de-idade/) já aplica essa regra.
 - **Um dia a mais de trabalho:** um ano bissexto tem 366 dias. Em 2028, serão **251 dias úteis** considerando os feriados nacionais.
 - **Semanas:** um ano comum tem 52 semanas e 1 dia; um ano bissexto tem 52 semanas e 2 dias. Por isso, após um 29 de fevereiro, as datas “pulam” dois dias da semana de um ano para o outro.
 

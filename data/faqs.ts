@@ -243,3 +243,41 @@ export const DIA_SEMANA_FAQS: FaqItem[] = [
       "Sim, mas com uma ressalva: datas anteriores a 15 de outubro de 1582 são calculadas no calendário gregoriano estendido para trás. Na época, Portugal e o Brasil usavam o calendário juliano, então documentos históricos podem trazer outro dia da semana. A chegada de Cabral, em 22 de abril de 1500, por exemplo, foi uma quarta-feira no calendário da época.",
   },
 ];
+
+export const IDADE_FAQS: FaqItem[] = [
+  {
+    question: "Como calcular a idade exata?",
+    answer:
+      "Primeiro conte os anos completos: subtraia o ano de nascimento do ano atual e diminua 1 se o aniversário deste ano ainda não chegou. Depois conte os meses completos desde o último aniversário e, por fim, os dias que sobram. A calculadora desta página faz essa conta na hora e mostra também o total de dias, semanas e meses vividos.",
+  },
+  {
+    question: "Como calcular a idade no Excel ou no Google Sheets?",
+    answer:
+      "Com a data de nascimento na célula A2, use =DATADIF(A2;HOJE();\"Y\") para os anos completos. Para a idade exata, junte três partes: =DATADIF(A2;HOJE();\"Y\")&\" anos, \"&DATADIF(A2;HOJE();\"YM\")&\" meses e \"&DATADIF(A2;HOJE();\"MD\")&\" dias\". A própria Microsoft avisa que a unidade \"MD\" pode dar resultados imprecisos em alguns casos; na dúvida, confira os dias com a calculadora.",
+  },
+  {
+    question: "Quem nasceu em 29 de fevereiro faz aniversário quando?",
+    answer:
+      "Nos anos bissextos, no próprio dia 29. Nos outros anos, muita gente comemora em 28 de fevereiro, mas, para efeitos legais, o ano se completa em 1º de março: pelo Código Civil (art. 132, § 3º), um prazo em anos que não tem dia correspondente termina no dia seguinte. Assim, quem nasceu em 29/02/2008 atinge a maioridade em 1º/03/2026.",
+  },
+  {
+    question: "Quantos dias eu já vivi?",
+    answer:
+      "Informe a sua data de nascimento na calculadora: ela mostra o total de dias vividos, o equivalente em semanas, meses e horas, e a data em que você vai completar o próximo marco, como 10.000 dias, que equivale a cerca de 27 anos e 4 meses.",
+  },
+  {
+    question: "Com quantos anos a pessoa é considerada idosa no Brasil?",
+    answer:
+      "Aos 60 anos, segundo o Estatuto da Pessoa Idosa (Lei nº 10.741/2003). A partir daí há atendimento prioritário, por exemplo. Alguns direitos têm idade própria: a gratuidade no transporte coletivo urbano vale a partir dos 65 anos, e quem tem 80 anos ou mais tem prioridade especial sobre os demais idosos.",
+  },
+  {
+    question: "Dá para calcular a idade em uma data passada ou futura?",
+    answer:
+      "Sim. Troque a data do campo “Calcular a idade em”. É útil para conferir se você terá a idade mínima ou máxima exigida por um edital na data da inscrição ou da posse, ou para saber quantos anos alguém tinha em um acontecimento.",
+  },
+  {
+    question: "A calculadora guarda a minha data de nascimento?",
+    answer:
+      "Não. O cálculo é feito no seu próprio navegador e nenhuma data é enviada ou armazenada. A data só aparece no endereço da página se você usar o botão “Copiar link” para compartilhar o resultado.",
+  },
+];

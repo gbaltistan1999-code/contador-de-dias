@@ -89,6 +89,17 @@ export const PAGES = {
     hasTool: true,
     priority: 0.8,
   },
+  idade: {
+    path: "/calculadora-de-idade/",
+    label: "Calculadora de idade",
+    title: "Calculadora de Idade – Idade Exata em Anos, Meses e Dias",
+    description:
+      "Calcule sua idade exata em anos, meses e dias, quantos dias você já viveu e quando é o próximo aniversário. Também mostra a idade em qualquer data.",
+    summary: "Idade exata em anos, meses e dias, dias vividos e próximo aniversário.",
+    group: "ferramenta",
+    hasTool: true,
+    priority: 0.8,
+  },
   corridosUteis: {
     path: "/dias-corridos-e-dias-uteis/",
     label: "Dias corridos x úteis",
@@ -185,5 +196,5 @@ export type PageKey = keyof typeof PAGES;
 export const ALL_PAGES: SitePage[] = Object.values(PAGES);
 
 export const MAIN_NAV: PageKey[] = ["home", "uteis", "somar", "faltam", "sobre"];
-export const FOOTER_TOOLS: PageKey[] = ["home", "uteis", "somar", "faltam", "semanas", "diaSemana", "corridosUteis", "feriados"];
+export const FOOTER_TOOLS: PageKey[] = ["home", "uteis", "somar", "faltam", "semanas", "diaSemana", "idade", "corridosUteis", "feriados"];
 export const FOOTER_INSTITUTIONAL: PageKey[] = ["sobre", "contato", "privacidade", "termos", "cookies", "aviso"];
