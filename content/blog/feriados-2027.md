@@ -145,7 +145,7 @@ Não. Junho, julho e agosto de 2027 não têm feriado nacional. Corpus Christi, 
 
 ### Quando é a Páscoa em 2027?
 
-Domingo, 28 de março de 2027. A Sexta-feira Santa, que é feriado nacional, cai no dia 26.
+Domingo, 28 de março de 2027. A Sexta-feira Santa, que é feriado nacional, cai no dia 26. A Semana Santa completa e as datas da Páscoa até 2035 estão no artigo [Páscoa 2027](/blog/pascoa-2027/).
 
 ### Feriado no sábado passa para segunda-feira?
 

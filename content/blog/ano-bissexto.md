@@ -1,7 +1,8 @@
 ---
-title: "Ano Bissexto: O Que É, Regra e Próximos Anos"
-description: Entenda o que é ano bissexto, a regra para saber se um ano é bissexto, por que 2100 não será e a lista dos próximos anos bissextos.
+title: "Ano Bissexto: O Que É, Qual Foi o Último e o Próximo"
+description: O último ano bissexto foi 2024 e o próximo será 2028. Entenda o que é ano bissexto, a regra para identificá-lo e por que 2100 não será.
 date: 2026-12-03
+updated: 2026-12-05
 tool: diaSemana
 coverLabel: Ano bissexto
 coverMonth: 2028-02
@@ -9,7 +10,7 @@ coverAlt: Capa “Ano bissexto”: calendário de fevereiro de 2028, com 29 dias
 coverCaption: Fevereiro de 2028 terá 29 dias — e a terça-feira de Carnaval cairá justamente no dia 29.
 ---
 
-**Ano bissexto** é o ano que tem **366 dias** em vez de 365. O dia a mais é o **29 de fevereiro**, acrescentado para manter o calendário alinhado com o movimento da Terra em volta do Sol. O próximo ano bissexto é **2028**. Abaixo você vê a regra para identificar um ano bissexto, a lista dos próximos e algumas curiosidades — como o fato de que **2100 não será bissexto**.
+**Ano bissexto** é o ano que tem **366 dias** em vez de 365. O dia a mais é o **29 de fevereiro**, acrescentado para manter o calendário alinhado com o movimento da Terra em volta do Sol. O **último ano bissexto foi 2024** e o **próximo será 2028** — 2025, 2026 e 2027 são anos comuns, com 365 dias. Abaixo você vê a regra para identificar um ano bissexto, a lista dos próximos e algumas curiosidades — como o fato de que **2100 não será bissexto**.
 
 ## Por que existe o ano bissexto?
 
@@ -84,7 +85,11 @@ Sim. 2028 é divisível por 4 e não termina em 00, então terá 366 dias e um 2
 
 ### Qual foi o último ano bissexto?
 
-2024. O próximo será 2028, e depois 2032 e 2036.
+2024. O 29 de fevereiro de 2024 caiu numa quinta-feira. O próximo ano bissexto será 2028, e depois 2032 e 2036.
+
+### 2026 é ano bissexto?
+
+Não. 2026 não é divisível por 4, então tem 365 dias e fevereiro termina no dia 28. 2027 também não será bissexto; o próximo é 2028.
 
 ### Por que 2100 não será bissexto?
 

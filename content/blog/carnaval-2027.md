@@ -46,7 +46,7 @@ O Carnaval não tem data fixa porque depende da **Páscoa**. A Páscoa cai no pr
 - **Segunda-feira de Carnaval:** 48 dias antes;
 - **Quarta-feira de Cinzas:** 46 dias antes — os 40 dias da Quaresma, sem contar os domingos, levam até a Páscoa.
 
-Em 2027, a Páscoa cai no **domingo, 28 de março**. Contando 47 dias para trás, chegamos à terça-feira, 9 de fevereiro. Por causa dessa regra, a terça-feira de Carnaval sempre cai entre o início de fevereiro e o começo de março.
+Em 2027, a [Páscoa cai no **domingo, 28 de março**](/blog/pascoa-2027/). Contando 47 dias para trás, chegamos à terça-feira, 9 de fevereiro. Por causa dessa regra, a terça-feira de Carnaval sempre cai entre o início de fevereiro e o começo de março.
 
 Se quiser conferir a conta, use a calculadora para [subtrair 47 dias de 28/03/2027](/somar-dias-a-uma-data/?modo=somar&data=2027-03-28&dias=47&op=subtrair#contador).
 
