@@ -58,6 +58,8 @@ Dois prazos são contados para trás a partir do primeiro dia de férias:
 
 Para fazer essa conta com outras datas, use a opção “Subtrair” na [calculadora de somar dias](/somar-dias-a-uma-data/): informe o primeiro dia de férias e subtraia 30 dias (aviso) ou 2 dias (pagamento).
 
+Não confunda o aviso de férias com o **aviso prévio** da demissão, que vai de 30 a 90 dias conforme o tempo de empresa. A tabela e a forma de contar estão no artigo [aviso prévio proporcional](/blog/aviso-previo-como-contar/).
+
 ## Dá para dividir as férias?
 
 Sim. Desde a reforma trabalhista de 2017, com a **concordância do empregado**, as férias podem ser divididas em **até três períodos** (art. 134, § 1º, da CLT):
