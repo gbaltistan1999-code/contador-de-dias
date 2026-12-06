@@ -1,8 +1,8 @@
 ---
-title: "Dias da Semana: Nomes, Ordem, Origem e em Inglês"
+title: "Dias da Semana: Ordem, Abreviação, Plural e em Inglês"
 description: Veja os dias da semana em ordem, por que em português eles terminam em “feira”, como abreviar, o plural correto e os nomes em inglês e espanhol.
 date: 2026-12-02
-updated: 2026-12-04
+updated: 2026-12-06
 tool: diaSemana
 coverLabel: Dias da semana
 coverMonth: 2026-12

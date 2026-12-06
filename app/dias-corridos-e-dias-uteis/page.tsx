@@ -62,7 +62,8 @@ export default function CorridosUteisPage() {
           <h2 className="!mt-0">Qual a diferença?</h2>
           <p>
             <strong>Dias corridos</strong> são todos os dias do calendário, um após o outro, sem exceção. <strong>Dias úteis</strong>{" "}
-            são os dias de trabalho: em geral de segunda a sexta-feira, excluindo os feriados. Um prazo de 10 dias corridos sempre
+            são os dias de trabalho: em geral de segunda a sexta-feira, excluindo os feriados. Ou seja,{" "}
+            <strong>dias corridos contam sábado, domingo e feriados</strong>; dias úteis, não. Um prazo de 10 dias corridos sempre
             termina antes (ou no mesmo dia) que um prazo de 10 dias úteis contado a partir da mesma data.
           </p>
           <p>Nos dois casos, a regra mais comum é a mesma: o dia de partida não conta e o último dia conta.</p>

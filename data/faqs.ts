@@ -174,9 +174,19 @@ export const CORRIDOS_FAQS: FaqItem[] = [
     answer: "São todos os dias do calendário, sem exceção: dias de semana, sábados, domingos e feriados.",
   },
   {
-    question: "Dias corridos contam sábado e domingo?",
+    question: "7 dias corridos contam sábado e domingo?",
     answer:
-      "Sim. Em dias corridos, sábados, domingos e feriados entram na contagem. É o caso das férias CLT: 30 dias de férias incluem os fins de semana e os feriados do período.",
+      "Sim. Em dias corridos, sábados, domingos e feriados entram na contagem. Exemplo: 7 dias corridos a partir de sexta-feira, 08/01/2027, terminam na sexta seguinte, 15/01/2027, contando o sábado e o domingo do meio. Se fossem 7 dias úteis, o prazo só terminaria na terça-feira, 19/01/2027. O mesmo vale para as férias CLT: 30 dias de férias incluem os fins de semana e os feriados do período.",
+  },
+  {
+    question: "O que significa 30 dias corridos?",
+    answer:
+      "Significa contar 30 dias seguidos no calendário, sem pular nenhum: dias de semana, sábados, domingos e feriados. Na maioria das regras, o dia de início não entra e a contagem começa no dia seguinte. Assim, 30 dias corridos a partir de segunda-feira, 04/01/2027, terminam na quarta-feira, 03/02/2027. Note que 30 dias corridos não é o mesmo que um mês: a partir de 04/01, um mês terminaria em 04/02.",
+  },
+  {
+    question: "Como contar dias corridos a partir de uma data?",
+    answer:
+      "Comece no dia seguinte à data de início e conte todos os dias do calendário até chegar ao número de dias do prazo. O jeito mais rápido é usar a calculadora de somar dias a uma data: informe a data de início e a quantidade, como 30, 60 ou 90 dias, e ela mostra a data final com o dia da semana. Por exemplo, 60 dias corridos a partir de 04/01/2027 caem na sexta-feira, 05/03/2027.",
   },
   {
     question: "O que são dias úteis?",

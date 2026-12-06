@@ -1,8 +1,8 @@
 ---
-title: "Carnaval 2027: Datas, Quando Começa e Quantos Dias Faltam"
+title: "Carnaval 2027 Será em 8 e 9 de Fevereiro: Datas e Feriado"
 description: Carnaval 2027 cai em 8 e 9 de fevereiro. Veja todos os dias da folia, se é feriado, como a data é calculada e o Carnaval de 2028 a 2031.
 date: 2026-12-01
-updated: 2026-12-03
+updated: 2026-12-06
 tool: faltam
 coverLabel: Carnaval 2027
 coverMonth: 2027-02
