@@ -291,3 +291,41 @@ export const IDADE_FAQS: FaqItem[] = [
       "Não. O cálculo é feito no seu próprio navegador e nenhuma data é enviada ou armazenada. A data só aparece no endereço da página se você usar o botão “Copiar link” para compartilhar o resultado.",
   },
 ];
+
+export const HORAS_FAQS: FaqItem[] = [
+  {
+    question: "Como calcular horas trabalhadas?",
+    answer:
+      "Subtraia o horário de entrada do horário de saída e depois desconte o intervalo. Exemplo: entrada às 8:00, almoço das 12:00 às 13:00 e saída às 17:48 dão 9:48 entre entrada e saída, menos 1:00 de intervalo, ou seja, 8:48 trabalhadas. Na calculadora, basta preencher os quatro horários.",
+  },
+  {
+    question: "Como somar horas e minutos?",
+    answer:
+      "Some as horas com as horas e os minutos com os minutos. Se os minutos passarem de 59, transforme cada 60 minutos em 1 hora. Exemplo: 7:45 + 8:30 = 15 horas e 75 minutos = 16:15. Na calculadora, digite cada valor em uma linha e o total aparece na hora.",
+  },
+  {
+    question: "Como transformar horas em decimal?",
+    answer:
+      "Divida os minutos por 60 e some às horas. Assim, 7:45 vira 7 + 45/60 = 7,75, e 7:30 vira 7,50. Cuidado com o erro comum de escrever 7h30 como 7,30: em decimal, 7,30 corresponde a 7 horas e 18 minutos.",
+  },
+  {
+    question: "Quantas horas extras posso fazer por dia?",
+    answer:
+      "Pela CLT (art. 59), até 2 horas extras por dia, com adicional de pelo menos 50% sobre a hora normal, conforme a Constituição. Acordos e convenções coletivas podem prever percentuais maiores, e há exceções previstas em lei.",
+  },
+  {
+    question: "Qual é o intervalo mínimo de almoço pela CLT?",
+    answer:
+      "Para jornadas acima de 6 horas, o intervalo deve ser de no mínimo 1 hora e no máximo 2 horas (art. 71). Para jornadas de mais de 4 até 6 horas, são 15 minutos. Desde a Reforma Trabalhista, acordo ou convenção coletiva pode reduzir o intervalo para até 30 minutos nas jornadas acima de 6 horas.",
+  },
+  {
+    question: "Por que a jornada de 44 horas dá 8:48 por dia?",
+    answer:
+      "Porque 44 horas divididas por 5 dias úteis (segunda a sexta) dão 8,8 horas por dia, e 0,8 hora são 48 minutos. Quem trabalha de segunda a sábado costuma fazer 8 horas de segunda a sexta e 4 horas no sábado.",
+  },
+  {
+    question: "A calculadora funciona para turnos que passam da meia-noite?",
+    answer:
+      "Sim. Se a saída for menor que a entrada, como entrada às 22:00 e saída às 6:00, a calculadora entende que o turno virou o dia e conta 8 horas, descontando o intervalo, se houver.",
+  },
+];

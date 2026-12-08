@@ -100,6 +100,17 @@ export const PAGES = {
     hasTool: true,
     priority: 0.8,
   },
+  horas: {
+    path: "/calculadora-de-horas/",
+    label: "Calculadora de horas",
+    title: "Calculadora de Horas – Somar Horas e Horas Trabalhadas",
+    description:
+      "Calcule horas trabalhadas com intervalo, some e subtraia horas (como 7:45 + 8:30) e converta horas em decimal para a folha de pagamento.",
+    summary: "Horas trabalhadas, soma e subtração de horas e conversão para decimal.",
+    group: "ferramenta",
+    hasTool: true,
+    priority: 0.8,
+  },
   corridosUteis: {
     path: "/dias-corridos-e-dias-uteis/",
     label: "Dias corridos x úteis",
@@ -196,5 +207,5 @@ export type PageKey = keyof typeof PAGES;
 export const ALL_PAGES: SitePage[] = Object.values(PAGES);
 
 export const MAIN_NAV: PageKey[] = ["home", "uteis", "somar", "faltam", "sobre"];
-export const FOOTER_TOOLS: PageKey[] = ["home", "uteis", "somar", "faltam", "semanas", "diaSemana", "idade", "corridosUteis", "feriados"];
+export const FOOTER_TOOLS: PageKey[] = ["home", "uteis", "somar", "faltam", "semanas", "diaSemana", "idade", "horas", "corridosUteis", "feriados"];
 export const FOOTER_INSTITUTIONAL: PageKey[] = ["sobre", "contato", "privacidade", "termos", "cookies", "aviso"];

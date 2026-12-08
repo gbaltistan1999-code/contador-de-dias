@@ -49,7 +49,7 @@ export default function HomePage() {
         <DayCounterTool buildDay={buildDay} sidebarExtra={<ShortcutsCard />} />
         <nav aria-label="Outras ferramentas" className="mt-5 flex flex-wrap items-center justify-center gap-2">
           <span className="mr-1 text-sm font-semibold text-muted">Outras ferramentas:</span>
-          {(["uteis", "somar", "faltam", "semanas", "diaSemana", "idade", "feriados"] as const).map((key) => {
+          {(["uteis", "somar", "faltam", "semanas", "diaSemana", "idade", "horas", "feriados"] as const).map((key) => {
             const label = {
               uteis: "Contador de dias úteis",
               somar: "Somar dias a uma data",
@@ -57,6 +57,7 @@ export default function HomePage() {
               semanas: "Semanas entre datas",
               diaSemana: "Dia da semana de uma data",
               idade: "Calculadora de idade",
+              horas: "Calculadora de horas",
               feriados: "Feriados nacionais",
             }[key];
             return (
