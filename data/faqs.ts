@@ -301,7 +301,7 @@ export const HORAS_FAQS: FaqItem[] = [
   {
     question: "Como somar horas e minutos?",
     answer:
-      "Some as horas com as horas e os minutos com os minutos. Se os minutos passarem de 59, transforme cada 60 minutos em 1 hora. Exemplo: 7:45 + 8:30 = 15 horas e 75 minutos = 16:15. Na calculadora, digite cada valor em uma linha e o total aparece na hora.",
+      "Some as horas com as horas e os minutos com os minutos. Se os minutos passarem de 59, transforme cada 60 minutos em 1 hora. Exemplo: 7:45 + 8:30 = 15 horas e 75 minutos = 16:15. Na calculadora, preencha horas, minutos e, se precisar, segundos em cada linha, e o total aparece na hora.",
   },
   {
     question: "Como transformar horas em decimal?",

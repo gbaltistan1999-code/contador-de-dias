@@ -6,10 +6,12 @@ import {
   formatDecimalHours,
   formatHM,
   formatHMLong,
+  formatHMS,
+  formatHMSLong,
   parseClock,
   parseDecimalHours,
   parseDuration,
-  sumDurations,
+  parseTimeParts,
   workedTime,
 } from "@/lib/hours";
 import {
@@ -230,21 +232,33 @@ function WorkedHours({ params }: { params: URLSearchParams }) {
 interface Line {
   id: number;
   sign: 1 | -1;
-  value: string;
+  h: string;
+  m: string;
+  s: string;
 }
 
+const emptyLine = (id: number, sign: 1 | -1 = 1): Line => ({ id, sign, h: "", m: "", s: "" });
+
+/** Lê o parâmetro t=8:30,-1:15:30 (horas:minutos ou horas:minutos:segundos). */
 function parseLinesParam(raw: string | null): Line[] | null {
   if (!raw) return null;
   const parts = raw.split(",").filter(Boolean).slice(0, 50);
   if (!parts.length) return null;
-  return parts.map((p, i) => ({ id: i, sign: p.startsWith("-") ? -1 : 1, value: p.replace(/^[+-]/, "") }));
+  return parts.map((p, i) => {
+    const [h = "", m = "", s = ""] = p.replace(/^[+-]/, "").split(":");
+    const strip = (v: string) => (v ? String(Number(v) || 0) : "");
+    return { id: i, sign: p.startsWith("-") ? -1 : 1, h: strip(h), m: strip(m), s: strip(s) };
+  });
 }
 
+const UNITS = [
+  { key: "h", label: "h", name: "horas" },
+  { key: "m", label: "m", name: "minutos" },
+  { key: "s", label: "s", name: "segundos" },
+] as const;
+
 function SumHours({ params }: { params: URLSearchParams }) {
-  const initial = useMemo(
-    () => parseLinesParam(params.get("t")) ?? [{ id: 0, sign: 1 as const, value: "" }, { id: 1, sign: 1 as const, value: "" }],
-    [params],
-  );
+  const initial = useMemo(() => parseLinesParam(params.get("t")) ?? [emptyLine(0), emptyLine(1)], [params]);
   const [linesInput, setLines] = useState<Line[] | null>(null);
   const [showEmptyErrors, setShowEmptyErrors] = useState(false);
   const resultRef = useRef<HTMLDivElement>(null);
@@ -253,31 +267,36 @@ function SumHours({ params }: { params: URLSearchParams }) {
   const update = (id: number, patch: Partial<Line>) => setLines(lines.map((l) => (l.id === id ? { ...l, ...patch } : l)));
   const nextId = () => Math.max(...lines.map((l) => l.id)) + 1;
 
-  const parsed = lines.map((l) => ({ line: l, result: parseDuration(l.value) }));
+  const parsed = lines.map((l) => ({ line: l, result: parseTimeParts(l.h, l.m, l.s) }));
   const filled = parsed.filter((p) => p.result.ok) as { line: Line; result: { ok: true; value: number } }[];
   const hasInvalid = parsed.some((p) => !p.result.ok && !p.result.empty);
+  const usesSeconds = filled.some((p) => p.result.value % 60 !== 0);
+  const fmt = (sec: number) => (usesSeconds ? formatHMS(sec) : formatHM(sec / 60));
 
   let summary: string | null = null;
   let content: ReactNode = null;
   if (filled.length > 0 && !hasInvalid) {
-    const total = sumDurations(filled.map((p) => ({ minutes: p.result.value, sign: p.line.sign })));
-    const expr = filled.map((p, i) => `${i === 0 ? (p.line.sign < 0 ? "-" : "") : p.line.sign < 0 ? " - " : " + "}${formatHM(p.result.value)}`).join("");
-    summary = `${expr} = ${formatHM(total)} (${formatDecimalHours(total)} em decimal).`;
+    const total = filled.reduce((acc, p) => acc + p.line.sign * p.result.value, 0);
+    const expr = filled.map((p, i) => `${i === 0 ? (p.line.sign < 0 ? "-" : "") : p.line.sign < 0 ? " - " : " + "}${fmt(p.result.value)}`).join("");
+    const abs = Math.abs(total);
+    summary = `${expr} = ${fmt(total)} (${formatDecimalHours(total / 60)} em decimal).`;
     content = (
       <>
-        <Highlight label={total < 0 ? "Total (negativo)" : "Total"} value={formatHM(total)} sub={`${formatHMLong(total)} · ${formatDecimalHours(total)} em decimal`} />
+        <Highlight label={total < 0 ? "Total (negativo)" : "Total"} value={fmt(total)} sub={`${formatHMSLong(total)} · ${formatDecimalHours(total / 60)} em decimal`} />
         <Rows
           rows={[
             { label: "Conta", value: expr },
-            { label: "Em minutos", value: `${formatInt(total)} min` },
-            ...(Math.abs(total) >= 1440
-              ? [{ label: "Em dias de 24 horas", value: `${plural(Math.floor(Math.abs(total) / 1440), "dia", "dias")} e ${formatHM(Math.abs(total) % 1440)}` }]
-              : []),
+            { label: "Em minutos", value: `${formatInt(Math.trunc(total / 60))} min${total % 60 ? ` e ${abs % 60} s` : ""}` },
+            ...(usesSeconds ? [{ label: "Em segundos", value: `${formatInt(total)} s` }] : []),
+            ...(abs >= 86400 ? [{ label: "Em dias de 24 horas", value: `${plural(Math.floor(abs / 86400), "dia", "dias")} e ${fmt(abs % 86400)}` }] : []),
           ]}
         />
       </>
     );
   }
+
+  const addLine = (sign: 1 | -1) => setLines([...lines, emptyLine(nextId(), sign)]);
+  const smallButton = "inline-flex min-h-11 items-center gap-1.5 rounded-xl border border-line bg-white px-3 text-sm font-semibold disabled:opacity-50";
 
   return (
     <div className="grid items-start gap-4">
@@ -285,44 +304,52 @@ function SumHours({ params }: { params: URLSearchParams }) {
         title="Some ou subtraia horas"
         onClear={() => {
           setShowEmptyErrors(false);
-          setLines([{ id: 0, sign: 1, value: "" }, { id: 1, sign: 1, value: "" }]);
+          setLines([emptyLine(0), emptyLine(1)]);
         }}
       >
         <ul className="space-y-3">
           {parsed.map(({ line, result }, index) => {
-            const error = result.ok || (result.empty && !showEmptyErrors) ? null : result.empty ? null : result.error;
+            const error = result.ok || result.empty ? null : result.error;
             const errorId = `linha-${line.id}-erro`;
             return (
               <li key={line.id}>
-                <div className="flex gap-2">
+                <div className="flex items-center gap-1.5 sm:gap-2">
                   <button
                     type="button"
                     onClick={() => update(line.id, { sign: line.sign === 1 ? -1 : 1 })}
                     aria-label={line.sign === 1 ? `Linha ${index + 1}: somar. Tocar para subtrair` : `Linha ${index + 1}: subtrair. Tocar para somar`}
-                    className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border text-lg font-bold transition ${
+                    className={`flex h-12 w-10 shrink-0 items-center justify-center rounded-xl border text-lg font-bold transition sm:w-12 ${
                       line.sign === 1 ? "border-accent bg-accent-soft text-accent-strong" : "border-red-300 bg-red-50 text-red-700"
                     }`}
                   >
                     {line.sign === 1 ? <Plus className="h-5 w-5" aria-hidden="true" /> : <Minus className="h-5 w-5" aria-hidden="true" />}
                   </button>
-                  <input
-                    type="text"
-                    inputMode="numeric"
-                    autoComplete="off"
-                    value={line.value}
-                    placeholder="00:00"
-                    aria-label={`Horas da linha ${index + 1}`}
-                    aria-invalid={error ? true : undefined}
-                    aria-describedby={error ? errorId : undefined}
-                    onChange={(e) => update(line.id, { value: e.target.value })}
-                    className={inputClass}
-                  />
+                  {UNITS.map((u) => (
+                    <label key={u.key} className="flex min-w-0 flex-1 items-center gap-1">
+                      <input
+                        type="text"
+                        inputMode="numeric"
+                        autoComplete="off"
+                        maxLength={5}
+                        value={line[u.key]}
+                        placeholder="0"
+                        aria-label={`${u.name}, linha ${index + 1}`}
+                        aria-invalid={error ? true : undefined}
+                        aria-describedby={error ? errorId : undefined}
+                        onChange={(e) => update(line.id, { [u.key]: e.target.value.replace(/\D/g, "") })}
+                        className={`${inputClass} px-2 text-center`}
+                      />
+                      <span className="text-base font-semibold text-muted" aria-hidden="true">
+                        {u.label}
+                      </span>
+                    </label>
+                  ))}
                   {lines.length > 1 && (
                     <button
                       type="button"
                       onClick={() => setLines(lines.filter((l) => l.id !== line.id))}
                       aria-label={`Remover linha ${index + 1}`}
-                      className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-line bg-white text-muted hover:border-red-300 hover:text-red-700"
+                      className="flex h-12 w-10 shrink-0 items-center justify-center rounded-xl border border-line bg-white text-muted hover:border-red-300 hover:text-red-700 sm:w-12"
                     >
                       <Trash2 className="h-4 w-4" aria-hidden="true" />
                     </button>
@@ -334,24 +361,16 @@ function SumHours({ params }: { params: URLSearchParams }) {
           })}
         </ul>
         <div className="flex flex-wrap gap-2">
-          <button
-            type="button"
-            onClick={() => setLines([...lines, { id: nextId(), sign: 1, value: "" }])}
-            disabled={lines.length >= 50}
-            className="inline-flex min-h-11 items-center gap-1.5 rounded-xl border border-line bg-white px-3 text-sm font-semibold text-accent-strong hover:border-accent disabled:opacity-50"
-          >
-            <Plus className="h-4 w-4" aria-hidden="true" /> Adicionar linha
+          <button type="button" onClick={() => addLine(1)} disabled={lines.length >= 50} className={`${smallButton} text-accent-strong hover:border-accent`}>
+            <Plus className="h-4 w-4" aria-hidden="true" /> Linha para somar
           </button>
-          <button
-            type="button"
-            onClick={() => setLines([...lines, { id: nextId(), sign: -1, value: "" }])}
-            disabled={lines.length >= 50}
-            className="inline-flex min-h-11 items-center gap-1.5 rounded-xl border border-line bg-white px-3 text-sm font-semibold text-red-700 hover:border-red-300 disabled:opacity-50"
-          >
+          <button type="button" onClick={() => addLine(-1)} disabled={lines.length >= 50} className={`${smallButton} text-red-700 hover:border-red-300`}>
             <Minus className="h-4 w-4" aria-hidden="true" /> Linha para subtrair
           </button>
         </div>
-        <p className="text-xs text-muted">Formato horas:minutos, como 8:30 ou 125:15. Também aceita 8h30 ou só 8. Toque no + para trocar por −.</p>
+        <p className="text-xs text-muted">
+          Preencha horas (h), minutos (m) e segundos (s). Caixas vazias valem zero, e 90 minutos viram 1h30 automaticamente. Toque no + para trocar por −.
+        </p>
         <ShowResultButton target={resultRef} onClick={() => setShowEmptyErrors(true)} />
       </InputCard>
 
@@ -363,12 +382,16 @@ function SumHours({ params }: { params: URLSearchParams }) {
             summary={summary}
             params={{
               modo: "somar",
-              t: filled.length ? filled.map((p) => `${p.line.sign < 0 ? "-" : ""}${formatHM(p.result.value)}`).join(",") : undefined,
+              t: filled.length ? filled.map((p) => `${p.line.sign < 0 ? "-" : ""}${fmt(p.result.value)}`).join(",") : undefined,
             }}
           />
         }
       >
-        {content ?? <EmptyState message={hasInvalid ? "Corrija as horas destacadas para ver o total." : "Digite as horas para ver o total."} />}
+        {content ?? (
+          <EmptyState
+            message={hasInvalid ? "Corrija as horas destacadas para ver o total." : showEmptyErrors ? "Preencha pelo menos uma linha para ver o total." : "Digite as horas para ver o total."}
+          />
+        )}
       </ResultCard>
     </div>
   );

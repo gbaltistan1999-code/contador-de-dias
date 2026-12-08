@@ -3,9 +3,12 @@ import {
   formatDecimalHours,
   formatHM,
   formatHMLong,
+  formatHMS,
+  formatHMSLong,
   parseClock,
   parseDecimalHours,
   parseDuration,
+  parseTimeParts,
   sumDurations,
   workedTime,
 } from "../lib/hours";
@@ -102,5 +105,23 @@ describe("sumDurations", () => {
   it("soma e subtrai", () => {
     expect(sumDurations([{ minutes: 465, sign: 1 }, { minutes: 510, sign: 1 }])).toBe(975); // 7:45 + 8:30 = 16:15
     expect(sumDurations([{ minutes: 480, sign: 1 }, { minutes: 525, sign: -1 }])).toBe(-45);
+  });
+});
+
+describe("caixas h / m / s", () => {
+  it("parseTimeParts", () => {
+    expect(ok(parseTimeParts("7", "45", ""))).toBe(27900);
+    expect(ok(parseTimeParts("", "90", ""))).toBe(5400); // 90 min = 1h30
+    expect(ok(parseTimeParts("0", "0", "75"))).toBe(75);
+    expect(parseTimeParts("8", "3a", "").ok).toBe(false);
+    const empty = parseTimeParts("", " ", "");
+    expect(!empty.ok && empty.empty).toBe(true);
+  });
+  it("formatHMS e formatHMSLong", () => {
+    expect(formatHMS(58515)).toBe("16:15:15");
+    expect(formatHMS(-75)).toBe("-00:01:15");
+    expect(formatHMSLong(58515)).toBe("16 horas, 15 minutos e 15 segundos");
+    expect(formatHMSLong(3601)).toBe("1 hora e 1 segundo");
+    expect(formatHMSLong(0)).toBe("0 segundos");
   });
 });

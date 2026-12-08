@@ -60,7 +60,7 @@ export default function CalculadoraDeHorasPage() {
               horas a menos. Também funciona para turnos que passam da meia-noite.
             </li>
             <li>
-              <strong>Somar e subtrair:</strong> digite uma duração por linha, como 8:30 ou 125:15. Toque no sinal de + para trocar
+              <strong>Somar e subtrair:</strong> em cada linha, preencha as caixas de horas (h), minutos (m) e segundos (s). Caixas vazias valem zero. Toque no sinal de + para trocar
               por −. É útil para fechar o total da semana, do mês ou do banco de horas.
             </li>
             <li>

@@ -102,6 +102,40 @@ export function workedTime(start: number, end: number, breakStart?: number, brea
   return { ok: true, value: { span, breakMinutes, worked: span - breakMinutes, overnight } };
 }
 
+/**
+ * Lê uma duração digitada em três caixas (horas, minutos, segundos) e devolve segundos.
+ * Caixas vazias contam como zero; minutos e segundos acima de 59 são aceitos e normalizados (90 min = 1h30).
+ */
+export function parseTimeParts(h: string, m: string, s: string): HoursResult<number> {
+  const parts = [h, m, s].map((p) => (p ?? "").trim());
+  if (parts.every((p) => !p)) return { ok: false, error: "Informe as horas.", empty: true };
+  if (parts.some((p) => p && !/^\d{1,5}$/.test(p))) return { ok: false, error: "Use apenas números inteiros nas caixas." };
+  const [hh, mm, ss] = parts.map((p) => (p ? Number(p) : 0));
+  return { ok: true, value: hh * 3600 + mm * 60 + ss };
+}
+
+/** 58515 → "16:15:15"; -75 → "-00:01:15". */
+export function formatHMS(seconds: number): string {
+  const sign = seconds < 0 ? "-" : "";
+  const abs = Math.abs(seconds);
+  return `${sign}${pad2(Math.floor(abs / 3600))}:${pad2(Math.floor((abs % 3600) / 60))}:${pad2(abs % 60)}`;
+}
+
+/** 58515 → "16 horas, 15 minutos e 15 segundos". */
+export function formatHMSLong(seconds: number): string {
+  const abs = Math.abs(seconds);
+  const h = Math.floor(abs / 3600);
+  const m = Math.floor((abs % 3600) / 60);
+  const s = abs % 60;
+  const parts = [
+    h ? `${h} ${h === 1 ? "hora" : "horas"}` : "",
+    m ? `${m} ${m === 1 ? "minuto" : "minutos"}` : "",
+    s ? `${s} ${s === 1 ? "segundo" : "segundos"}` : "",
+  ].filter(Boolean);
+  const body = parts.length === 0 ? "0 segundos" : parts.length === 1 ? parts[0] : `${parts.slice(0, -1).join(", ")} e ${parts[parts.length - 1]}`;
+  return seconds < 0 ? `menos ${body}` : body;
+}
+
 /** Soma uma lista de durações com sinal (+/−). */
 export function sumDurations(items: { minutes: number; sign: 1 | -1 }[]): number {
   return items.reduce((total, item) => total + item.sign * item.minutes, 0);
