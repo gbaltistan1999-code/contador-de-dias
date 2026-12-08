@@ -97,7 +97,7 @@ Porque termina em 00 e não é divisível por 400. Pela regra do calendário gre
 
 ### Quantos dias tem um ano bissexto?
 
-366 dias, com fevereiro tendo 29 dias em vez de 28.
+366 dias, com fevereiro tendo 29 dias em vez de 28. Veja a tabela com [quantos dias tem cada mês](/blog/quantos-dias-tem-cada-mes/) e quantas semanas e horas tem o ano.
 
 ### 2000 foi ano bissexto?
 
