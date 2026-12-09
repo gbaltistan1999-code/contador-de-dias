@@ -134,7 +134,7 @@ export default function SomarDiasPage() {
         title="Corridos ou úteis: qual usar?"
         text="Veja quais prazos costumam ser contados em dias corridos e quais em dias úteis, com exemplos práticos."
         href={PAGES.corridosUteis.path}
-        cta="Ler o guia"
+        cta="Calculadora de dias corridos"
       />
     </>
   );

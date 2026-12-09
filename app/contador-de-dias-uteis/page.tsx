@@ -111,7 +111,7 @@ export default function DiasUteisPage() {
 
       <RelatedPages
         pages={["home", "corridosUteis", "feriados", "somar"]}
-        labels={{ home: "Contador de dias corridos", corridosUteis: "Dias corridos ou úteis: qual usar?", somar: "Somar dias a uma data" }}
+        labels={{ home: "Contador de dias entre datas", corridosUteis: "Calculadora de dias corridos", somar: "Somar dias a uma data" }}
       />
 
       <NextStep

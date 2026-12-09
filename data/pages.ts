@@ -113,14 +113,14 @@ export const PAGES = {
   },
   corridosUteis: {
     path: "/dias-corridos-e-dias-uteis/",
-    label: "Dias corridos x úteis",
-    title: "Dias Corridos e Dias Úteis: Diferença e Como Contar",
+    label: "Calculadora de dias corridos",
+    title: "Calculadora de Dias Corridos e Úteis – Grátis e Online",
     description:
-      "Entenda a diferença entre dias corridos e dias úteis, veja exemplos e quais prazos costumam usar cada regra (CPC, CLT, CDC e salário).",
-    summary: "A diferença entre as duas regras e quais prazos usam cada uma.",
-    group: "guia",
+      "Calculadora de dias corridos grátis: some dias corridos a uma data ou conte os dias entre datas, compare com dias úteis e veja quais prazos usam cada regra.",
+    summary: "Some dias corridos a uma data e compare com a contagem em dias úteis.",
+    group: "ferramenta",
     hasTool: true,
-    priority: 0.7,
+    priority: 0.8,
   },
   feriados: {
     path: "/feriados-nacionais/",

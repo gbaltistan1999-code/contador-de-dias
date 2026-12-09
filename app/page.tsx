@@ -142,9 +142,9 @@ export default function HomePage() {
               <Link href={PAGES.uteis.path} className="font-semibold text-accent-strong underline underline-offset-2">
                 contador de dias úteis
               </Link>
-              . Para entender quando cada regra se aplica, leia o guia{" "}
+              . Para somar dias corridos a uma data e ver quais prazos usam cada regra, use a{" "}
               <Link href={PAGES.corridosUteis.path} className="font-semibold text-accent-strong underline underline-offset-2">
-                dias corridos e dias úteis
+                calculadora de dias corridos
               </Link>
               .
             </p>
@@ -326,7 +326,7 @@ export default function HomePage() {
           somar: "Somar dias a uma data",
           faltam: "Contagem regressiva",
           semanas: "Contar semanas entre datas",
-          corridosUteis: "Dias corridos x dias úteis",
+          corridosUteis: "Calculadora de dias corridos",
           feriados: "Feriados nacionais",
         }}
       />

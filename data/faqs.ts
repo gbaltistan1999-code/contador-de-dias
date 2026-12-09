@@ -175,6 +175,16 @@ export const SEMANAS_FAQS: FaqItem[] = [
 
 export const CORRIDOS_FAQS: FaqItem[] = [
   {
+    question: "Como usar a calculadora de dias corridos?",
+    answer:
+      "Para saber a data final de um prazo, escolha o modo Somar dias, informe a data de partida e a quantidade de dias. Para saber quantos dias existem entre duas datas, escolha o modo Entre datas. A contagem é feita em dias corridos, com sábados, domingos e feriados, e o resultado mostra o dia da semana e o próximo dia útil quando a data final cai em um dia não útil.",
+  },
+  {
+    question: "A calculadora de dias corridos conta o primeiro dia?",
+    answer:
+      "Não. Como na maioria dos prazos, o dia de partida não entra e o último dia entra. Assim, 30 dias corridos a partir de 04/01/2027 terminam em 03/02/2027. Se você precisa contar também o primeiro dia, como na duração de uma viagem, use o modo Entre datas e marque a opção de contar o dia inicial.",
+  },
+  {
     question: "O que são dias corridos?",
     answer: "São todos os dias do calendário, sem exceção: dias de semana, sábados, domingos e feriados.",
   },
