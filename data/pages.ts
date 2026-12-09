@@ -28,7 +28,7 @@ export const PAGES = {
     label: "Início",
     title: "Contador de Dias – Conte Dias Entre Datas (Corridos e Úteis)",
     description:
-      "Contador de dias grátis: conte dias entre datas, dias úteis com feriados nacionais, some ou subtraia dias e veja quantos dias faltam. Sem cadastro.",
+      "Contagem de dias online e grátis: conte dias entre datas, dias úteis com feriados nacionais, some ou subtraia dias e veja quantos dias faltam. Sem cadastro.",
     summary: "Conte dias corridos e úteis entre duas datas, com feriados nacionais.",
     group: "home",
     hasTool: true,
