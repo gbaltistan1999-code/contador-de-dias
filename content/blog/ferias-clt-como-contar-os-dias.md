@@ -2,6 +2,7 @@
 title: "Férias CLT: Como Contar os Dias e Calcular as Datas"
 description: Veja como contar os 30 dias de férias, quando é a data de retorno, os prazos de aviso e pagamento, a divisão em até 3 períodos e os dias proibidos.
 date: 2026-12-02
+updated: 2026-12-09
 tool: somar
 coverLabel: Férias CLT
 coverMonth: 2027-01
@@ -84,6 +85,10 @@ O trabalhador pode **converter um terço das férias em dinheiro** — nas féri
 ## Férias coletivas
 
 A empresa também pode dar **férias coletivas** a todos os funcionários ou a um setor (arts. 139 a 141 da CLT). Elas podem ser divididas em até **dois períodos por ano**, desde que nenhum tenha menos de **10 dias corridos**, e precisam ser comunicadas ao órgão do Ministério do Trabalho e ao sindicato com pelo menos **15 dias de antecedência**. São comuns entre o Natal e o Ano Novo.
+
+## Férias logo depois da licença-maternidade ou paternidade
+
+É comum emendar as férias com o fim da licença-maternidade ou da licença-paternidade. Para a mãe, isso depende de acordo com a empresa. Para o pai, a Lei 15.371/2026 garante esse direito a partir de 2027, desde que ele avise a empresa com 30 dias de antecedência da data provável do parto. As durações e a forma de contar cada licença estão no artigo [licença-maternidade e paternidade](/blog/licenca-maternidade-e-paternidade/).
 
 ## Perguntas frequentes
 
