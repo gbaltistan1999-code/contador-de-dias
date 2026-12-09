@@ -221,6 +221,10 @@ export default function CalculadoraDeHorasPage() {
             Repare no último passo: para multiplicar por um valor em reais, as horas precisam estar em <strong>decimal</strong>. Por
             isso a calculadora mostra os dois formatos.
           </p>
+          <p>
+            Para o cálculo completo, com adicional de 100% em domingos e feriados, divisores de outras jornadas, reflexo no DSR e
+            hora extra noturna, veja o guia <Link href="/blog/hora-extra-como-calcular/">hora extra: como calcular o valor</Link>.
+          </p>
 
           <h2>Somar horas no Excel e no Google Sheets</h2>
           <p>

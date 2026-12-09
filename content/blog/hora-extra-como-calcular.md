@@ -1,0 +1,196 @@
+---
+title: "Hora Extra: Como Calcular o Valor (50%, 100% e DSR)"
+description: Aprenda a calcular a hora extra passo a passo, com divisor 220, adicional de 50% e 100%, reflexo no DSR, hora extra noturna e exemplos com valores.
+date: 2026-12-09
+tool: horas
+coverLabel: Hora extra
+coverMonth: 2027-03
+coverCaption: Março de 2027, com a Sexta-feira Santa (26) em destaque. Hora extra feita em feriado e não compensada é paga em dobro, com adicional de 100%.
+---
+
+A **hora extra** é todo o tempo trabalhado além da jornada combinada no contrato. Pela Constituição, ela vale **no mínimo 50% a mais** do que a hora normal, e o trabalho em domingos e feriados sem folga compensatória é pago **em dobro**. Para calcular, você precisa de três números: o **valor da sua hora normal**, o **adicional** e a **quantidade de horas extras em decimal**. Abaixo está o passo a passo completo, com a tabela de divisores, o reflexo no descanso semanal remunerado (DSR), a hora extra noturna e um exemplo de mês inteiro com valores.
+
+## A fórmula da hora extra
+
+O cálculo cabe em uma linha:
+
+> **Hora extra = (salário ÷ divisor) × (1 + adicional) × horas extras em decimal**
+
+- **Salário ÷ divisor** dá o valor da sua hora normal. Para quem trabalha 44 horas por semana, o divisor é **220**.
+- **Adicional** é de pelo menos **50%** (multiplicar por 1,5). Em domingos e feriados não compensados, **100%** (multiplicar por 2).
+- **Horas em decimal**: 1 hora e 30 minutos é **1,5**, não 1,30. Mais abaixo explicamos por que esse detalhe muda o valor.
+
+<figure><img src="/blog/hora-extra-banner.webp" alt="Ilustração de uma mesa de escritório com notebook, planta, uma calculadora mostrando “× 1,5”, pilhas de moedas e cédulas de real e um holerite com uma linha destacada em amarelo; ao fundo, um relógio dourado com o trecho depois das 17h iluminado, um calendário com uma data circulada em vermelho, uma lua com estrelas e um selo “+50%”, sobre fundo verde-escuro" width="1200" height="628" loading="lazy" decoding="async"><figcaption>Hora extra em dia útil vale pelo menos 50% a mais: a hora normal multiplicada por 1,5.</figcaption></figure>
+
+## Passo a passo com um exemplo
+
+Imagine um salário de **R$ 3.300** e uma jornada de 44 horas semanais.
+
+1. **Valor da hora normal:** R$ 3.300 ÷ 220 = **R$ 15,00**.
+2. **Hora extra com 50%:** R$ 15,00 × 1,5 = **R$ 22,50**.
+3. **Hora extra com 100%** (domingo ou feriado sem folga): R$ 15,00 × 2 = **R$ 30,00**.
+4. **Quantidade de horas:** se você fez 10 horas extras no mês em dias comuns, recebe 10 × R$ 22,50 = **R$ 225,00**, mais o reflexo no DSR, que veremos adiante.
+
+Se o seu salário tem **adicional de periculosidade ou de insalubridade**, ele entra na conta antes da divisão. Com 30% de periculosidade, o salário de R$ 3.300 vira R$ 4.290, a hora normal passa a R$ 19,50 e a hora extra com 50%, a **R$ 29,25**. A regra vem da Súmula 264 do TST: a hora extra é calculada sobre a hora normal **somada às parcelas de natureza salarial**. Benefícios como vale-transporte e vale-refeição não entram.
+
+## Por que o divisor é 220?
+
+O divisor representa quantas horas a jornada soma em um mês, **incluindo o descanso semanal remunerado**. A conta é: horas semanais ÷ 6 dias × 30 dias. Para 44 horas, 44 ÷ 6 × 30 = **220**. Quem tem jornada menor tem divisor menor, e por isso a hora normal fica mais cara:
+
+| Jornada semanal | Divisor | Hora normal (salário de R$ 3.300) | Hora extra com 50% |
+| --- | --- | --- | --- |
+| 44 horas | 220 | R$ 15,00 | R$ 22,50 |
+| 40 horas | 200 | R$ 16,50 | R$ 24,75 |
+| 36 horas | 180 | R$ 18,33 | R$ 27,50 |
+| 30 horas | 150 | R$ 22,00 | R$ 33,00 |
+
+Para a jornada de 40 horas, o divisor 200 está confirmado pela Súmula 431 do TST. Algumas categorias, como bancários e profissionais com lei própria, têm regras específicas. Na dúvida, confira o divisor que aparece no seu holerite.
+
+## Adicional de 50% ou de 100%: quando vale cada um
+
+| Situação | Adicional | Base legal |
+| --- | --- | --- |
+| Hora extra em dia útil (segunda a sábado) | mínimo de 50% | Constituição, art. 7º, XVI; CLT, art. 59, § 1º |
+| Domingo ou feriado trabalhado sem folga compensatória | 100% (pagamento em dobro) | Lei 605/1949, art. 9º; Súmula 146 do TST |
+| Hora extra entre 22h e 5h (trabalhador urbano) | 50% sobre a hora noturna, que já tem 20% | CLT, art. 73; OJ 97 da SDI-1 do TST |
+| Convenção ou acordo coletivo com percentual maior | o que estiver na norma coletiva (60%, 70%, 100%…) | convenção ou acordo coletivo da categoria |
+
+Dois pontos geram confusão:
+
+- **Sábado não é dia de 100%.** Para a lei, o sábado é dia útil. Se a empresa distribui as 44 horas de segunda a sexta (por exemplo, 8h48 por dia), as horas trabalhadas no sábado são extras com **50%**, a não ser que a convenção coletiva da categoria preveja mais.
+- **Os 100% valem só sem folga.** Se você trabalhou no domingo ou no feriado e ganhou outro dia de folga na mesma semana, não há pagamento em dobro. Veja quais são os feriados do próximo ano em [feriados 2027](/blog/feriados-2027/).
+
+## Transforme os minutos em decimal antes de multiplicar
+
+Dinheiro se multiplica por horas **decimais**. Uma hora tem 60 minutos, então 20 minutos são 20 ÷ 60 = 0,33 hora, não 0,20.
+
+Veja o tamanho do erro com a hora extra de R$ 22,50:
+
+- **Certo:** 1h20 = 1,33 hora → 1,33 × R$ 22,50 = **R$ 30,00**.
+- **Errado:** 1h20 tratado como 1,20 → 1,20 × R$ 22,50 = R$ 27,00. Você perderia R$ 3,00 por dia.
+
+| Minutos | Em decimal | Minutos | Em decimal |
+| --- | --- | --- | --- |
+| 10 min | 0,17 | 40 min | 0,67 |
+| 15 min | 0,25 | 45 min | 0,75 |
+| 20 min | 0,33 | 50 min | 0,83 |
+| 30 min | 0,50 | 55 min | 0,92 |
+
+A [calculadora de horas](/calculadora-de-horas/) faz essa conversão sozinha e mostra o total em horas e minutos e em decimal.
+
+## Como saber quantas horas extras você fez no dia
+
+Hora extra é a diferença entre o que você trabalhou e a sua jornada do dia. Exemplo: jornada de **8h48** (44 horas de segunda a sexta), entrada às 8h, almoço das 12h às 13h e saída às 19h.
+
+- Da entrada à saída: 11 horas.
+- Menos 1 hora de almoço: **10h00 trabalhadas**.
+- Menos a jornada de 8h48: **1h12 de hora extra**, que em decimal é 1,20.
+- Valor com o salário do exemplo: 1,20 × R$ 22,50 = **R$ 27,00**.
+
+[Veja esse cálculo pronto na calculadora de horas](/calculadora-de-horas/?modo=trabalhadas&entrada=08:00&saida=19:00&ini=12:00&fim=13:00&jornada=8:48): ela compara as horas trabalhadas com a jornada e mostra a diferença.
+
+### Os 5 minutos de tolerância
+
+Pequenos atrasos e saídas tardias no ponto não viram hora extra. Pela CLT (art. 58, § 1º), variações de **até 5 minutos por marcação**, com limite de **10 minutos por dia**, não são descontadas nem pagas. Se passar de 10 minutos no dia, **todo o tempo excedente** conta como hora extra, não só o que passou do limite (Súmula 366 do TST).
+
+## O reflexo da hora extra no DSR
+
+Quem faz horas extras com frequência tem direito a recebê-las também no **descanso semanal remunerado**, ou seja, nos domingos e feriados do mês (Lei 605/1949 e Súmula 172 do TST). A conta é:
+
+> **DSR = (total de horas extras do mês em reais ÷ dias úteis) × domingos e feriados**
+
+Aqui, **dias úteis** são os dias de segunda a sábado que não são feriado.
+
+### Exemplo completo: março de 2027
+
+Março de 2027 tem 31 dias: **4 domingos**, **1 feriado** (a Sexta-feira Santa, 26/03) e **26 dias úteis**. Com o salário de R$ 3.300, imagine 12 horas extras em dias comuns e 4 horas trabalhadas no feriado sem folga:
+
+| Item | Cálculo | Valor |
+| --- | --- | --- |
+| Horas extras com 50% | 12 × R$ 22,50 | R$ 270,00 |
+| Horas no feriado (100%) | 4 × R$ 30,00 | R$ 120,00 |
+| Total de horas extras | R$ 270,00 + R$ 120,00 | R$ 390,00 |
+| Reflexo no DSR | R$ 390,00 ÷ 26 × 5 | R$ 75,00 |
+| **Total a receber de horas extras** |  | **R$ 465,00** |
+
+O número de dias úteis muda todo mês, então o DSR também muda. Em novembro de 2027, por exemplo, são só 23 dias úteis, por causa de 4 domingos e dos feriados de 2, 15 e 20 de novembro. Para contar os dias de qualquer mês, use o [contador de dias úteis](/contador-de-dias-uteis/).
+
+## Hora extra noturna
+
+Para o trabalhador urbano, o período noturno vai das **22h às 5h** e tem duas regras próprias (CLT, art. 73):
+
+- **Adicional noturno de 20%** sobre a hora normal.
+- **Hora reduzida:** cada hora noturna tem 52 minutos e 30 segundos. Por isso, 7 horas no relógio, das 22h às 5h, valem **8 horas** de trabalho.
+
+Quando a hora extra acontece à noite, os adicionais se somam: primeiro aplica-se o noturno e depois a hora extra. Com a hora normal de R$ 15,00:
+
+- Hora noturna: R$ 15,00 × 1,2 = R$ 18,00.
+- Hora extra noturna com 50%: R$ 18,00 × 1,5 = **R$ 27,00**.
+
+No trabalho rural, o horário noturno é das 21h às 5h na lavoura e das 20h às 4h na pecuária, com adicional de 25% e sem hora reduzida (Lei 5.889/1973).
+
+## Limites: quantas horas extras você pode fazer
+
+- **Até 2 horas extras por dia**, combinadas por acordo individual, acordo coletivo ou convenção (CLT, art. 59).
+- O limite pode ser ultrapassado em caso de **força maior** ou para concluir **serviços inadiáveis**. Nos serviços inadiáveis, o trabalho não pode passar de 12 horas no dia (CLT, art. 61).
+- **Menores de 18 anos** não podem fazer hora extra, salvo para compensação ou por força maior (CLT, art. 413).
+- **Tempo parcial:** quem tem contrato de até 26 horas semanais pode fazer até 6 horas extras por semana. Com 30 horas semanais, não há hora extra (CLT, art. 58-A).
+- **Escala 12x36:** os feriados trabalhados já são considerados compensados, e as horas além da escala são extras (CLT, art. 59-A).
+
+### Quem não recebe hora extra
+
+A CLT (art. 62) exclui do controle de jornada quem exerce **cargo de confiança** com gratificação de pelo menos 40% do salário, quem faz **trabalho externo** sem possibilidade de controle de horário e quem está em **teletrabalho por produção ou tarefa**. Fora dessas situações, o tempo além da jornada deve ser pago ou compensado.
+
+## Banco de horas: pagar ou compensar
+
+No banco de horas, as horas extras não são pagas: viram **folgas**. A lei define prazos para a compensação (CLT, art. 59):
+
+| Tipo de acordo | Prazo para compensar |
+| --- | --- |
+| Acordo individual, tácito ou escrito | no mesmo mês |
+| Acordo individual escrito | até 6 meses |
+| Acordo ou convenção coletiva | até 1 ano |
+
+Exemplo: horas feitas em 15/03/2027 em um banco de horas de 6 meses precisam ser compensadas até **15/09/2027**. Se o prazo vencer sem a folga, as horas devem ser pagas como extras. Na **demissão**, o saldo positivo que ainda não foi compensado também é pago como hora extra, calculada sobre o salário da data da rescisão (CLT, art. 59, § 3º).
+
+## Hora extra entra no 13º, nas férias e na rescisão?
+
+Sim, quando é **habitual**. As horas extras feitas com regularidade entram pela **média** no cálculo do 13º salário (Súmula 45 do TST), das férias com 1/3 (CLT, art. 142, § 5º), do aviso prévio indenizado (CLT, art. 487, § 5º) e do FGTS (Súmula 63 do TST). Elas também têm desconto de INSS e de Imposto de Renda, como o salário.
+
+Se a empresa corta horas extras que você fez por pelo menos um ano, a Súmula 291 do TST prevê uma indenização equivalente a um mês das horas suprimidas para cada ano de serviço com horas extras.
+
+Para entender os prazos que costumam vir junto com essas verbas, veja como funciona o [aviso prévio proporcional](/blog/aviso-previo-como-contar/) e [como contar os dias de férias](/blog/ferias-clt-como-contar-os-dias/). E para saber quando o salário com as horas extras cai na conta, veja o [quinto dia útil de 2027](/blog/quinto-dia-util-2027/).
+
+## Perguntas frequentes
+
+### Como calcular o valor da hora extra?
+
+Divida o salário pelo divisor da sua jornada (220 para 44 horas semanais) para achar a hora normal. Multiplique por 1,5 para o adicional de 50% ou por 2 para o de 100%. Depois, multiplique pela quantidade de horas extras em decimal. Com salário de R$ 3.300: R$ 15,00 a hora normal, R$ 22,50 a hora extra com 50%.
+
+### Quantas horas extras posso fazer por dia?
+
+Até 2 horas por dia, segundo o art. 59 da CLT. O limite pode ser ultrapassado por força maior ou para concluir serviços inadiáveis; nesse segundo caso, a jornada não pode passar de 12 horas no dia (art. 61).
+
+### Hora extra no sábado é 50% ou 100%?
+
+Em regra, 50%, porque o sábado é dia útil para a lei. O adicional de 100% vale para domingos e feriados trabalhados sem folga compensatória. A convenção coletiva da sua categoria pode prever um percentual maior para o sábado.
+
+### Como calcular hora extra de minutos?
+
+Converta os minutos em decimal, dividindo por 60. Assim, 45 minutos são 0,75 hora e 1h20 são 1,33 hora. Depois, multiplique pelo valor da hora extra. A [calculadora de horas](/calculadora-de-horas/) faz a conversão automaticamente.
+
+### O que é o reflexo da hora extra no DSR?
+
+É o valor das horas extras pago também nos dias de descanso. Divida o total de horas extras do mês, em reais, pelos dias úteis (segunda a sábado, sem feriados) e multiplique pelo número de domingos e feriados do mês.
+
+### Sou obrigado a fazer hora extra?
+
+A hora extra depende de acordo entre empregado e empresa, individual ou coletivo. Sem esse acordo, a exigência só é permitida nas situações do art. 61 da CLT, como força maior ou serviços que não podem ser adiados sem prejuízo.
+
+### O que acontece com o banco de horas na demissão?
+
+O saldo de horas que ainda não foi compensado deve ser pago como hora extra, com o valor da hora calculado sobre o salário da data da rescisão (CLT, art. 59, § 3º).
+
+---
+
+*Este artigo é informativo e resume as regras gerais da CLT e da jurisprudência do TST. Convenções e acordos coletivos, categorias com jornada especial e o trabalho doméstico podem ter regras próprias. Em caso de dúvida, consulte o sindicato da sua categoria ou um advogado trabalhista.*
