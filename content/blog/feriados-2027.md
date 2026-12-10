@@ -2,7 +2,7 @@
 title: Feriados 2027: Calendário Completo e Feriados Prolongados
 description: Veja todos os feriados nacionais de 2027 com dia da semana, os feriados prolongados do ano, os pontos facultativos e quantos dias úteis 2027 terá.
 date: 2026-11-29
-updated: 2026-12-03
+updated: 2026-12-11
 tool: feriados
 coverLabel: Feriados 2027
 coverMonth: 2027-11
@@ -119,7 +119,7 @@ A lista acima traz apenas os feriados **nacionais**. Ficam de fora:
 - **Feriados estaduais**, como a Revolução Constitucionalista em São Paulo (9 de julho), a Independência da Bahia (2 de julho) e a Revolução Farroupilha no Rio Grande do Sul (20 de setembro);
 - **Feriados municipais**, como o aniversário da cidade e o dia do padroeiro;
 - **Pontos facultativos extras** que o governo federal define a cada ano, como o Dia do Servidor Público (28 de outubro) e, em anos anteriores, as tardes de 24 e 31 de dezembro;
-- **Recesso forense**, que suspende prazos processuais de 20 de dezembro a 20 de janeiro.
+- **Recesso forense**, que suspende prazos processuais de 20 de dezembro a 20 de janeiro. Veja as datas e exemplos de contagem em [recesso forense 2026/2027](/blog/recesso-forense/).
 
 Se o seu prazo ou a sua escala dependem dessas datas, confirme no calendário do seu estado, da sua cidade ou do tribunal.
 
