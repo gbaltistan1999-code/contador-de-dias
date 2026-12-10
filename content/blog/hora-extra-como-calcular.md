@@ -2,6 +2,7 @@
 title: "Hora Extra: Como Calcular o Valor (50%, 100% e DSR)"
 description: Aprenda a calcular a hora extra passo a passo, com divisor 220, adicional de 50% e 100%, reflexo no DSR, hora extra noturna e exemplos com valores.
 date: 2026-12-09
+updated: 2026-12-11
 tool: horas
 coverLabel: Hora extra
 coverMonth: 2027-03
@@ -155,7 +156,7 @@ Exemplo: horas feitas em 15/03/2027 em um banco de horas de 6 meses precisam ser
 
 ## Hora extra entra no 13º, nas férias e na rescisão?
 
-Sim, quando é **habitual**. As horas extras feitas com regularidade entram pela **média** no cálculo do 13º salário (Súmula 45 do TST), das férias com 1/3 (CLT, art. 142, § 5º), do aviso prévio indenizado (CLT, art. 487, § 5º) e do FGTS (Súmula 63 do TST). Elas também têm desconto de INSS e de Imposto de Renda, como o salário.
+Sim, quando é **habitual**. As horas extras feitas com regularidade entram pela **média** no cálculo do [13º salário](/blog/decimo-terceiro-salario-como-calcular/) (Súmula 45 do TST), das férias com 1/3 (CLT, art. 142, § 5º), do aviso prévio indenizado (CLT, art. 487, § 5º) e do FGTS (Súmula 63 do TST). Elas também têm desconto de INSS e de Imposto de Renda, como o salário.
 
 Se a empresa corta horas extras que você fez por pelo menos um ano, a Súmula 291 do TST prevê uma indenização equivalente a um mês das horas suprimidas para cada ano de serviço com horas extras.
 

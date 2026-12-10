@@ -2,6 +2,7 @@
 title: "Aviso Prévio Proporcional: Tabela e Como Contar os Dias"
 description: Veja quantos dias de aviso prévio você tem (30 + 3 por ano, até 90), a tabela completa, como contar a data final e exemplos com datas de 2027.
 date: 2026-12-06
+updated: 2026-12-11
 tool: somar
 coverLabel: Aviso prévio
 coverMonth: 2027-04
@@ -80,7 +81,7 @@ Quem **pede demissão** não tem direito a essa redução de jornada.
 No aviso indenizado, a empresa dispensa o empregado na hora e paga o salário do período de aviso. Mesmo sem trabalhar, esse período **conta como tempo de serviço** (CLT, art. 487, § 1º). É a chamada **projeção do aviso prévio**:
 
 - a data de saída anotada na carteira de trabalho é a do **fim do aviso projetado**, e não a do dia em que a pessoa saiu (Orientação Jurisprudencial 82 da SDI-1 do TST);
-- os dias projetados entram no cálculo do **13º salário** e das **férias proporcionais**.
+- os dias projetados entram no cálculo do **13º salário** e das **férias proporcionais**. Veja [como calcular o 13º salário](/blog/decimo-terceiro-salario-como-calcular/).
 
 ### O detalhe que vale mais 1/12 de 13º e férias
 
