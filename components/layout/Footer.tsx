@@ -36,6 +36,13 @@ export function Footer({ year, showBlog = false }: { year: number; showBlog?: bo
           >
             Contar dias agora
           </Link>
+          <p className="mt-8">
+            <a href="https://twelve.tools" target="_blank" rel="noopener" className="inline-block opacity-90 transition hover:opacity-100">
+              {/* Selo de diretório: precisa ser carregado do próprio site para a verificação. */}
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="https://twelve.tools/badge2-dark.svg" alt="Featured on Twelve Tools" width={148} height={40} loading="lazy" decoding="async" />
+            </a>
+          </p>
         </div>
 
         <nav aria-label="Ferramentas e guias">
