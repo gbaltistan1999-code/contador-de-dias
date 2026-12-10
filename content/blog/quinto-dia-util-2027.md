@@ -1,14 +1,15 @@
 ---
 title: Quinto Dia Útil 2027: Datas de Pagamento de Cada Mês
-description: Veja o quinto dia útil de cada mês de 2027, como calcular passo a passo, por que o sábado conta e o que muda quando a data cai em um sábado.
+description: O quinto dia útil de janeiro de 2027 é quinta-feira, 07/01. Veja a data de cada mês de 2027, como calcular e por que o sábado conta como dia útil.
 date: 2026-11-30
+updated: 2026-12-11
 tool: uteis
 coverLabel: Quinto dia útil 2027
 coverMonth: 2027-01
 coverCaption: Em janeiro de 2027, o feriado de 1º de janeiro empurra o quinto dia útil para a quinta-feira, dia 7.
 ---
 
-O **quinto dia útil** é o prazo máximo para o pagamento do salário mensal no Brasil. Pela regra mais usada, contam-se os dias **de segunda a sábado**, pulando domingos e feriados. Abaixo está a data do quinto dia útil de cada mês de 2027, como fazer a conta sozinho e os casos que mais geram dúvida.
+O **quinto dia útil** é o prazo máximo para o pagamento do salário mensal no Brasil. Pela regra mais usada, contam-se os dias **de segunda a sábado**, pulando domingos e feriados. O próximo é o de **janeiro de 2027**, que cai na **quinta-feira, 07/01/2027**, porque o dia 1º é feriado; em fevereiro, é a **sexta-feira, 05/02/2027**. Abaixo está a data do quinto dia útil de cada mês de 2027, como fazer a conta sozinho e os casos que mais geram dúvida.
 
 ## Quinto dia útil de cada mês em 2027
 
@@ -29,6 +30,24 @@ O **quinto dia útil** é o prazo máximo para o pagamento do salário mensal no
 | dezembro de 2027 | novembro | 06/12/2027 | segunda-feira |
 
 A tabela considera os feriados **nacionais** e conta o sábado como dia útil. Se houver feriado estadual ou municipal no começo do mês na sua cidade, o quinto dia útil passa para o dia útil seguinte.
+
+## Quinto dia útil de janeiro de 2027
+
+O salário de dezembro de 2026 deve ser pago até **quinta-feira, 7 de janeiro de 2027**. A contagem fica assim:
+
+| Dia | Data | Conta? |
+| --- | --- | --- |
+| sexta-feira | 01/01/2027 | não (feriado de Confraternização Universal) |
+| sábado | 02/01/2027 | 1º dia útil |
+| domingo | 03/01/2027 | não |
+| segunda-feira | 04/01/2027 | 2º dia útil |
+| terça-feira | 05/01/2027 | 3º dia útil |
+| quarta-feira | 06/01/2027 | 4º dia útil |
+| quinta-feira | 07/01/2027 | **5º dia útil** |
+
+Se a empresa ou a convenção coletiva da sua categoria contar só os dias **de segunda a sexta**, o sábado sai da conta e o quinto dia útil de janeiro passa para **sexta-feira, 08/01/2027**. Em fevereiro de 2027, as duas contagens dão a mesma data: **sexta-feira, 05/02/2027**.
+
+Lembre que, em dezembro, além do salário, a 2ª parcela do [13º salário](/blog/decimo-terceiro-salario-como-calcular/) deve ser paga até 18/12/2026, porque o dia 20 cai num domingo.
 
 ## O que diz a lei
 
@@ -82,7 +101,7 @@ Já o feriado de 7 de setembro cai depois do quinto dia útil (06/09) e não alt
 
 ### Quando cai o quinto dia útil de janeiro de 2027?
 
-Na quinta-feira, 7 de janeiro de 2027, porque o dia 1º é feriado e o domingo, dia 3, não conta.
+Na quinta-feira, 7 de janeiro de 2027, porque o dia 1º é feriado e o domingo, dia 3, não conta. Se a sua empresa contar só de segunda a sexta, a data passa para sexta-feira, 8 de janeiro.
 
 ### Domingo conta como dia útil?
 

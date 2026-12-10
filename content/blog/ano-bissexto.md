@@ -2,7 +2,7 @@
 title: "Ano Bissexto: O Que É, Qual Foi o Último e o Próximo"
 description: O último ano bissexto foi 2024 e o próximo será 2028. Entenda o que é ano bissexto, a regra para identificá-lo e por que 2100 não será.
 date: 2026-12-03
-updated: 2026-12-05
+updated: 2026-12-11
 tool: diaSemana
 coverLabel: Ano bissexto
 coverMonth: 2028-02
@@ -52,6 +52,27 @@ Essa regra das exceções existe porque as “quase 6 horas” que sobram por an
 
 O último ano bissexto foi **2024**, quando o 29 de fevereiro caiu numa quinta-feira. Quer saber o dia da semana de outra data? Use a ferramenta [que dia da semana foi](/dia-da-semana/?data=2028-02-29#contador), que também informa se o ano é bissexto.
 
+## Anos bissextos anteriores
+
+| Ano | Foi bissexto? | 29 de fevereiro caiu em |
+| --- | --- | --- |
+| 2024 | sim (o último) | quinta-feira |
+| 2020 | sim | sábado |
+| 2016 | sim | segunda-feira |
+| 2012 | sim | quarta-feira |
+| 2008 | sim | sexta-feira |
+| 2004 | sim | domingo |
+| 2000 | sim | terça-feira |
+
+Os anos entre eles foram comuns, com 365 dias: **2025, 2023, 2022, 2021, 2019, 2018, 2017, 2014, 2002** e assim por diante não foram bissextos. A conta é sempre a mesma: só é bissexto o ano divisível por 4, com a exceção dos anos terminados em 00 que não são divisíveis por 400.
+
+| Ano | É bissexto? | Por quê |
+| --- | --- | --- |
+| 2025 | não | 2025 ÷ 4 = 506,25 |
+| 2026 | não | 2026 ÷ 4 = 506,5 |
+| 2027 | não | 2027 ÷ 4 = 506,75 |
+| 2028 | sim | 2028 ÷ 4 = 507 |
+
 ## Um pouco de história
 
 A ideia de acrescentar um dia a cada quatro anos vem do **calendário juliano**, criado em 46 a.C. por ordem de **Júlio César**. Ele colocava um ano bissexto a cada quatro anos, sem exceções — o que deixava o ano médio com 365 dias e 6 horas, cerca de 11 minutos mais longo que o ano solar.
@@ -90,6 +111,14 @@ Sim. 2028 é divisível por 4 e não termina em 00, então terá 366 dias e um 2
 ### 2026 é ano bissexto?
 
 Não. 2026 não é divisível por 4, então tem 365 dias e fevereiro termina no dia 28. 2027 também não será bissexto; o próximo é 2028.
+
+### 2027 é ano bissexto?
+
+Não. 2027 não é divisível por 4 (2027 ÷ 4 = 506,75), então terá 365 dias e fevereiro terminará no dia 28. O próximo ano bissexto será 2028.
+
+### 2025 foi ano bissexto?
+
+Não. 2025 foi um ano comum, com 365 dias. O último ano bissexto foi 2024, e antes dele, 2020.
 
 ### Por que 2100 não será bissexto?
 
