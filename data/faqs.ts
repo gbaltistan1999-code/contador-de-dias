@@ -269,6 +269,43 @@ export const DIA_SEMANA_FAQS: FaqItem[] = [
   },
 ];
 
+export const DIA_ANO_FAQS: FaqItem[] = [
+  {
+    question: "Como saber que dia do ano é hoje?",
+    answer:
+      "Some os dias dos meses que já terminaram e acrescente o dia de hoje. Em 12 de dezembro de 2026, por exemplo, janeiro a novembro somam 334 dias; mais 12, é o 346º dia do ano. A ferramenta desta página faz essa conta automaticamente com a data do seu dispositivo.",
+  },
+  {
+    question: "Quantos dias faltam para acabar o ano?",
+    answer:
+      "Subtraia o número do dia de hoje do total de dias do ano (365, ou 366 em ano bissexto). Em 12 de dezembro de 2026, faltam 19 dias para acabar o ano, sem contar o próprio dia 12. Para acompanhar a contagem regressiva até a virada em horas e minutos, use a contagem para o Ano Novo.",
+  },
+  {
+    question: "Quantos dias do ano já se passaram?",
+    answer:
+      "É o número do dia de hoje menos 1, se você não contar o dia atual. No 346º dia do ano, por exemplo, já se passaram 345 dias completos. A ferramenta mostra os dois números e a porcentagem do ano que já passou.",
+  },
+  {
+    question: "Qual é o dia do meio do ano?",
+    answer:
+      "Em um ano comum, como 2027, é 2 de julho: o 183º dia, com 182 dias antes e 182 depois. Em um ano bissexto, como 2028, o meio do ano fica entre 1º e 2 de julho.",
+  },
+  {
+    question: "Qual é o 100º dia do ano?",
+    answer: "Em um ano comum, é 10 de abril. Em um ano bissexto, por causa do 29 de fevereiro, é 9 de abril. Em 2027, o 100º dia cai num sábado.",
+  },
+  {
+    question: "O que é data juliana?",
+    answer:
+      "No comércio e na indústria, data juliana é a data escrita pelo número do dia no ano, de 001 a 365 (ou 366), em geral precedido do ano com dois dígitos: 27032 é o 32º dia de 2027, ou seja, 1º de fevereiro de 2027. Ela aparece em códigos de lote e de fabricação. Não confunda com o calendário juliano, o antigo calendário de Júlio César.",
+  },
+  {
+    question: "Em que semana do ano estamos?",
+    answer:
+      "A ferramenta mostra a semana pelo padrão ISO 8601, em que a semana começa na segunda-feira e a semana 1 é a que contém a primeira quinta-feira do ano. Por esse padrão, 2026 tem 53 semanas, e o dia 1º de janeiro de 2027 ainda pertence à semana 53 de 2026.",
+  },
+];
+
 export const IDADE_FAQS: FaqItem[] = [
   {
     question: "Como calcular a idade exata?",

@@ -103,6 +103,10 @@ Já o feriado de 7 de setembro cai depois do quinto dia útil (06/09) e não alt
 
 Na quinta-feira, 7 de janeiro de 2027, porque o dia 1º é feriado e o domingo, dia 3, não conta. Se a sua empresa contar só de segunda a sexta, a data passa para sexta-feira, 8 de janeiro.
 
+### Quando cai o quinto dia útil de fevereiro de 2027?
+
+Na sexta-feira, 5 de fevereiro de 2027. Fevereiro começa numa segunda-feira e não tem feriado na primeira semana, então a data é a mesma contando de segunda a sábado ou só de segunda a sexta. O Carnaval (8 e 9 de fevereiro) vem depois e não muda o pagamento.
+
 ### Domingo conta como dia útil?
 
 Não. Domingos e feriados nunca entram na contagem do quinto dia útil.

@@ -162,6 +162,12 @@ export function dayOfYear(dayNumber: DayNumber): number {
   return dayNumber - fromCivil(year, 1, 1) + 1;
 }
 
+/** Código de data juliana usado em lotes e validades: AADDD (ano com 2 dígitos + dia do ano com 3). */
+export function julianCode(dayNumber: DayNumber): string {
+  const { year } = toCivil(dayNumber);
+  return `${String(year % 100).padStart(2, "0")}${String(dayOfYear(dayNumber)).padStart(3, "0")}`;
+}
+
 /** Semana ISO 8601 (semana começa na segunda; semana 1 contém a primeira quinta). */
 export function isoWeek(dayNumber: DayNumber): { week: number; year: number } {
   const wd = weekday(dayNumber) || 7; // 1 = segunda … 7 = domingo

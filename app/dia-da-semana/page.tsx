@@ -125,7 +125,8 @@ export default function DiaDaSemanaPage() {
           <p>
             Para saber quantos dias existem entre duas datas, use o <Link href={PAGES.home.path}>contador de dias</Link>. Para descobrir a
             data daqui a X dias, use a calculadora de <Link href={PAGES.somar.path}>somar dias a uma data</Link>. E para ver quantos dias
-            faltam para um evento, a <Link href={PAGES.faltam.path}>contagem regressiva</Link>.
+            faltam para um evento, a <Link href={PAGES.faltam.path}>contagem regressiva</Link>. O número de uma data dentro do ano
+            (de 1 a 366) está na página <Link href={PAGES.diaAno.path}>que dia do ano é hoje</Link>.
           </p>
         </Prose>
       </Section>

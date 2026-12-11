@@ -2,7 +2,7 @@
 title: "Dias da Semana: Ordem, Abreviação, Plural e em Inglês"
 description: Veja os dias da semana em ordem, por que em português eles terminam em “feira”, como abreviar, o plural correto e os nomes em inglês e espanhol.
 date: 2026-12-02
-updated: 2026-12-06
+updated: 2026-12-12
 tool: diaSemana
 coverLabel: Dias da semana
 coverMonth: 2026-12
@@ -44,6 +44,18 @@ Em português, a abreviação usa as **três primeiras letras seguidas de ponto*
 - **Quarta e quinta** começam com as mesmas letras, então a abreviação precisa das três letras: **qua.** e **qui.**
 - **Só a inicial** (D, S, T, Q, Q, S, S) funciona no topo de calendários, onde a posição mostra qual é o dia. Em textos, prefira as três letras, porque segunda, sexta e sábado têm a mesma inicial.
 
+### Como abreviar cada dia
+
+- **Abreviação de domingo:** dom. (em calendários, D ou DOM)
+- **Abreviação de segunda-feira:** seg. ou 2ª (SEG)
+- **Abreviação de terça-feira:** ter. ou 3ª (TER)
+- **Abreviação de quarta-feira:** qua. ou 4ª (QUA)
+- **Abreviação de quinta-feira:** qui. ou 5ª (QUI)
+- **Abreviação de sexta-feira:** sex. ou 6ª (SEX)
+- **Abreviação de sábado:** sáb. (SÁB), sempre com acento
+
+Em letras maiúsculas, como em calendários, relógios e placas, o ponto costuma ser omitido: SEG, TER, QUA. A palavra **semana** também tem abreviação: **sem.**
+
 ## Por que os dias da semana terminam em “feira”?
 
 Na maioria das línguas europeias, os dias homenageiam o Sol, a Lua e os planetas conhecidos na Antiguidade, que por sua vez tinham nomes de deuses romanos: Lua, Marte, Mercúrio, Júpiter, Vênus e Saturno. No português, a história foi diferente.
@@ -62,6 +74,20 @@ Os dois dias que não terminam em “feira” têm origem religiosa:
 - **Plural:** as duas partes vão para o plural — **segundas-feiras**, **terças-feiras**, **sextas-feiras**. Domingo e sábado ficam “domingos” e “sábados”.
 - **Forma curta:** na fala e na escrita informal, é comum dizer apenas “segunda”, “terça”, “sexta”: “a reunião é na quarta”.
 
+### Plural dos dias da semana
+
+| Singular | Plural |
+| --- | --- |
+| domingo | domingos |
+| segunda-feira | segundas-feiras |
+| terça-feira | terças-feiras |
+| quarta-feira | quartas-feiras |
+| quinta-feira | quintas-feiras |
+| sexta-feira | sextas-feiras |
+| sábado | sábados |
+
+Na forma curta, só a primeira palavra existe e vai para o plural: “às segundas”, “às sextas”.
+
 ## Dias da semana em inglês e em espanhol
 
 | Português | Inglês | Espanhol |
@@ -75,6 +101,24 @@ Os dois dias que não terminam em “feira” têm origem religiosa:
 | sábado | Saturday | sábado |
 
 No **espanhol**, os nomes vêm dos astros e deuses romanos: *lunes* (Lua), *martes* (Marte), *miércoles* (Mercúrio), *jueves* (Júpiter) e *viernes* (Vênus). No **inglês**, Sunday e Monday lembram o Sol e a Lua, Saturday lembra Saturno, e os outros dias homenageiam deuses germânicos: Tiw (Tuesday), Woden (Wednesday), Thor (Thursday) e Frigg (Friday). Em inglês, ao contrário do português, os dias são escritos sempre com **inicial maiúscula**.
+
+### Monday, Friday, Thu: que dia é em português?
+
+Se você viu o dia em inglês num relógio, num aplicativo ou numa passagem, esta é a correspondência, com as abreviações que costumam aparecer na tela:
+
+- **Monday (MON)** é segunda-feira;
+- **Tuesday (TUE)** é terça-feira;
+- **Wednesday (WED)** é quarta-feira;
+- **Thursday (THU)** é quinta-feira;
+- **Friday (FRI)** é sexta-feira;
+- **Saturday (SAT)** é sábado;
+- **Sunday (SUN)** é domingo.
+
+A confusão mais comum é entre **Tuesday** (terça) e **Thursday** (quinta), que começam com a mesma letra. Uma dica: Thursday tem o “th” de Thor, o deus do trovão, e é o dia mais perto do fim de semana dos dois.
+
+### Lunes, martes, viernes: os dias em espanhol
+
+**Lunes** é segunda-feira, **martes** é terça-feira, **miércoles** é quarta-feira, **jueves** é quinta-feira e **viernes** é sexta-feira. **Sábado** e **domingo** são iguais nas duas línguas. Em espanhol, a abreviação também tem três letras: lun., mar., mié., jue., vie., sáb. e dom.
 
 ## Dias úteis e fim de semana
 
@@ -116,6 +160,22 @@ Sábado se abrevia **sáb.** e domingo, **dom.** Nos calendários, é comum usar
 ### Friday é que dia?
 
 Friday é **sexta-feira** em inglês. Ele costuma ser confundido com Thursday, que é a **quinta-feira**. A abreviação de Friday é **Fri**, e a de Thursday, **Thu**.
+
+### Qual é o segundo dia da semana?
+
+No calendário brasileiro, que começa no domingo, o segundo dia é a **segunda-feira**, e daí vem o nome. O terceiro é a terça-feira, e assim por diante. No padrão ISO 8601, em que a semana começa na segunda-feira, o segundo dia é a terça-feira.
+
+### A semana termina no sábado ou no domingo?
+
+No calendário brasileiro tradicional, termina no **sábado**, já que começa no domingo. No padrão ISO 8601, usado em agendas digitais, termina no **domingo**.
+
+### Sexta-feira é fim de semana?
+
+Não. A sexta-feira é o último dia útil da semana. O fim de semana é formado por **sábado e domingo**.
+
+### Segunda-feira se escreve com hífen?
+
+Sim: segunda-feira, terça-feira, quarta-feira, quinta-feira e sexta-feira são escritas com hífen. Sábado e domingo são palavras simples.
 
 ### Quantos dias úteis tem uma semana?
 

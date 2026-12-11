@@ -1,5 +1,5 @@
 ---
-title: "Páscoa 2027: Quando É, Sexta-feira Santa e Feriado"
+title: "Páscoa 2027 Será em 28 de Março: Sexta-feira Santa e Feriado"
 description: A Páscoa 2027 cai no domingo, 28 de março, e a Sexta-feira Santa, feriado nacional, em 26/03. Veja a Semana Santa, como a data é calculada e os próximos anos.
 date: 2026-12-05
 tool: faltam

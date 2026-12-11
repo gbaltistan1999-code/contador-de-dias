@@ -1,8 +1,8 @@
 ---
-title: "Ano Bissexto: O Que É, Qual Foi o Último e o Próximo"
-description: O último ano bissexto foi 2024 e o próximo será 2028. Entenda o que é ano bissexto, a regra para identificá-lo e por que 2100 não será.
+title: "Qual Foi o Último Ano Bissexto? Lista, Próximo e Regra"
+description: "O último ano bissexto foi 2024 e o próximo será 2028. Veja a lista de anos bissextos de 2000 a 2060, a regra dos anos terminados em 00 e por que 2100 não será."
 date: 2026-12-03
-updated: 2026-12-11
+updated: 2026-12-12
 tool: diaSemana
 coverLabel: Ano bissexto
 coverMonth: 2028-02
@@ -11,6 +11,17 @@ coverCaption: Fevereiro de 2028 terá 29 dias — e a terça-feira de Carnaval c
 ---
 
 **Ano bissexto** é o ano que tem **366 dias** em vez de 365. O dia a mais é o **29 de fevereiro**, acrescentado para manter o calendário alinhado com o movimento da Terra em volta do Sol. O **último ano bissexto foi 2024** e o **próximo será 2028** — 2025, 2026 e 2027 são anos comuns, com 365 dias. Abaixo você vê a regra para identificar um ano bissexto, a lista dos próximos e algumas curiosidades — como o fato de que **2100 não será bissexto**.
+
+## Resposta rápida
+
+| Pergunta | Resposta |
+| --- | --- |
+| Qual foi o último ano bissexto? | **2024** (29/02 caiu numa quinta-feira) |
+| Qual será o próximo ano bissexto? | **2028** (29/02 cairá numa terça-feira) |
+| 2026 é bissexto? | Não, tem 365 dias |
+| 2027 será bissexto? | Não, tem 365 dias |
+| De quanto em quanto tempo acontece? | A cada 4 anos, com exceção de alguns anos terminados em 00 |
+| Quantos dias tem um ano bissexto? | 366 dias (fevereiro com 29) |
 
 ## Por que existe o ano bissexto?
 
@@ -127,6 +138,26 @@ Porque termina em 00 e não é divisível por 400. Pela regra do calendário gre
 ### Quantos dias tem um ano bissexto?
 
 366 dias, com fevereiro tendo 29 dias em vez de 28. Veja a tabela com [quantos dias tem cada mês](/blog/quantos-dias-tem-cada-mes/) e quantas semanas e horas tem o ano.
+
+### Quando vai ser o próximo ano bissexto?
+
+Em 2028. Depois dele, os próximos serão 2032, 2036, 2040 e 2044. Entre 2024 e 2028 há três anos comuns: 2025, 2026 e 2027.
+
+### Ano bissexto acontece de quanto em quanto tempo?
+
+A cada 4 anos, na grande maioria das vezes. A exceção são os anos terminados em 00 que não são divisíveis por 400, como 1900 e 2100: neles, o intervalo entre dois anos bissextos chega a 8 anos (de 2096 a 2104, por exemplo).
+
+### 2024 foi ano bissexto?
+
+Sim. 2024 foi o último ano bissexto: teve 366 dias, e o 29 de fevereiro caiu numa quinta-feira.
+
+### 2022 foi ano bissexto?
+
+Não. 2022 não é divisível por 4 (2022 ÷ 4 = 505,5), então teve 365 dias. Os anos bissextos mais próximos dele foram 2020 e 2024.
+
+### Como saber se um ano é bissexto?
+
+Divida o ano por 4. Se a divisão for exata e o ano não terminar em 00, ele é bissexto. Se terminar em 00, só é bissexto quando também for divisível por 400. Na ferramenta [que dia da semana foi](/dia-da-semana/), qualquer data mostra se o ano é bissexto.
 
 ### 2000 foi ano bissexto?
 

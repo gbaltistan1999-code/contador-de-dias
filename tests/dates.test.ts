@@ -7,6 +7,7 @@ import {
   fromCivil,
   isLeapYear,
   isoWeek,
+  julianCode,
   parseISO,
   toCivil,
   toISO,
@@ -192,5 +193,14 @@ describe("validação", () => {
     expect(validateDate("10000-01-01", "x").ok).toBe(false);
     expect(validateDate("2026-02-30", "x").ok).toBe(false);
     expect(validateDate("2026-02-28", "x")).toEqual({ ok: true, value: d("2026-02-28") });
+  });
+});
+
+describe("data juliana (AADDD)", () => {
+  it("usa o ano com 2 dígitos e o dia do ano com 3", () => {
+    expect(julianCode(d("2027-02-01"))).toBe("27032");
+    expect(julianCode(d("2026-12-12"))).toBe("26346");
+    expect(julianCode(d("2028-12-31"))).toBe("28366");
+    expect(julianCode(d("2000-01-01"))).toBe("00001");
   });
 });

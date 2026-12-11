@@ -1,8 +1,8 @@
 ---
-title: "Férias CLT: Como Contar os Dias e Calcular as Datas"
-description: Veja como contar os 30 dias de férias, quando é a data de retorno, os prazos de aviso e pagamento, a divisão em até 3 períodos e os dias proibidos.
+title: "Férias CLT: Conta Sábado e Domingo? Como Contar os Dias"
+description: "Sim: férias são 30 dias corridos e contam sábados, domingos e feriados. Veja como achar o último dia e a volta, os prazos de pagamento e os dias proibidos."
 date: 2026-12-02
-updated: 2026-12-09
+updated: 2026-12-12
 tool: somar
 coverLabel: Férias CLT
 coverMonth: 2027-01
@@ -95,6 +95,14 @@ A empresa também pode dar **férias coletivas** a todos os funcionários ou a u
 ### Férias são contadas em dias corridos ou úteis?
 
 Em dias corridos. Sábados, domingos e feriados dentro do período de férias entram na contagem.
+
+### Férias contam sábado e domingo?
+
+Sim. Como as férias são contadas em dias corridos, sábados, domingos e feriados que caem dentro do período fazem parte dos 30 dias. Eles não são “devolvidos” no fim: 30 dias de férias são 30 dias do calendário.
+
+### Qual é o último dia de férias?
+
+É a data de início mais 29 dias, porque o primeiro dia já conta. Férias de 30 dias iniciadas em 04/01/2027 têm como último dia 02/02/2027. Para férias de 20 dias, some 19; para 15 dias, some 14.
 
 ### Como calcular o dia de volta das férias?
 

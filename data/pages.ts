@@ -89,6 +89,17 @@ export const PAGES = {
     hasTool: true,
     priority: 0.8,
   },
+  diaAno: {
+    path: "/dia-do-ano/",
+    label: "Dia do ano",
+    title: "Que Dia do Ano É Hoje? Dias que Passaram e que Faltam",
+    description:
+      "Veja que dia do ano é hoje (de 1 a 366), quantos dias do ano já passaram, quantos faltam para o ano acabar e a semana atual. Com tabela de data juliana.",
+    summary: "Número do dia no ano, dias que já passaram e quantos faltam para o ano acabar.",
+    group: "ferramenta",
+    hasTool: true,
+    priority: 0.7,
+  },
   idade: {
     path: "/calculadora-de-idade/",
     label: "Calculadora de idade",
@@ -207,5 +218,5 @@ export type PageKey = keyof typeof PAGES;
 export const ALL_PAGES: SitePage[] = Object.values(PAGES);
 
 export const MAIN_NAV: PageKey[] = ["home", "uteis", "somar", "faltam", "sobre"];
-export const FOOTER_TOOLS: PageKey[] = ["home", "uteis", "somar", "faltam", "semanas", "diaSemana", "idade", "horas", "corridosUteis", "feriados"];
+export const FOOTER_TOOLS: PageKey[] = ["home", "uteis", "somar", "faltam", "semanas", "diaSemana", "diaAno", "idade", "horas", "corridosUteis", "feriados"];
 export const FOOTER_INSTITUTIONAL: PageKey[] = ["sobre", "contato", "privacidade", "termos", "cookies", "aviso"];

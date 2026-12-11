@@ -153,6 +153,10 @@ Os 60 dias extras da Empresa Cidadã são pagos pela própria empresa, que receb
 
 São 120 dias pela Constituição e pela CLT. Em empresas do Programa Empresa Cidadã, a licença pode ser estendida para 180 dias, se a empregada pedir até o fim do primeiro mês após o parto. Servidoras públicas federais têm 180 dias.
 
+### Quantos meses tem a licença-maternidade em 2027?
+
+A licença de 120 dias equivale a cerca de **4 meses**, e a de 180 dias (Empresa Cidadã) a cerca de **6 meses**. A contagem, porém, é feita em dias, e não em meses: por isso a data final raramente cai no mesmo dia do mês em que a licença começou.
+
 ### A licença-maternidade conta sábados, domingos e feriados?
 
 Sim. A licença é contada em dias corridos, e todos os dias do calendário entram na conta, inclusive fins de semana e feriados.

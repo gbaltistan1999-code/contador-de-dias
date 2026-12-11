@@ -29,7 +29,7 @@ A última coluna mostra em que dia do ano cada mês termina em um ano comum (com
 | novembro | 30 | 334 (335) |
 | dezembro | 31 | 365 (366) |
 
-Repare em dois detalhes: **julho e agosto** são os únicos meses seguidos que têm 31 dias cada no meio do ano, e o mesmo acontece na virada, com **dezembro e janeiro**. Quer saber o número de uma data qualquer dentro do ano? A ferramenta [que dia da semana foi](/dia-da-semana/) mostra o dia do ano e a semana de qualquer data.
+Repare em dois detalhes: **julho e agosto** são os únicos meses seguidos que têm 31 dias cada no meio do ano, e o mesmo acontece na virada, com **dezembro e janeiro**. Quer saber o número de uma data qualquer dentro do ano? A página [que dia do ano é hoje](/dia-do-ano/) mostra o número do dia, quantos dias já passaram e quantos faltam para o ano acabar.
 
 ## Dois truques para decorar
 
@@ -146,6 +146,26 @@ Sete meses: janeiro, março, maio, julho, agosto, outubro e dezembro.
 ### Quais meses têm 30 dias?
 
 Quatro meses: abril, junho, setembro e novembro.
+
+### Julho tem 30 ou 31 dias?
+
+Julho tem **31 dias**, assim como agosto. São os dois únicos meses seguidos com 31 dias no meio do ano.
+
+### Maio tem 31 dias?
+
+Sim, maio tem **31 dias**. Abril, o mês anterior, e junho, o seguinte, têm 30.
+
+### Um mês tem quantos dias?
+
+Depende do mês: 28, 29, 30 ou 31 dias. Em média, um mês tem cerca de 30,4 dias (365 ÷ 12). Em contas de salário e juros, é comum usar o “mês comercial” de 30 dias.
+
+### Quantas semanas tem um mês?
+
+Quatro semanas e mais alguns dias: 4 semanas e 3 dias nos meses de 31 dias, 4 semanas e 2 dias nos de 30 e exatamente 4 semanas em fevereiro de 28 dias. Por isso um mês pode ter 4 ou 5 sábados, conforme o dia da semana em que começa.
+
+### Quantos dias úteis tem um mês?
+
+Normalmente entre 20 e 23 dias úteis, de segunda a sexta-feira, antes de descontar os feriados. Para saber o número exato de um mês, use o [contador de dias úteis](/contador-de-dias-uteis/), que já desconta os feriados nacionais.
 
 ### Quantos dias tem fevereiro de 2027?
 
