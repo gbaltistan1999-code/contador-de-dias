@@ -2,7 +2,7 @@
 title: "Aviso Prévio Proporcional: Tabela e Como Contar os Dias"
 description: Veja quantos dias de aviso prévio você tem (30 + 3 por ano, até 90), a tabela completa, como contar a data final e exemplos com datas de 2027.
 date: 2026-12-06
-updated: 2026-12-11
+updated: 2026-12-12
 tool: somar
 coverLabel: Aviso prévio
 coverMonth: 2027-04
@@ -104,6 +104,8 @@ Depois do fim do contrato, a empresa tem **10 dias** para pagar as verbas rescis
 - **Aviso indenizado:** como o empregado deixa de trabalhar no dia do aviso, o entendimento mais comum é contar os 10 dias a partir do desligamento, e não do fim da projeção. No exemplo de Ana, dispensada em 1º de março, o pagamento deveria sair até **quinta-feira, 11 de março de 2027**.
 
 Se o prazo terminar num fim de semana ou feriado, o mais seguro é a empresa pagar no dia útil anterior. O atraso gera multa de um salário a favor do empregado (art. 477, § 8º).
+
+Na dispensa sem justa causa, o prazo para pedir o seguro-desemprego vai do 7º ao 120º dia depois da dispensa. Veja quantas parcelas você recebe e a tabela de valores em [seguro-desemprego: prazo, parcelas e valores](/blog/seguro-desemprego-prazo-e-parcelas/).
 
 ## Quando não há aviso prévio (ou ele muda)
 
