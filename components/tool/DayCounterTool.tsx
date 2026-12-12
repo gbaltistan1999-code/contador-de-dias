@@ -1,19 +1,20 @@
 "use client";
 
 import { useMemo, useRef, useState, type KeyboardEvent, type ReactNode } from "react";
-import { Cake, CalendarPlus, CalendarRange, CalendarSearch, Hourglass, type LucideIcon } from "lucide-react";
+import { Baby, Cake, CalendarPlus, CalendarRange, CalendarSearch, Hourglass, type LucideIcon } from "lucide-react";
 import type { DayNumber } from "@/lib/dates";
 import type { AddType } from "@/lib/calculations";
 import { AddDays } from "./AddDays";
 import { AgeCalculator } from "./AgeCalculator";
 import { BetweenDates, type BetweenVariant } from "./BetweenDates";
 import { Countdown } from "./Countdown";
+import { PregnancyCalculator } from "./PregnancyCalculator";
 import { WeekdayFinder } from "./WeekdayFinder";
 import { TodayFacts } from "./TodayFacts";
 import { PrivacyLine } from "./ui";
 import { useSearch, useToday } from "./useToday";
 
-export type ToolMode = "entre" | "somar" | "faltam" | "dia" | "idade";
+export type ToolMode = "entre" | "somar" | "faltam" | "dia" | "idade" | "gravidez";
 
 const TAB_META: Record<ToolMode, { icon: LucideIcon; short: string; full: string; fullUteis?: string }> = {
   entre: { icon: CalendarRange, short: "Diferença", full: "Diferença entre datas", fullUteis: "Dias úteis entre datas" },
@@ -21,6 +22,7 @@ const TAB_META: Record<ToolMode, { icon: LucideIcon; short: string; full: string
   faltam: { icon: Hourglass, short: "Faltam", full: "Quantos dias faltam" },
   dia: { icon: CalendarSearch, short: "Dia", full: "Dia da semana" },
   idade: { icon: Cake, short: "Idade", full: "Calcular idade" },
+  gravidez: { icon: Baby, short: "Gravidez", full: "Semanas de gravidez" },
 };
 
 export interface DayCounterToolProps {
@@ -85,6 +87,7 @@ export function DayCounterTool({
     faltam: <Countdown today={today} params={params} twoColumns={twoColumns} />,
     dia: <WeekdayFinder today={today} params={params} twoColumns={twoColumns} />,
     idade: <AgeCalculator today={today} params={params} twoColumns={twoColumns} />,
+    gravidez: <PregnancyCalculator today={today} params={params} twoColumns={twoColumns} />,
   };
 
   return (

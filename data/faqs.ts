@@ -164,7 +164,7 @@ export const SEMANAS_FAQS: FaqItem[] = [
   {
     question: "Posso usar a contagem de semanas para a gestação?",
     answer:
-      "Como estimativa, sim: a idade gestacional costuma ser contada em semanas a partir da data da última menstruação, e 40 semanas equivalem a 280 dias. A data provável do parto, porém, deve ser definida e acompanhada pelo seu médico.",
+      "Como estimativa, sim: a idade gestacional costuma ser contada em semanas a partir da data da última menstruação, e 40 semanas equivalem a 280 dias. A data provável do parto, porém, deve ser definida e acompanhada pelo seu médico. Para a conta completa, use a calculadora de gravidez.",
   },
   {
     question: "A semana ISO é a mesma semana do calendário?",
@@ -303,6 +303,49 @@ export const DIA_ANO_FAQS: FaqItem[] = [
     question: "Em que semana do ano estamos?",
     answer:
       "A ferramenta mostra a semana pelo padrão ISO 8601, em que a semana começa na segunda-feira e a semana 1 é a que contém a primeira quinta-feira do ano. Por esse padrão, 2026 tem 53 semanas, e o dia 1º de janeiro de 2027 ainda pertence à semana 53 de 2026.",
+  },
+];
+
+export const GRAVIDEZ_FAQS: FaqItem[] = [
+  {
+    question: "Como calcular de quantas semanas estou?",
+    answer:
+      "Conte os dias desde o 1º dia da última menstruação (DUM) até hoje e divida por 7: o resultado inteiro são as semanas e o resto são os dias. Com DUM em 01/11/2026, em 12/12/2026 a gestação está com 5 semanas e 6 dias, ou seja, na 6ª semana.",
+  },
+  {
+    question: "Como calcular a data provável do parto?",
+    answer:
+      "Some 280 dias (40 semanas) ao 1º dia da última menstruação. Com DUM em 01/11/2026, a data provável do parto é 08/08/2027. Pela regra de Naegele, que dá praticamente o mesmo resultado, some 7 dias à DUM, volte 3 meses e acrescente 1 ano.",
+  },
+  {
+    question: "Quantas semanas dura uma gravidez?",
+    answer:
+      "Cerca de 40 semanas, ou 280 dias, contadas a partir da última menstruação. Como a concepção acontece por volta de duas semanas depois da DUM, o bebê se desenvolve por cerca de 38 semanas.",
+  },
+  {
+    question: "40 semanas de gravidez são quantos meses?",
+    answer:
+      "Cerca de 9 meses. No Brasil, é comum dividir assim: 1º mês até a 4ª semana, 2º até a 8ª, 3º até a 13ª, 4º até a 17ª, 5º até a 22ª, 6º até a 27ª, 7º até a 31ª, 8º até a 35ª e 9º mês da 36ª à 40ª semana.",
+  },
+  {
+    question: "Quando começa cada trimestre da gravidez?",
+    answer:
+      "O 1º trimestre vai até 13 semanas e 6 dias, o 2º trimestre vai de 14 semanas a 27 semanas e 6 dias, e o 3º trimestre começa com 28 semanas e vai até o parto.",
+  },
+  {
+    question: "Com quantas semanas o bebê é considerado a termo?",
+    answer:
+      "A partir de 37 semanas completas. Antes disso, o parto é considerado prematuro (pré-termo). De 37 a 38 semanas é o termo precoce, de 39 a 40 semanas, o termo completo, com 41 semanas, o termo tardio, e a partir de 42 semanas, pós-termo.",
+  },
+  {
+    question: "O bebê nasce na data provável do parto?",
+    answer:
+      "Raramente. A DPP é uma estimativa, e só uma pequena parte dos bebês nasce exatamente nesse dia. A maioria nasce entre 37 e 42 semanas. O ultrassom do 1º trimestre costuma ser o método mais preciso, e o médico pode ajustar a data com base nele.",
+  },
+  {
+    question: "Quando posso começar a licença-maternidade?",
+    answer:
+      "A partir de 28 dias antes do parto, com atestado médico, ou no dia do parto. A calculadora mostra a data que corresponde a 28 dias antes da DPP. Veja como contar os 120 ou 180 dias no artigo sobre licença-maternidade e paternidade.",
   },
 ];
 

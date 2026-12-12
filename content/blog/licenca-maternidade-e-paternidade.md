@@ -66,7 +66,7 @@ Repare que a licença de 120 dias quase nunca termina no mesmo dia do mês em qu
 
 ### Quando a licença pode começar
 
-A licença pode começar **até 28 dias antes do parto**, a pedido da empregada, com atestado médico (CLT, art. 392, § 1º). Se a data provável do parto é 05/04/2027, a licença pode começar a partir de **08/03/2027**. Nesse caso, os 120 dias terminam em **05/07/2027**, mesmo que o bebê nasça um pouco antes ou depois.
+A licença pode começar **até 28 dias antes do parto**, a pedido da empregada, com atestado médico (CLT, art. 392, § 1º). Se a data provável do parto é 05/04/2027, a licença pode começar a partir de **08/03/2027**. Nesse caso, os 120 dias terminam em **05/07/2027**, mesmo que o bebê nasça um pouco antes ou depois. Para achar a data provável do parto e o dia em que a licença pode começar, use a [calculadora de gravidez](/calculadora-de-gravidez/).
 
 Se a licença começar só no parto, ele é o dia 1. Em caso de **parto antecipado**, a mãe continua com os 120 dias completos (art. 392, § 3º). Por recomendação médica, os períodos de repouso antes e depois do parto podem ser aumentados em **2 semanas cada um** (art. 392, § 2º).
 

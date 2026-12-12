@@ -111,6 +111,17 @@ export const PAGES = {
     hasTool: true,
     priority: 0.8,
   },
+  gravidez: {
+    path: "/calculadora-de-gravidez/",
+    label: "Calculadora de gravidez",
+    title: "Calculadora de Gravidez: Semanas e Data Provável do Parto",
+    description:
+      "Calcule de quantas semanas você está e a data provável do parto (DPP) pela última menstruação, pelo ultrassom ou pela concepção. Veja trimestre e exames.",
+    summary: "Semanas de gestação, data provável do parto, trimestre e datas dos exames.",
+    group: "ferramenta",
+    hasTool: true,
+    priority: 0.8,
+  },
   horas: {
     path: "/calculadora-de-horas/",
     label: "Calculadora de horas",
@@ -218,5 +229,5 @@ export type PageKey = keyof typeof PAGES;
 export const ALL_PAGES: SitePage[] = Object.values(PAGES);
 
 export const MAIN_NAV: PageKey[] = ["home", "uteis", "somar", "faltam", "sobre"];
-export const FOOTER_TOOLS: PageKey[] = ["home", "uteis", "somar", "faltam", "semanas", "diaSemana", "diaAno", "idade", "horas", "corridosUteis", "feriados"];
+export const FOOTER_TOOLS: PageKey[] = ["home", "uteis", "somar", "faltam", "semanas", "diaSemana", "diaAno", "idade", "gravidez", "horas", "corridosUteis", "feriados"];
 export const FOOTER_INSTITUTIONAL: PageKey[] = ["sobre", "contato", "privacidade", "termos", "cookies", "aviso"];

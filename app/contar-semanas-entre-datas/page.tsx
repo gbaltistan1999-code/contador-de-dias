@@ -46,7 +46,9 @@ export default function SemanasPage() {
             40 semanas são 280 dias. Somando 280 dias a 02/03/2026, chegamos a <strong>segunda-feira, 07/12/2026</strong>. Esse é o
             raciocínio usado na estimativa da data provável do parto a partir da data da última menstruação — mas é apenas uma
             estimativa. A data e o acompanhamento da gestação devem ser definidos pelo seu médico. Para fazer contas desse tipo, use a
-            ferramenta de <Link href={PAGES.somar.path}>somar dias a uma data</Link> com 280 dias.
+            ferramenta de <Link href={PAGES.somar.path}>somar dias a uma data</Link> com 280 dias, ou a{" "}
+            <Link href={PAGES.gravidez.path}>calculadora de gravidez</Link>, que mostra as semanas de gestação, o trimestre e a data
+            provável do parto.
           </p>
         </Prose>
       </Section>
