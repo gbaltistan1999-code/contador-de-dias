@@ -250,6 +250,20 @@ export type PageKey = keyof typeof PAGES;
 
 export const ALL_PAGES: SitePage[] = Object.values(PAGES);
 
-export const MAIN_NAV: PageKey[] = ["home", "uteis", "somar", "faltam", "sobre"];
-export const FOOTER_TOOLS: PageKey[] = ["home", "uteis", "prazos", "somar", "faltam", "anoNovo", "semanas", "diaSemana", "diaAno", "idade", "gravidez", "horas", "corridosUteis", "feriados"];
+/** Links simples do menu principal. O menu "Ferramentas" (TOOL_MENU) entra depois de "Início". */
+export const MAIN_NAV: PageKey[] = ["home", "sobre"];
+
+/** Menu "Ferramentas" do cabeçalho, em grupos. Toda página de ferramenta nova deve entrar aqui. */
+export const TOOL_MENU: { title: string; items: PageKey[] }[] = [
+  { title: "Contar dias", items: ["home", "uteis", "corridosUteis", "somar", "semanas"] },
+  { title: "Prazos e trabalho", items: ["prazos", "horas", "feriados"] },
+  { title: "Datas e contagem regressiva", items: ["faltam", "anoNovo", "diaSemana", "diaAno"] },
+  { title: "Pessoal", items: ["idade", "gravidez"] },
+];
+
+/** Rótulos do menu quando o "label" da página não serve (ex.: a home). */
+export const MENU_LABELS: Partial<Record<PageKey, string>> = { home: "Contador de dias" };
+
+/** Atalhos do rodapé: só as ferramentas principais (a lista completa fica no menu "Ferramentas"). */
+export const FOOTER_TOOLS: PageKey[] = ["home", "uteis", "prazos", "somar", "faltam", "feriados"];
 export const FOOTER_INSTITUTIONAL: PageKey[] = ["sobre", "contato", "privacidade", "termos", "cookies", "aviso"];

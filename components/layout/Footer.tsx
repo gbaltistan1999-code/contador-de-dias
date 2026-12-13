@@ -54,8 +54,8 @@ export function Footer({ year, showBlog = false }: { year: number; showBlog?: bo
           </p>
         </div>
 
-        <nav aria-label="Ferramentas e guias">
-          <h2 className="font-display text-sm font-extrabold uppercase tracking-widest text-amber">Ferramentas e guias</h2>
+        <nav aria-label="Ferramentas principais">
+          <h2 className="font-display text-sm font-extrabold uppercase tracking-widest text-amber">Ferramentas principais</h2>
           <ul className="mt-4 space-y-1 text-[15px]">
             {tools.map((key) => (
               <li key={key}>
