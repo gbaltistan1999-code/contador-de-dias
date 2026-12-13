@@ -135,9 +135,9 @@ export const FALTAM_FAQS: FaqItem[] = [
       "Informe a data no campo “Data do evento” e o resultado aparece na hora: quantos dias faltam e a contagem regressiva em horas, minutos e segundos. Funciona para qualquer data, como o dia 20 de dezembro, 31 de outubro, um aniversário ou o fim de um prazo.",
   },
   {
-    question: "Quantos dias faltam para acabar o ano?",
+    question: "Tem uma contagem só para o Ano Novo?",
     answer:
-      "Os “Fatos rápidos”, ao lado da ferramenta, mostram quantos dias faltam até 31 de dezembro. Para ver quantos dias faltam para o Ano Novo (1º de janeiro), toque em “Ano Novo” na lista de datas: o número é um dia a mais, porque conta também a virada.",
+      "Sim. A página “Quantos dias faltam para o Ano Novo” tem uma contagem regressiva dedicada até a meia-noite de 1º de janeiro, com os dias que restam no ano, os dias úteis até 31 de dezembro e o horário da virada em cada fuso do Brasil.",
   },
   {
     question: "Por que o horário é o de Brasília?",
@@ -148,6 +148,49 @@ export const FALTAM_FAQS: FaqItem[] = [
     question: "A contagem funciona com a tela bloqueada?",
     answer:
       "A contagem pausa quando a aba não está visível, para economizar bateria, e se atualiza assim que você volta. O resultado é sempre recalculado a partir do relógio do dispositivo.",
+  },
+];
+
+export const ANO_NOVO_FAQS: FaqItem[] = [
+  {
+    question: "Quantos dias faltam para o Ano Novo?",
+    answer:
+      "Depende do dia de hoje: a contagem no topo desta página mostra o número atualizado, com horas, minutos e segundos até a meia-noite de 1º de janeiro no horário de Brasília. Como exemplo, em 13 de dezembro de 2026 faltam 19 dias para o Ano Novo de 2027.",
+  },
+  {
+    question: "Quantos dias faltam para acabar o ano?",
+    answer:
+      "É sempre 1 a menos do que os dias que faltam para o Ano Novo, porque a conta vai até 31 de dezembro, e não até 1º de janeiro. Em 13 de dezembro de 2026, por exemplo, restam 18 dias no ano depois de hoje (de 14 a 31 de dezembro), e faltam 19 dias para o Ano Novo.",
+  },
+  {
+    question: "Em que dia da semana cai o Ano Novo de 2027?",
+    answer:
+      "Numa sexta-feira. Como 1º de janeiro é feriado nacional, o Ano Novo de 2027 forma um fim de semana prolongado de sexta a domingo, de 1º a 3 de janeiro. O de 2028 cairá num sábado.",
+  },
+  {
+    question: "1º de janeiro é feriado?",
+    answer:
+      "Sim. O dia 1º de janeiro, Dia da Confraternização Universal, é feriado nacional em todo o Brasil, pela Lei 662/1949. Em 2027, ele cai numa sexta-feira.",
+  },
+  {
+    question: "31 de dezembro é feriado?",
+    answer:
+      "Não. A véspera de Ano Novo não é feriado nacional. O governo federal costuma declarar ponto facultativo à tarde para os seus servidores, e muitas empresas e lojas funcionam em horário reduzido, mas para a maioria dos trabalhadores é um dia útil, salvo acordo, convenção coletiva ou lei local.",
+  },
+  {
+    question: "A que horas é a virada do ano em Brasília?",
+    answer:
+      "À meia-noite (00:00) do dia 1º de janeiro. No Brasil, a virada acontece em quatro horários: Fernando de Noronha chega ao Ano Novo uma hora antes de Brasília, às 23:00 no horário de Brasília; o Amazonas e boa parte do Centro-Oeste, uma hora depois; e o Acre, duas horas depois.",
+  },
+  {
+    question: "Qual lugar comemora o Ano Novo primeiro?",
+    answer:
+      "A Ilha Christmas (Kiritimati), em Kiribati, no Pacífico, que fica no fuso UTC+14. Lá a meia-noite chega quando ainda são 7 da manhã do dia 31 de dezembro em Brasília. Os últimos lugares habitados são a Samoa Americana e Niue (UTC−11), onde o ano vira às 8 da manhã de 1º de janeiro, no horário de Brasília.",
+  },
+  {
+    question: "2027 será um ano bissexto?",
+    answer:
+      "Não. 2027 terá 365 dias, e fevereiro terminará no dia 28. O próximo ano bissexto será 2028.",
   },
 ];
 
@@ -276,9 +319,9 @@ export const DIA_ANO_FAQS: FaqItem[] = [
       "Some os dias dos meses que já terminaram e acrescente o dia de hoje. Em 12 de dezembro de 2026, por exemplo, janeiro a novembro somam 334 dias; mais 12, é o 346º dia do ano. A ferramenta desta página faz essa conta automaticamente com a data do seu dispositivo.",
   },
   {
-    question: "Quantos dias faltam para acabar o ano?",
+    question: "Como calcular quantos dias restam no ano?",
     answer:
-      "Subtraia o número do dia de hoje do total de dias do ano (365, ou 366 em ano bissexto). Em 12 de dezembro de 2026, faltam 19 dias para acabar o ano, sem contar o próprio dia 12. Para acompanhar a contagem regressiva até a virada em horas e minutos, use a contagem para o Ano Novo.",
+      "Subtraia o número do dia de hoje do total de dias do ano (365, ou 366 em ano bissexto). Em 12 de dezembro de 2026, o 346º dia, restam 19 dias no ano, sem contar o próprio dia 12. Para a contagem regressiva até a virada, em horas, minutos e segundos, veja a página quantos dias faltam para o Ano Novo.",
   },
   {
     question: "Quantos dias do ano já se passaram?",

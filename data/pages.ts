@@ -67,6 +67,17 @@ export const PAGES = {
     hasTool: true,
     priority: 0.8,
   },
+  anoNovo: {
+    path: "/quantos-dias-faltam-para-o-ano-novo/",
+    label: "Faltam para o Ano Novo",
+    title: "Quantos Dias Faltam para o Ano Novo? Contagem Regressiva",
+    description:
+      "Veja quantos dias, horas e minutos faltam para o Ano Novo, quantos dias faltam para acabar o ano e o horário da virada em cada fuso do Brasil e do mundo.",
+    summary: "Contagem regressiva para o Ano Novo e quantos dias faltam para acabar o ano.",
+    group: "ferramenta",
+    hasTool: true,
+    priority: 0.8,
+  },
   semanas: {
     path: "/contar-semanas-entre-datas/",
     label: "Semanas entre datas",
@@ -94,7 +105,7 @@ export const PAGES = {
     label: "Dia do ano",
     title: "Que Dia do Ano É Hoje? Dias que Passaram e que Faltam",
     description:
-      "Veja que dia do ano é hoje (de 1 a 366), quantos dias do ano já passaram, quantos faltam para o ano acabar e a semana atual. Com tabela de data juliana.",
+      "Veja que dia do ano é hoje (de 1 a 366), quantos dias do ano já passaram, quantos restam e a semana do ano. Com tabela de data juliana e datas marcantes.",
     summary: "Número do dia no ano, dias que já passaram e quantos faltam para o ano acabar.",
     group: "ferramenta",
     hasTool: true,
@@ -229,5 +240,5 @@ export type PageKey = keyof typeof PAGES;
 export const ALL_PAGES: SitePage[] = Object.values(PAGES);
 
 export const MAIN_NAV: PageKey[] = ["home", "uteis", "somar", "faltam", "sobre"];
-export const FOOTER_TOOLS: PageKey[] = ["home", "uteis", "somar", "faltam", "semanas", "diaSemana", "diaAno", "idade", "gravidez", "horas", "corridosUteis", "feriados"];
+export const FOOTER_TOOLS: PageKey[] = ["home", "uteis", "somar", "faltam", "anoNovo", "semanas", "diaSemana", "diaAno", "idade", "gravidez", "horas", "corridosUteis", "feriados"];
 export const FOOTER_INSTITUTIONAL: PageKey[] = ["sobre", "contato", "privacidade", "termos", "cookies", "aviso"];

@@ -26,7 +26,7 @@ export function UpcomingEvents({ buildDay, limit }: { buildDay: DayNumber; limit
           {list.map(({ event, date, daysLeft }) => (
             <tr key={event.id} className="border-t border-line">
               <th scope="row" className="px-4 py-3 font-semibold text-ink">
-                <a href={`/quantos-dias-faltam/?evento=${event.id}#contador`} className="text-accent-strong hover:underline">
+                <a href={event.id === "ano-novo" ? "/quantos-dias-faltam-para-o-ano-novo/" : `/quantos-dias-faltam/?evento=${event.id}#contador`} className="text-accent-strong hover:underline">
                   {event.name}
                 </a>
               </th>

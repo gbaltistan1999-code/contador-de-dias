@@ -172,11 +172,12 @@ export default function DiaDoAnoPage() {
 
       <Section id="fim-do-ano">
         <Prose>
-          <h2 className="!mt-0">Quantos dias faltam para acabar o ano</h2>
+          <h2 className="!mt-0">Dias que restam no ano e contagem para o Ano Novo</h2>
           <p>
             A ferramenta mostra quantos dias faltam até 31 de dezembro, sem contar o dia de hoje. Para acompanhar a{" "}
-            <a href={`${PAGES.faltam.path}?evento=ano-novo#contador`}>contagem regressiva para o Ano Novo</a> em dias, horas, minutos e
-            segundos, use a página <Link href={PAGES.faltam.path}>quantos dias faltam</Link>. Para saber quantos dias existem entre duas
+            <Link href={PAGES.anoNovo.path}>contagem regressiva para o Ano Novo</Link> em dias, horas, minutos e
+            segundos, com os dias úteis que ainda restam e o horário da virada em cada fuso, use a página{" "}
+            <Link href={PAGES.anoNovo.path}>quantos dias faltam para o Ano Novo</Link>. Para saber quantos dias existem entre duas
             datas quaisquer, use o <Link href={PAGES.home.path}>contador de dias</Link>, e para ver quantos dias tem cada mês, a{" "}
             <Link href="/blog/quantos-dias-tem-cada-mes/">tabela dos meses</Link>.
           </p>

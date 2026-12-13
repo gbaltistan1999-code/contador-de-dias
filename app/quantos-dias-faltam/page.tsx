@@ -71,7 +71,9 @@ export default function QuantosDiasFaltamPage() {
           </p>
           <p>
             Quer saber o intervalo entre duas datas passadas? Use o <Link href={PAGES.home.path}>contador de dias entre datas</Link>.
-            Para ver que dia do ano é hoje e quantos dias do ano já passaram, use a página{" "}
+            Para a virada do ano, há uma página só para o{" "}
+            <Link href={PAGES.anoNovo.path}>Ano Novo</Link>, com contagem regressiva, dias úteis restantes e o horário da virada em
+            cada fuso. Para ver que dia do ano é hoje e quantos dias do ano já passaram, use a página{" "}
             <Link href={PAGES.diaAno.path}>dia do ano</Link>.
           </p>
         </Prose>

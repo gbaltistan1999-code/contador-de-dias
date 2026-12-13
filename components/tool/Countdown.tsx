@@ -20,7 +20,7 @@ import {
 } from "./ui";
 import { useNow, useReducedMotion } from "./useToday";
 
-function splitDuration(ms: number) {
+export function splitDuration(ms: number) {
   const total = Math.max(0, Math.floor(ms / 1000));
   return {
     days: Math.floor(total / 86_400),
@@ -30,7 +30,7 @@ function splitDuration(ms: number) {
   };
 }
 
-function Box({ value, label }: { value: string; label: string }) {
+export function CountdownBox({ value, label }: { value: string; label: string }) {
   return (
     <div className="rounded-2xl bg-brand-dark px-2 py-3 text-center text-white sm:py-4">
       <p className="font-display text-3xl font-extrabold tabular-nums leading-none sm:text-4xl">{value}</p>
@@ -177,10 +177,10 @@ export function Countdown({ today, params, twoColumns }: { today: DayNumber; par
               }
             />
             <div className={`mt-4 grid gap-2 ${reduced ? "grid-cols-3" : "grid-cols-4"}`} aria-hidden="true">
-              <Box value={parts ? formatInt(parts.days) : "--"} label="dias" />
-              <Box value={parts ? pad(parts.hours) : "--"} label="horas" />
-              <Box value={parts ? pad(parts.minutes) : "--"} label="min" />
-              {!reduced && <Box value={parts ? pad(parts.seconds) : "--"} label="seg" />}
+              <CountdownBox value={parts ? formatInt(parts.days) : "--"} label="dias" />
+              <CountdownBox value={parts ? pad(parts.hours) : "--"} label="horas" />
+              <CountdownBox value={parts ? pad(parts.minutes) : "--"} label="min" />
+              {!reduced && <CountdownBox value={parts ? pad(parts.seconds) : "--"} label="seg" />}
             </div>
             <p className="mt-3 text-center text-sm text-muted">
               {remaining !== null && remaining <= 0
