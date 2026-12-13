@@ -45,6 +45,17 @@ export const PAGES = {
     hasTool: true,
     priority: 0.9,
   },
+  prazos: {
+    path: "/calculadora-de-prazos/",
+    label: "Calculadora de prazos",
+    title: "Calculadora de Prazos Processuais – CPC, CLT e Penal",
+    description:
+      "Calculadora de prazo processual grátis: conte prazos em dias úteis (CPC e CLT) ou corridos (CPP), com suspensão de fim de ano, DJe, feriados e prazo em dobro.",
+    summary: "Vencimento de prazos processuais em dias úteis ou corridos, com recesso e DJe.",
+    group: "ferramenta",
+    hasTool: true,
+    priority: 0.9,
+  },
   somar: {
     path: "/somar-dias-a-uma-data/",
     label: "Somar dias",
@@ -240,5 +251,5 @@ export type PageKey = keyof typeof PAGES;
 export const ALL_PAGES: SitePage[] = Object.values(PAGES);
 
 export const MAIN_NAV: PageKey[] = ["home", "uteis", "somar", "faltam", "sobre"];
-export const FOOTER_TOOLS: PageKey[] = ["home", "uteis", "somar", "faltam", "anoNovo", "semanas", "diaSemana", "diaAno", "idade", "gravidez", "horas", "corridosUteis", "feriados"];
+export const FOOTER_TOOLS: PageKey[] = ["home", "uteis", "prazos", "somar", "faltam", "anoNovo", "semanas", "diaSemana", "diaAno", "idade", "gravidez", "horas", "corridosUteis", "feriados"];
 export const FOOTER_INSTITUTIONAL: PageKey[] = ["sobre", "contato", "privacidade", "termos", "cookies", "aviso"];

@@ -45,7 +45,9 @@ export default function DiasUteisPage() {
           <ul>
             <li>
               <strong>Semana de trabalho:</strong> “Segunda a sexta” é o padrão de bancos, repartições e prazos processuais. “Segunda a
-              sábado” serve para regras em que o sábado é útil, como o pagamento de salário até o 5º dia útil.
+              sábado” serve para regras em que o sábado é útil, como o pagamento de salário até o 5º dia útil. Para prazos de
+              processos, com a suspensão de fim de ano e a publicação no DJe, use a{" "}
+              <Link href={PAGES.prazos.path}>calculadora de prazos processuais</Link>.
             </li>
             <li>
               <strong>Pontos facultativos:</strong> Carnaval, Quarta-feira de Cinzas e Corpus Christi não são feriados nacionais. Ative

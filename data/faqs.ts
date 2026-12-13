@@ -91,6 +91,49 @@ export const UTEIS_FAQS: FaqItem[] = [
   },
 ];
 
+export const PRAZOS_FAQS: FaqItem[] = [
+  {
+    question: "Como usar a calculadora de prazos?",
+    answer:
+      "Escolha o tipo de prazo (dias úteis, penal ou corridos), informe a data da intimação e a quantidade de dias. Se a data for a da disponibilização no Diário de Justiça eletrônico, ligue a opção do DJe. A calculadora de prazo mostra o vencimento, o primeiro dia contado e a contagem dia a dia, com os fins de semana, feriados e dias de suspensão que ficaram de fora.",
+  },
+  {
+    question: "Como contar um prazo processual no CPC?",
+    answer:
+      "Em dias úteis (art. 219), excluindo o dia do começo e incluindo o do vencimento (art. 224). Se a intimação foi numa segunda-feira, a contagem começa na terça; sábados, domingos e feriados não entram. Se a intimação cair em dia sem expediente, ela vale como feita no primeiro dia útil seguinte.",
+  },
+  {
+    question: "O dia da intimação conta no prazo?",
+    answer:
+      "Não. O dia do começo é sempre excluído e o dia do vencimento é incluído. Com intimação na quinta-feira, o primeiro dia do prazo é a sexta-feira, se ela for dia útil.",
+  },
+  {
+    question: "Quando começa o prazo de uma publicação no DJe?",
+    answer:
+      "A publicação é considerada feita no primeiro dia útil seguinte à disponibilização, e o prazo começa no dia útil depois da publicação (Lei 11.419/2006, art. 4º, e CPC, art. 224). Disponibilização na quinta-feira, 04/03/2027: publicação na sexta, 05/03, e primeiro dia do prazo na segunda, 08/03.",
+  },
+  {
+    question: "Prazo processual conta sábado, domingo e feriado?",
+    answer:
+      "No processo civil, no trabalhista e nos juizados, não: só contam os dias úteis. No processo penal, sim: os prazos são contínuos e incluem fins de semana e feriados, mas começam e vencem sempre em dia útil.",
+  },
+  {
+    question: "Quem tem prazo em dobro?",
+    answer:
+      "A Fazenda Pública (União, estados, municípios, autarquias e fundações públicas), o Ministério Público e a Defensoria Pública, em todas as manifestações (CPC, arts. 180, 183 e 186), e os litisconsortes com advogados de escritórios diferentes, mas só em processos físicos (art. 229). Nos Juizados Especiais Federais e da Fazenda Pública, não há prazo em dobro para o poder público.",
+  },
+  {
+    question: "O prazo corre no recesso forense?",
+    answer:
+      "Não. Os prazos processuais ficam suspensos de 20 de dezembro a 20 de janeiro, inclusive (CPC, art. 220; CLT, art. 775-A; CPP, art. 798-A, com exceções no processo penal). A contagem para e recomeça de onde parou em 21 de janeiro. A calculadora aplica essa suspensão automaticamente.",
+  },
+  {
+    question: "A calculadora considera feriados estaduais e municipais?",
+    answer:
+      "Não. Ela considera os feriados nacionais e, se você ligar a opção, os feriados forenses da Justiça Federal. Feriados locais e dias sem expediente decretados por cada tribunal precisam ser conferidos no calendário do tribunal. Na dúvida, trabalhe com a data mais cedo.",
+  },
+];
+
 export const SOMAR_FAQS: FaqItem[] = [
   {
     question: "A data de partida conta quando somo dias?",

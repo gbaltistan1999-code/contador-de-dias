@@ -2,7 +2,8 @@
 title: "Recesso Forense 2026/2027: Datas e Prazos Suspensos"
 description: "Prazos processuais ficam suspensos de 20/12/2026 a 20/01/2027 e voltam em 21/01. Veja a diferença entre recesso e suspensão e exemplos de contagem."
 date: 2026-12-11
-tool: uteis
+updated: 2026-12-13
+tool: prazos
 coverLabel: Recesso forense
 coverMonth: 2027-01
 coverCaption: Janeiro de 2027, com a Confraternização Universal (1º) em destaque. A suspensão dos prazos vai até quarta-feira, 20/01, e a contagem volta a correr na quinta-feira, 21/01.
@@ -60,7 +61,7 @@ Publicações e intimações podem acontecer de 07/01 a 20/01, quando os fóruns
 
 Para um prazo de **5 dias úteis** com intimação em 07/01/2027: a intimação conta como feita em 21/01, e os dias contados são 22, 25, 26, 27 e 28 de janeiro. **O prazo vence na quinta-feira, 28/01/2027.**
 
-Para conferir qualquer prazo, use o [contador de dias úteis](/contador-de-dias-uteis/) a partir de 21/01/2027 com o número de dias que faltam. Atenção: a calculadora considera os feriados nacionais, mas não a suspensão de prazos nem os feriados forenses e locais, como o Carnaval em muitos tribunais. Nesses casos, desconte os dias à parte.
+Para conferir qualquer prazo, use a [calculadora de prazos](/calculadora-de-prazos/): ela já aplica a suspensão de 20/12 a 20/01, exclui o dia da intimação, entende a publicação no DJe e mostra a contagem dia a dia. Os feriados estaduais e municipais, porém, não entram na conta, e os feriados forenses (como o Carnaval em muitos tribunais) só entram se você ligar a opção da Justiça Federal. Nesses casos, confira o calendário do tribunal.
 
 ## O que continua correndo durante o recesso
 
