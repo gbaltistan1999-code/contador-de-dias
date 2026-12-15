@@ -2,6 +2,7 @@
 title: "Direito de Arrependimento: Como Contar os 7 Dias"
 description: Como contar os 7 dias do direito de arrependimento em compras online, quando o prazo começa, o que fazer se cair no fim de semana ou feriado e exemplos.
 date: 2026-12-04
+updated: 2026-12-15
 tool: somar
 coverLabel: Direito de arrependimento
 coverMonth: 2026-12
@@ -70,7 +71,7 @@ O entendimento predominante, inclusive na jurisprudência do Superior Tribunal d
 
 ## Quando o direito de arrependimento não vale
 
-- **Compras na loja física.** Se você comprou presencialmente, a lei não garante a desistência. A troca, nesse caso, depende da política da loja, que deve ser respeitada quando é anunciada.
+- **Compras na loja física.** Se você comprou presencialmente, a lei não garante a desistência. A troca, nesse caso, depende da política da loja, que deve ser respeitada quando é anunciada. Veja como funciona na [troca de presentes](/blog/troca-de-presentes/).
 - **Produto com defeito.** Aí o caso é outro: vale a garantia legal do art. 26 do CDC, de **30 dias** para produtos não duráveis e **90 dias** para duráveis. Não se confunde com o arrependimento.
 - **Passagens aéreas.** A regra da ANAC (Resolução nº 400/2016) permite desistir sem custo em até **24 horas** após receber o comprovante, desde que a compra tenha sido feita com pelo menos 7 dias de antecedência do voo.
 
