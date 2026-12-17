@@ -509,6 +509,16 @@ export const HORAS_FAQS: FaqItem[] = [
     answer:
       "Sim. Se a saída for menor que a entrada, como entrada às 22:00 e saída às 6:00, a calculadora entende que o turno virou o dia e conta 8 horas, descontando o intervalo, se houver.",
   },
+  {
+    question: "Como calcular o tempo entre dois horários?",
+    answer:
+      "Subtraia o horário de início do horário de fim. De 9:40 às 15:05, por exemplo, são 5 horas e 25 minutos. Na calculadora de tempo desta página, use o modo Horas trabalhadas: informe o início e o fim e deixe o intervalo em branco. Se o fim for no dia seguinte, como de 22:50 às 6:15, ela conta a virada da meia-noite e mostra 7 horas e 25 minutos.",
+  },
+  {
+    question: "Como somar minutos e segundos?",
+    answer:
+      "Some os minutos e os segundos separadamente e converta o excesso: cada 60 segundos viram 1 minuto, e cada 60 minutos, 1 hora. 3:25 + 4:10 (minutos e segundos) dá 7 minutos e 35 segundos. No modo Somar e subtrair, deixe a caixa h vazia e preencha m e s em cada linha.",
+  },
 ];
 
 export const DAQUI_30_FAQS: FaqItem[] = [

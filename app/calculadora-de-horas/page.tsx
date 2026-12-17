@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { PAGES } from "@/data/pages";
 import { HORAS_FAQS } from "@/data/faqs";
-import { formatDecimalHours, formatHM, sumDurations, workedTime } from "@/lib/hours";
+import { formatDecimalHours, formatHM, formatHMS, formatHMSLong, sumDurations, workedTime } from "@/lib/hours";
 import { pageMetadata, webApplicationSchema, webPageSchema } from "@/lib/seo";
 import { HoursCalculator } from "@/components/tool/HoursCalculator";
 import { AdSlot, Faq, JsonLd, NextStep, Prose, RelatedPages, Section } from "@/components/content/blocks";
@@ -28,6 +28,13 @@ export default function CalculadoraDeHorasPage() {
   const day = workedTime(8 * 60, 17 * 60 + 48, 12 * 60, 13 * 60);
   const dayWorked = day.ok ? day.value.worked : 0;
   const week = sumDurations(Array.from({ length: 5 }, () => ({ minutes: dayWorked, sign: 1 as const })));
+  // Exemplos da calculadora de tempo, em segundos.
+  const sec = (h: number, m: number, s = 0) => h * 3600 + m * 60 + s;
+  const playlist = [sec(0, 3, 25), sec(0, 4, 10), sec(0, 2, 58), sec(0, 5, 47)];
+  const runs = [sec(0, 42, 15), sec(0, 38, 50), sec(1, 5, 30)];
+  const project = sec(3, 20) + sec(2, 45) + sec(4, 10) - sec(1, 30);
+  const between = workedTime(9 * 60 + 40, 15 * 60 + 5);
+  const overnight = workedTime(22 * 60 + 50, 6 * 60 + 15);
   const sumExample = sumDurations([
     { minutes: 7 * 60 + 45, sign: 1 },
     { minutes: 8 * 60 + 30, sign: 1 },
@@ -41,7 +48,7 @@ export default function CalculadoraDeHorasPage() {
         breadcrumbs={[{ name: "Calculadora de horas", path: page.path }]}
         eyebrow="Horas trabalhadas, soma e decimal"
         title="Calculadora de Horas"
-        intro="Calcule as horas trabalhadas no dia descontando o intervalo, some ou subtraia horas e minutos e converta horas em decimal para a folha de pagamento."
+        intro="Calculadora de horas e de tempo: calcule as horas trabalhadas no dia descontando o intervalo, some ou subtraia horas, minutos e segundos e converta horas em decimal para a folha de pagamento."
       />
       <ToolOverlap>
         <HoursCalculator />
@@ -115,6 +122,46 @@ export default function CalculadoraDeHorasPage() {
           <p>
             Uma calculadora comum não serve para isso: ela trata 7,45 + 8,30 como números decimais e dá 15,75, que não é o total
             correto.
+          </p>
+        </Prose>
+      </Section>
+
+      <Section id="calculadora-de-tempo">
+        <Prose>
+          <h2 className="!mt-0">Calculadora de tempo: some e subtraia durações</h2>
+          <p>
+            A mesma ferramenta funciona como <strong>calculadora de tempo</strong> para qualquer duração, não só para o ponto do
+            trabalho. Ela soma e subtrai horas, minutos e segundos e já faz a conversão de 60 em 60, que é onde a conta de cabeça
+            costuma errar. Alguns usos do dia a dia, cada um com o exemplo pronto na calculadora:
+          </p>
+          <ul>
+            <li>
+              <strong>Duração de músicas, vídeos ou aulas.</strong> Quatro faixas de 3:25, 4:10, 2:58 e 5:47 somam{" "}
+              <strong>{formatHMSLong(playlist.reduce((a, b) => a + b, 0))}</strong>.{" "}
+              <a href={`${page.path}?modo=somar&t=0:3:25,0:4:10,0:2:58,0:5:47#contador`}>Abrir na calculadora</a>.
+            </li>
+            <li>
+              <strong>Tempo de treino.</strong> Corridas de 42:15, 38:50 e 1:05:30 na semana dão{" "}
+              <strong>{formatHMS(runs.reduce((a, b) => a + b, 0))}</strong> de treino.{" "}
+              <a href={`${page.path}?modo=somar&t=0:42:15,0:38:50,1:5:30#contador`}>Abrir na calculadora</a>.
+            </li>
+            <li>
+              <strong>Horas de um projeto ou de estudo.</strong> Sessões de 3h20, 2h45 e 4h10, descontando 1h30 de pausas, somam{" "}
+              <strong>{formatHM(project / 60)}</strong>.{" "}
+              <a href={`${page.path}?modo=somar&t=3:20,2:45,4:10,-1:30#contador`}>Abrir na calculadora</a>.
+            </li>
+            <li>
+              <strong>Tempo entre dois horários.</strong> De 9:40 às 15:05 passam{" "}
+              <strong>{between.ok ? formatHM(between.value.worked) : "—"}</strong>; de 22:50 às 6:15 do dia seguinte, como num voo
+              ou num plantão, são <strong>{overnight.ok ? formatHM(overnight.value.worked) : "—"}</strong>. Use o modo Horas
+              trabalhadas, sem preencher o intervalo.{" "}
+              <a href={`${page.path}?modo=trabalhadas&entrada=22:50&saida=06:15#contador`}>Abrir na calculadora</a>.
+            </li>
+          </ul>
+          <p>
+            Para contar tempo em dias, meses ou anos, como a idade ou o
+            intervalo entre duas datas, use o <Link href={PAGES.home.path}>contador de dias</Link> ou a{" "}
+            <Link href={PAGES.idade.path}>calculadora de idade</Link>.
           </p>
         </Prose>
       </Section>

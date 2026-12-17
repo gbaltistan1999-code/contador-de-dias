@@ -158,9 +158,9 @@ export const PAGES = {
   horas: {
     path: "/calculadora-de-horas/",
     label: "Calculadora de horas",
-    title: "Calculadora de Horas – Somar Horas e Horas Trabalhadas",
+    title: "Calculadora de Horas e Tempo – Somar Horas Trabalhadas",
     description:
-      "Calcule horas trabalhadas com intervalo, some e subtraia horas (como 7:45 + 8:30) e converta horas em decimal para a folha de pagamento.",
+      "Calculadora de horas e tempo: some e subtraia horas, minutos e segundos, calcule as horas trabalhadas com intervalo e converta horas em decimal.",
     summary: "Horas trabalhadas, soma e subtração de horas e conversão para decimal.",
     group: "ferramenta",
     hasTool: true,
