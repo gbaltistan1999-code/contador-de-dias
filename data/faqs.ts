@@ -510,3 +510,36 @@ export const HORAS_FAQS: FaqItem[] = [
       "Sim. Se a saída for menor que a entrada, como entrada às 22:00 e saída às 6:00, a calculadora entende que o turno virou o dia e conta 8 horas, descontando o intervalo, se houver.",
   },
 ];
+
+export const DAQUI_30_FAQS: FaqItem[] = [
+  {
+    question: "Que data será daqui a 30 dias?",
+    answer:
+      "Depende do dia de hoje: basta somar 30 dias ao calendário, sem contar o dia de hoje. A calculadora no topo desta página faz a conta automaticamente com a data do seu dispositivo e mostra também o dia da semana. Por exemplo, a partir de sexta-feira, 15/01/2027, daqui a 30 dias será domingo, 14/02/2027.",
+  },
+  {
+    question: "Daqui a 30 dias conta o dia de hoje?",
+    answer:
+      "Não. O dia de hoje é o ponto de partida e não entra na contagem: amanhã é o dia 1, e o 30º dia é a data final. É a mesma regra do Código Civil para prazos (art. 132), que exclui o dia do começo e inclui o do vencimento.",
+  },
+  {
+    question: "30 dias é o mesmo que 1 mês?",
+    answer:
+      "Não necessariamente. Como os meses têm 28, 29, 30 ou 31 dias, 30 dias e 1 mês só terminam na mesma data quando o mês tem 30 dias. Por exemplo, a partir de 15/01/2027, 30 dias terminam em 14/02/2027, e 1 mês, em 15/02/2027. Quando um contrato fala em meses, o prazo vence no mesmo dia do mês seguinte.",
+  },
+  {
+    question: "Quantos dias corridos são 30 dias úteis?",
+    answer:
+      "Em geral, de 40 a 46 dias corridos, ou cerca de seis semanas. Cada semana tem 5 dias úteis, então 30 dias úteis equivalem a 6 semanas, mais os feriados que caírem no caminho. A partir de 15/01/2027, por exemplo, 30 dias úteis terminam em 26/02/2027, 42 dias corridos depois.",
+  },
+  {
+    question: "Que data será daqui a 45, 60 ou 90 dias?",
+    answer:
+      "Use os atalhos da calculadora ou a tabela desta página, que mostra as datas daqui a 7, 15, 28, 45, 60, 90, 120, 180 e 365 dias a partir de hoje, em dias corridos e em dias úteis. A partir de 15/01/2027, por exemplo, 45 dias caem em 01/03/2027, 60 dias em 16/03/2027 e 90 dias em 15/04/2027.",
+  },
+  {
+    question: "Como calcular a data daqui a 30 dias no Excel?",
+    answer:
+      "Digite =HOJE()+30 e formate a célula como data. Para 30 dias úteis, use =DIATRABALHO(HOJE();30), que pula sábados e domingos; para pular também os feriados, informe um intervalo com as datas deles como terceiro argumento. No Google Planilhas, as funções são as mesmas.",
+  },
+];

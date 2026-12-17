@@ -78,6 +78,17 @@ export const PAGES = {
     hasTool: true,
     priority: 0.8,
   },
+  daqui30: {
+    path: "/daqui-a-30-dias/",
+    label: "Daqui a 30 dias",
+    title: "Daqui a 30 Dias: Que Data Será? Calculadora a Partir de Hoje",
+    description:
+      "Veja que data será daqui a 30 dias a partir de hoje, com o dia da semana, a data em 30 dias úteis e uma tabela para 7, 15, 45, 60, 90 e 180 dias.",
+    summary: "A data exata daqui a 30 dias (ou qualquer outro número), contando a partir de hoje.",
+    group: "ferramenta",
+    hasTool: true,
+    priority: 0.8,
+  },
   anoNovo: {
     path: "/quantos-dias-faltam-para-o-ano-novo/",
     label: "Faltam para o Ano Novo",
@@ -255,7 +266,7 @@ export const MAIN_NAV: PageKey[] = ["home", "sobre"];
 
 /** Menu "Ferramentas" do cabeçalho, em grupos. Toda página de ferramenta nova deve entrar aqui. */
 export const TOOL_MENU: { title: string; items: PageKey[] }[] = [
-  { title: "Contar dias", items: ["home", "uteis", "corridosUteis", "somar", "semanas"] },
+  { title: "Contar dias", items: ["home", "uteis", "corridosUteis", "somar", "daqui30", "semanas"] },
   { title: "Prazos e trabalho", items: ["prazos", "horas", "feriados"] },
   { title: "Datas e contagem regressiva", items: ["faltam", "anoNovo", "diaSemana", "diaAno"] },
   { title: "Pessoal", items: ["idade", "gravidez"] },

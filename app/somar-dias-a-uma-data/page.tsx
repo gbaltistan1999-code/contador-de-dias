@@ -52,7 +52,8 @@ export default function SomarDiasPage() {
           <p>
             Informe a data de partida, a quantidade de dias e escolha entre somar ou subtrair. A data de partida não entra na conta:
             somar 1 dia a uma segunda-feira resulta na terça-feira. Essa é a mesma lógica de expressões como “daqui a 90 dias” ou
-            “90 dias a partir de uma data”.
+            “90 dias a partir de uma data”. Se a contagem começa hoje, a página{" "}
+            <Link href={PAGES.daqui30.path}>daqui a 30 dias</Link> já mostra a data pronta, com uma tabela de 7 a 365 dias.
           </p>
           <p>
             Em <strong>dias corridos</strong>, o contador avança no calendário sem pular nada. Em <strong>dias úteis</strong>, a
