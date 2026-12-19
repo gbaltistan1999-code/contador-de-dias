@@ -144,6 +144,17 @@ export const PAGES = {
     hasTool: true,
     priority: 0.8,
   },
+  tempoServico: {
+    path: "/calculadora-de-tempo-de-servico/",
+    label: "Calculadora de tempo de serviço",
+    title: "Calculadora de Tempo de Serviço – Anos, Meses e Dias",
+    description:
+      "Calculadora de tempo de serviço grátis: some vários períodos de trabalho, desconte os dias sobrepostos e veja o total em anos, meses e dias.",
+    summary: "Soma de vários períodos de trabalho em anos, meses e dias, sem contar sobreposições.",
+    group: "ferramenta",
+    hasTool: true,
+    priority: 0.8,
+  },
   gravidez: {
     path: "/calculadora-de-gravidez/",
     label: "Calculadora de gravidez",
@@ -267,7 +278,7 @@ export const MAIN_NAV: PageKey[] = ["home", "sobre"];
 /** Menu "Ferramentas" do cabeçalho, em grupos. Toda página de ferramenta nova deve entrar aqui. */
 export const TOOL_MENU: { title: string; items: PageKey[] }[] = [
   { title: "Contar dias", items: ["home", "uteis", "corridosUteis", "somar", "daqui30", "semanas"] },
-  { title: "Prazos e trabalho", items: ["prazos", "horas", "feriados"] },
+  { title: "Prazos e trabalho", items: ["prazos", "horas", "tempoServico", "feriados"] },
   { title: "Datas e contagem regressiva", items: ["faltam", "anoNovo", "diaSemana", "diaAno"] },
   { title: "Pessoal", items: ["idade", "gravidez"] },
 ];

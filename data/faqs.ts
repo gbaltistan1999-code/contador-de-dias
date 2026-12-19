@@ -553,3 +553,46 @@ export const DAQUI_30_FAQS: FaqItem[] = [
       "Digite =HOJE()+30 e formate a célula como data. Para 30 dias úteis, use =DIATRABALHO(HOJE();30), que pula sábados e domingos; para pular também os feriados, informe um intervalo com as datas deles como terceiro argumento. No Google Planilhas, as funções são as mesmas.",
   },
 ];
+
+export const TEMPO_SERVICO_FAQS: FaqItem[] = [
+  {
+    question: "Como calcular o tempo de serviço?",
+    answer:
+      "Conte os dias de cada período de trabalho, da data de entrada até a data de saída, incluindo as duas. Some os períodos, tire os dias em que dois empregos se sobrepõem e converta o total: cada 365 dias formam 1 ano, e cada 30 dias restantes, 1 mês. Por exemplo, três empregos de 03/02/2005 a 15/08/2009, de 01/10/2009 a 30/06/2016 e de 01/09/2016 a 31/12/2026 somam 7.894 dias, ou 21 anos, 7 meses e 19 dias. A calculadora desta página faz essa conta com quantos períodos você precisar.",
+  },
+  {
+    question: "O dia da admissão e o dia da saída entram na conta?",
+    answer:
+      "Sim. O tempo de serviço é contado de data a data, e os dois dias foram trabalhados. Quem entrou em 01/03/2025 e saiu em 28/02/2026 trabalhou exatamente 1 ano, ou 365 dias. É diferente da contagem de prazos, em que o primeiro dia fica de fora.",
+  },
+  {
+    question: "Tempo de serviço é o mesmo que tempo de contribuição?",
+    answer:
+      "Não. Tempo de serviço é o período trabalhado; tempo de contribuição é o período com contribuição para a Previdência, que é o que o INSS usa na aposentadoria. Até 13/11/2019, o INSS conta o tempo de data a data. Depois disso, conta por mês: cada mês com contribuição igual ou maior que a mínima vale um mês inteiro. Trabalho sem registro e sem contribuição, em regra, não entra. O número oficial está no extrato do CNIS, no Meu INSS.",
+  },
+  {
+    question: "Dois empregos ao mesmo tempo contam em dobro?",
+    answer:
+      "Não. Quando dois vínculos acontecem no mesmo período, o tempo conta uma vez só: um ano com dois empregos continua sendo um ano. As contribuições dos dois vínculos podem pesar no valor do benefício, mas não aumentam o tempo. A calculadora identifica as sobreposições e mostra quantos dias ficaram de fora do total.",
+  },
+  {
+    question: "Por que a calculadora mostra dois resultados um pouco diferentes?",
+    answer:
+      "Porque existem duas formas comuns de fazer a conta. Na primeira, o total de dias é convertido com ano de 365 dias e mês de 30 dias, como manda a Lei 8.112/1990 (art. 101) para os servidores federais. Na segunda, somam-se os anos, meses e dias de cada período pelo calendário. Como os meses têm de 28 a 31 dias e existem os anos bissextos, os resultados costumam diferir em poucos dias. Use o critério exigido pelo órgão que vai analisar o seu tempo.",
+  },
+  {
+    question: "Como consultar o tempo de contribuição oficial no INSS?",
+    answer:
+      "Entre no Meu INSS, pelo site ou pelo aplicativo, com a conta gov.br, e abra o serviço “Extrato de Contribuição (CNIS)”. Ele lista os vínculos e as contribuições registradas. O serviço “Simular Aposentadoria” mostra o tempo que o INSS reconhece. Se faltar algum emprego ou houver data errada, você pode pedir a correção com a carteira de trabalho e outros documentos.",
+  },
+  {
+    question: "Como calcular o tempo de serviço no Excel?",
+    answer:
+      "Com a entrada na coluna A e a saída na coluna B, a fórmula =B2-A2+1 dá os dias de cada período (o +1 inclui o dia de saída). Some a coluna para ter o total. Para converter, =INT(C10/365) dá os anos e =INT(MOD(C10;365)/30) dá os meses, sendo C10 a célula do total. Atenção: essa soma simples conta em dobro os períodos que se sobrepõem.",
+  },
+  {
+    question: "Quanto tempo de serviço dá direito a mais dias de aviso prévio?",
+    answer:
+      "Pela Lei 12.506/2011, o aviso prévio é de 30 dias para quem tem até 1 ano na mesma empresa, com mais 3 dias por ano completo de serviço, até o limite de 90 dias. Quem tem 5 anos completos, por exemplo, tem 45 dias de aviso. Aqui vale só o tempo naquela empresa, e não a soma de todos os empregos.",
+  },
+];

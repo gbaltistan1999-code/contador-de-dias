@@ -2,7 +2,7 @@
 title: "Aviso Prévio Proporcional: Tabela e Como Contar os Dias"
 description: Veja quantos dias de aviso prévio você tem (30 + 3 por ano, até 90), a tabela completa, como contar a data final e exemplos com datas de 2027.
 date: 2026-12-06
-updated: 2026-12-12
+updated: 2026-12-19
 tool: somar
 coverLabel: Aviso prévio
 coverMonth: 2027-04
@@ -13,7 +13,7 @@ O **aviso prévio** é o período entre o comunicado de demissão e o fim do con
 
 ## Quantos dias de aviso prévio eu tenho?
 
-A regra está na Lei nº 12.506/2011: são **30 dias** para quem tem até um ano de empresa, e a cada **ano completo** de trabalho somam-se **3 dias**, até chegar a **90 dias** com 20 anos de casa. Frações de ano não contam: quem tem 2 anos e 11 meses de empresa tem direito a 36 dias, e não a 39.
+A regra está na Lei nº 12.506/2011: são **30 dias** para quem tem até um ano de empresa, e a cada **ano completo** de trabalho somam-se **3 dias**, até chegar a **90 dias** com 20 anos de casa. Frações de ano não contam: quem tem 2 anos e 11 meses de empresa tem direito a 36 dias, e não a 39. Para saber quantos anos completos você tem na empresa, use a [calculadora de tempo de serviço](/calculadora-de-tempo-de-servico/).
 
 | Tempo na empresa | Dias de aviso | Tempo na empresa | Dias de aviso |
 | --- | --- | --- | --- |

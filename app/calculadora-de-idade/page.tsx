@@ -260,7 +260,8 @@ export default function CalculadoraDeIdadePage() {
           <p>
             Para saber em que dia da semana você nasceu, use a ferramenta <Link href={PAGES.diaSemana.path}>que dia da semana foi</Link>.
             Para contar os dias entre duas datas quaisquer, o <Link href={PAGES.home.path}>contador de dias</Link>. E para acompanhar
-            quanto falta para uma data especial, a <Link href={PAGES.faltam.path}>contagem regressiva</Link>.
+            quanto falta para uma data especial, a <Link href={PAGES.faltam.path}>contagem regressiva</Link>. Para somar os anos
+            trabalhados em vários empregos, use a <Link href={PAGES.tempoServico.path}>calculadora de tempo de serviço</Link>.
           </p>
         </Prose>
       </Section>
