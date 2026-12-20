@@ -53,6 +53,21 @@ export function organizationSchema() {
   };
 }
 
+/** Schema Person do autor dos artigos. */
+export function authorSchema() {
+  const a = siteConfig.author;
+  return {
+    "@type": "Person",
+    "@id": `${siteConfig.url}${a.path}#person`,
+    name: a.name,
+    url: absoluteUrl(a.path),
+    image: absoluteUrl(a.image).replace(/\/$/, ""),
+    jobTitle: a.jobTitle,
+    worksFor: { "@type": "Organization", "@id": `${siteConfig.url}/#organization`, name: siteConfig.name, url: absoluteUrl("/") },
+    ...(a.sameAs.length ? { sameAs: a.sameAs } : {}),
+  };
+}
+
 export function webPageSchema(page: SitePage) {
   return {
     "@context": "https://schema.org",

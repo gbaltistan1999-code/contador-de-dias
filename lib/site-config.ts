@@ -37,6 +37,16 @@ export const siteConfig = {
     youtube: "https://www.youtube.com/channel/UCqiZ0ww8PVZQhMTLpMDt1TQ",
   } as Record<string, string>,
 
+  /** Autor dos artigos (byline, página do autor e schema Person). */
+  author: {
+    name: "David Martin",
+    path: "/autor/david-martin/",
+    image: "/autor/david-martin.jpg",
+    jobTitle: "Desenvolvedor web",
+    /** Perfis do autor (LinkedIn, Instagram...). Deixe vazio o que não existir. */
+    sameAs: [] as string[],
+  },
+
   /** E-mail de contato. Enquanto estiver vazio, o site mostra "e-mail em breve". Nunca invente um endereço. */
   contactEmail: "",
 

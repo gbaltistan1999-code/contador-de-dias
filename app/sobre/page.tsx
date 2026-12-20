@@ -54,6 +54,13 @@ export default function SobrePage() {
         considerados. Para prazos importantes, confirme com um profissional — veja o <Link href={PAGES.aviso.path}>aviso legal</Link>.
       </p>
 
+      <h2>Quem faz o site</h2>
+      <p>
+        As ferramentas e os artigos do {siteConfig.name} são feitos por{" "}
+        <Link href={siteConfig.author.path}>{siteConfig.author.name}</Link>, desenvolvedor web. Na página do autor você encontra
+        como os cálculos e os artigos são conferidos e a lista de todos os guias publicados.
+      </p>
+
       <h2>Encontrou um erro?</h2>
       <p>
         Se um cálculo parecer errado, conte para nós pela página de <Link href={PAGES.contato.path}>contato</Link>, informando as

@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ChevronRight } from "lucide-react";
 import { PAGES } from "@/data/pages";
 import { formatPostDate, getAllPosts, getPost, getRelatedPosts } from "@/lib/blog";
 import { absoluteUrl } from "@/lib/links";
-import { buildMetadata } from "@/lib/seo";
+import { authorSchema, buildMetadata } from "@/lib/seo";
 import { siteConfig } from "@/lib/site-config";
 import { Container, JsonLd, NextStep, Prose, Section } from "@/components/content/blocks";
 import { Hero } from "@/components/content/visuals";
@@ -43,6 +44,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   if (!post) notFound();
   const others = getRelatedPosts(post, 4);
   const tool = post.tool ? PAGES[post.tool] : PAGES.home;
+  const author = siteConfig.author;
 
   const articleSchema = {
     "@context": "https://schema.org",
@@ -54,7 +56,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     inLanguage: siteConfig.locale,
     mainEntityOfPage: absoluteUrl(post.path),
     image: absoluteUrl(post.path) + "cover.png",
-    author: { "@type": "Organization", name: siteConfig.name, url: absoluteUrl("/") },
+    author: authorSchema(),
     publisher: { "@type": "Organization", name: siteConfig.name, url: absoluteUrl("/") },
   };
 
@@ -70,7 +72,11 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         intro={post.description}
         meta={
           <>
-            Publicado em <time dateTime={post.date}>{formatPostDate(post.date)}</time>
+            Por{" "}
+            <Link href={author.path} rel="author" className="font-semibold text-accent-strong hover:underline">
+              {author.name}
+            </Link>{" "}
+            · Publicado em <time dateTime={post.date}>{formatPostDate(post.date)}</time>
             {post.updated && post.updated !== post.date && (
               <>
                 {" "}
@@ -92,6 +98,21 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           <Prose className="mx-auto">
             <div dangerouslySetInnerHTML={{ __html: post.html }} className="prose-content" />
           </Prose>
+          <aside aria-label="Sobre o autor" className="mx-auto mt-10 flex max-w-3xl items-start gap-4 rounded-2xl border border-line bg-white p-5 shadow-soft">
+            <Image src={author.image} alt={`Foto de ${author.name}`} width={64} height={64} className="h-16 w-16 shrink-0 rounded-full object-cover" />
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-wider text-muted">Escrito por</p>
+              <p className="font-display text-lg font-bold text-brand-dark">
+                <Link href={author.path} rel="author" className="hover:text-accent-strong">
+                  {author.name}
+                </Link>
+              </p>
+              <p className="mt-1 text-[15px] leading-relaxed text-ink-soft">
+                Desenvolvedor web e criador das ferramentas do {siteConfig.name}. As regras citadas neste artigo foram conferidas na lei
+                ou na fonte oficial indicada no texto.
+              </p>
+            </div>
+          </aside>
         </article>
       </Container>
 

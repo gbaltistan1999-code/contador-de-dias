@@ -208,6 +208,16 @@ export const PAGES = {
     group: "guia",
     priority: 0.6,
   },
+  autor: {
+    path: "/autor/david-martin/",
+    label: "David Martin, autor",
+    title: "David Martin – Autor e Criador do Contador de Dias",
+    description:
+      "Conheça David Martin, desenvolvedor web que cria as ferramentas e escreve os guias do Contador de Dias, e veja como os cálculos e os artigos são revisados.",
+    summary: "Quem cria as ferramentas e escreve os artigos do site.",
+    group: "institucional",
+    priority: 0.4,
+  },
   sobre: {
     path: "/sobre/",
     label: "Sobre",
