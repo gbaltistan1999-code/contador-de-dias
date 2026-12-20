@@ -39,9 +39,9 @@ export const siteConfig = {
 
   /** Autor dos artigos (byline, página do autor e schema Person). */
   author: {
-    name: "David Martin",
-    path: "/autor/david-martin/",
-    image: "/autor/david-martin.jpg",
+    name: "Ashfaq Ahmed",
+    path: "/autor/ashfaq-ahmed/",
+    image: "/autor/ashfaq-ahmed.jpg",
     jobTitle: "Desenvolvedor web",
     /** Perfis do autor (LinkedIn, Instagram...). Deixe vazio o que não existir. */
     sameAs: [] as string[],
