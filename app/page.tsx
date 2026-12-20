@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { Baby, Briefcase, CalendarCheck, ChevronRight, FolderKanban, Info, ListChecks, PartyPopper, Plane, Receipt } from "lucide-react";
 import { PAGES } from "@/data/pages";
@@ -5,7 +6,7 @@ import { HOME_FAQS } from "@/data/faqs";
 import { getAllPosts } from "@/lib/blog";
 import { BlogCover } from "@/components/content/BlogCover";
 import { getBuildDay } from "@/lib/build-date";
-import { organizationSchema, pageMetadata, webApplicationSchema, webPageSchema, websiteSchema } from "@/lib/seo";
+import { authorSchema, organizationSchema, pageMetadata, webApplicationSchema, webPageSchema, websiteSchema } from "@/lib/seo";
 import { siteConfig } from "@/lib/site-config";
 import { DayCounterTool } from "@/components/tool/DayCounterTool";
 import { AdSlot, Faq, JsonLd, NextStep, Prose, RelatedPages, Section, ShortcutsCard } from "@/components/content/blocks";
@@ -36,7 +37,7 @@ export default function HomePage() {
 
   return (
     <>
-      <JsonLd data={[websiteSchema(), organizationSchema(), webPageSchema(page), webApplicationSchema(page, "Contador de Dias")]} />
+      <JsonLd data={[websiteSchema(), organizationSchema(), webPageSchema(page), { ...webApplicationSchema(page, "Contador de Dias"), creator: authorSchema() }]} />
 
       <Hero
         home
@@ -313,6 +314,32 @@ export default function HomePage() {
           </p>
         </Section>
       )}
+
+      <Section id="quem-faz">
+        <div className="mx-auto flex max-w-3xl flex-col items-center gap-5 rounded-3xl border border-line bg-white p-6 text-center shadow-soft sm:flex-row sm:text-left">
+          <Image
+            src={siteConfig.author.image}
+            alt={`Foto de ${siteConfig.author.name}`}
+            width={96}
+            height={96}
+            className="h-20 w-20 shrink-0 rounded-full object-cover sm:h-24 sm:w-24"
+          />
+          <div>
+            <h2 className="font-display text-xl font-bold text-brand-dark">Quem faz o Contador de Dias</h2>
+            <p className="mt-2 text-[15px] leading-relaxed text-ink-soft">
+              As calculadoras e os guias do site são feitos por <strong>{siteConfig.author.name}</strong>, desenvolvedor web. As
+              regras de contagem são conferidas na lei e em fontes oficiais, e os cálculos passam por testes automáticos.
+            </p>
+            <Link
+              href={siteConfig.author.path}
+              className="mt-3 inline-flex min-h-11 items-center gap-1 text-sm font-semibold text-accent-strong hover:underline"
+            >
+              Conheça o autor
+              <ChevronRight className="h-4 w-4" aria-hidden="true" />
+            </Link>
+          </div>
+        </div>
+      </Section>
 
       <AdSlot id="home-faq" />
 
