@@ -17,6 +17,11 @@ export const HOME_FAQS: FaqItem[] = [
       "Basta subtrair a data inicial da data final. Na prática, o jeito mais simples é usar a ferramenta desta página: informe a data inicial e a final e o resultado aparece na hora. Se preferir uma planilha, digite as datas em duas células e use =DIAS(data_final; data_inicial) no Excel ou no Google Sheets.",
   },
   {
+    question: "Como usar uma calculadora de dias para contar dias entre duas datas?",
+    answer:
+      "No topo desta página, deixe selecionado o modo “Diferença entre datas”. No campo “Data inicial”, digite ou escolha no calendário o primeiro dia do período; no campo “Data final”, o último. Se uma das datas for hoje, toque no botão “Hoje” ao lado do campo. O resultado aparece na hora (no celular, toque em “Mostrar resultado” para ir direto a ele), com o total de dias corridos, os dias úteis, as semanas e os feriados do período. Por exemplo, de 10/01/2027 a 25/03/2027 são 74 dias. Por padrão, o dia inicial não entra na conta; se precisar incluí-lo, ative “Contar também o dia inicial (+1 dia)” nas opções de contagem.",
+  },
+  {
     question: "Como fazer a contagem de dias corretamente?",
     answer:
       "Na contagem de dias entre datas, a regra mais usada é não contar o dia inicial e contar o dia final. Depois, defina se a contagem é em dias corridos, com todos os dias do calendário, ou em dias úteis, sem fins de semana e feriados. Exemplo: de 01/03/2027 a 31/03/2027 são 30 dias corridos, ou 31 se você contar também o primeiro dia. Em dias úteis, são 21, porque a conta tira os fins de semana e a Sexta-feira Santa (26/03). Na ferramenta acima, basta informar as duas datas para ver os dois resultados.",

@@ -42,8 +42,8 @@ export default function HomePage() {
         home
         overlap
         eyebrow="Dias corridos e dias úteis"
-        title="Contador de Dias entre Datas"
-        intro="Descubra quantos dias existem entre duas datas, quantos são dias úteis, que data cai daqui a X dias e quanto falta para o seu próximo evento — grátis e sem cadastro."
+        title="Contador de Dias e Calculadora de Dias entre Datas"
+        intro="Faça a contagem de dias entre datas na hora: descubra quantos dias existem entre duas datas, quantos são dias úteis, que data cai daqui a X dias e quanto falta para o seu próximo evento. Um contador de datas grátis e sem cadastro."
       />
       <ToolOverlap>
         <DayCounterTool buildDay={buildDay} sidebarExtra={<ShortcutsCard />} />
