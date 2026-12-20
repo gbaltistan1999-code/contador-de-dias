@@ -48,7 +48,7 @@ export const siteConfig = {
   },
 
   /** E-mail de contato. Enquanto estiver vazio, o site mostra "e-mail em breve". Nunca invente um endereço. */
-  contactEmail: "",
+  contactEmail: "contadordedias173@gmail.com",
 
   /** Data da última revisão das páginas legais (dd/mm/aaaa). */
   legalLastUpdated: "28/11/2026",
