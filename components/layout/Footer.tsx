@@ -16,23 +16,25 @@ const SOCIAL_ICONS: Record<string, SimpleIcon> = {
   x: siX,
 };
 
-const linkClass = "inline-flex min-h-9 items-center text-white/80 hover:text-white hover:underline underline-offset-4";
+const linkClass = "inline-flex min-h-9 items-center text-white/80 transition hover:translate-x-1 hover:text-white";
+const headingClass = "font-display text-sm font-extrabold uppercase tracking-widest text-[#8ec5ff]";
 
 export function Footer({ year, showBlog = false }: { year: number; showBlog?: boolean }) {
   const socials = Object.entries(siteConfig.socialLinks).filter(([, url]) => Boolean(url));
   const tools: PageKey[] = showBlog ? [...FOOTER_TOOLS, "blog"] : FOOTER_TOOLS;
   return (
     <footer className="mt-20 bg-brand-dark text-white">
+      <div aria-hidden="true" className="h-1 bg-gradient-to-r from-accent via-[#42a5f5] to-[#22c55e]" />
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-3">
         <div>
-          <Logo />
+          <Logo tone="light" />
           <p className="mt-4 max-w-xs text-[15px] leading-relaxed text-white/75">
             Ferramentas gratuitas para contar dias entre datas, dias úteis e prazos, com guias em português. Tudo calculado no seu
             navegador.
           </p>
           <Link
             href="/#contador"
-            className="mt-6 inline-flex h-11 items-center rounded-xl bg-amber px-5 font-display text-sm font-bold uppercase tracking-wide text-brand-darker hover:brightness-105"
+            className="mt-6 inline-flex h-11 items-center rounded-xl bg-success px-5 font-display text-sm font-bold uppercase tracking-wide text-white shadow-[0_6px_16px_-8px_rgb(0_0_0/0.5)] transition hover:-translate-y-px hover:bg-success-strong"
           >
             Contar dias agora
           </Link>
@@ -55,7 +57,7 @@ export function Footer({ year, showBlog = false }: { year: number; showBlog?: bo
         </div>
 
         <nav aria-label="Ferramentas principais">
-          <h2 className="font-display text-sm font-extrabold uppercase tracking-widest text-amber">Ferramentas principais</h2>
+          <h2 className={headingClass}>Ferramentas principais</h2>
           <ul className="mt-4 space-y-1 text-[15px]">
             {tools.map((key) => (
               <li key={key}>
@@ -68,7 +70,7 @@ export function Footer({ year, showBlog = false }: { year: number; showBlog?: bo
         </nav>
 
         <nav aria-label="Institucional">
-          <h2 className="font-display text-sm font-extrabold uppercase tracking-widest text-amber">Institucional</h2>
+          <h2 className={headingClass}>Institucional</h2>
           <ul className="mt-4 space-y-1 text-[15px]">
             {FOOTER_INSTITUTIONAL.map((key) => (
               <li key={key}>
@@ -83,7 +85,7 @@ export function Footer({ year, showBlog = false }: { year: number; showBlog?: bo
           </ul>
           {socials.length > 0 && (
             <>
-              <h2 className="mt-8 font-display text-sm font-extrabold uppercase tracking-widest text-amber">Siga-nos</h2>
+              <h2 className={`mt-8 ${headingClass}`}>Siga-nos</h2>
               <ul className="mt-4 flex flex-wrap gap-3">
                 {socials.map(([name, url]) => {
                   const icon = SOCIAL_ICONS[name];

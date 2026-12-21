@@ -62,7 +62,7 @@ export function Header({ showBlog = false }: { showBlog?: boolean }) {
   };
 
   const linkClass = (active: boolean) =>
-    `rounded-lg px-3 py-2 text-[15px] font-semibold transition-colors hover:text-white ${active ? "text-amber" : "text-white/85"}`;
+    `rounded-lg px-3 py-2 text-[15px] font-semibold transition-colors hover:bg-accent-soft hover:text-accent-strong ${active ? "bg-accent-soft text-accent-strong" : "text-ink-soft"}`;
 
   const desktopLink = (key: PageKey) => {
     const page = PAGES[key];
@@ -83,9 +83,9 @@ export function Header({ showBlog = false }: { showBlog?: boolean }) {
         href={page.path}
         onClick={close}
         aria-current={active ? "page" : undefined}
-        className={`flex items-center rounded-xl px-3 font-semibold hover:bg-white/10 ${
+        className={`flex items-center rounded-xl px-3 font-semibold hover:bg-field ${
           nested ? "min-h-11 text-[15px]" : "min-h-12 text-base"
-        } ${active ? "text-amber" : "text-white/90"}`}
+        } ${active ? "bg-accent-soft text-accent-strong" : "text-ink-soft"}`}
       >
         {text}
       </Link>
@@ -93,7 +93,7 @@ export function Header({ showBlog = false }: { showBlog?: boolean }) {
   };
 
   return (
-    <header className="sticky top-0 z-40 bg-brand-dark shadow-[0_1px_0_rgb(255_255_255/0.06)]">
+    <header className="sticky top-0 z-40 border-b border-line bg-white/95 shadow-[0_6px_20px_-16px_rgb(11_46_107/0.35)] backdrop-blur supports-[backdrop-filter]:bg-white/85">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
         <Logo onClick={close} />
 
@@ -118,7 +118,7 @@ export function Header({ showBlog = false }: { showBlog?: boolean }) {
               hidden={!toolsOpen}
               className="absolute left-1/2 top-full z-50 w-[46rem] -translate-x-1/2 pt-3"
             >
-              <div className="grid grid-cols-2 gap-x-6 gap-y-5 rounded-2xl bg-white p-6 shadow-soft ring-1 ring-black/5">
+              <div className="grid grid-cols-2 gap-x-6 gap-y-5 rounded-2xl border border-line bg-white p-6 shadow-soft">
                 {TOOL_MENU.map((group) => (
                   <div key={group.title}>
                     <p className="px-3 text-xs font-bold uppercase tracking-wider text-muted">{group.title}</p>
@@ -132,9 +132,9 @@ export function Header({ showBlog = false }: { showBlog?: boolean }) {
                               href={page.path}
                               onClick={close}
                               aria-current={active ? "page" : undefined}
-                              className={`block rounded-lg px-3 py-2 hover:bg-field ${active ? "bg-accent-soft" : ""}`}
+                              className={`group block rounded-lg px-3 py-2 transition-colors hover:bg-accent-soft ${active ? "bg-accent-soft" : ""}`}
                             >
-                              <span className="block text-[15px] font-semibold text-brand-dark">{label(key)}</span>
+                              <span className="block text-[15px] font-semibold text-brand-dark group-hover:text-accent-strong">{label(key)}</span>
                               <span className="block text-[13px] leading-snug text-muted">{page.summary}</span>
                             </Link>
                           </li>
@@ -150,7 +150,7 @@ export function Header({ showBlog = false }: { showBlog?: boolean }) {
           {after.map(desktopLink)}
           <Link
             href="/#contador"
-            className="ml-3 inline-flex h-11 items-center rounded-xl bg-amber px-5 font-display text-sm font-bold uppercase tracking-wide text-brand-darker transition hover:brightness-105"
+            className="ml-3 inline-flex h-11 items-center rounded-xl bg-success px-5 font-display text-sm font-bold uppercase tracking-wide text-white shadow-[0_6px_16px_-8px_rgb(21_128_61/0.7)] transition hover:-translate-y-px hover:bg-success-strong"
           >
             Contar dias
           </Link>
@@ -158,7 +158,7 @@ export function Header({ showBlog = false }: { showBlog?: boolean }) {
 
         <button
           type="button"
-          className="inline-flex h-11 w-11 items-center justify-center rounded-xl text-white hover:bg-white/10 lg:hidden"
+          className="inline-flex h-11 w-11 items-center justify-center rounded-xl text-brand-dark hover:bg-field lg:hidden"
           aria-expanded={open}
           aria-controls="menu-movel"
           aria-label={open ? "Fechar menu" : "Abrir menu"}
@@ -168,7 +168,7 @@ export function Header({ showBlog = false }: { showBlog?: boolean }) {
         </button>
       </div>
 
-      <div id="menu-movel" hidden={!open} className="max-h-[calc(100dvh-4rem)] overflow-y-auto border-t border-white/10 bg-brand-dark lg:hidden">
+      <div id="menu-movel" hidden={!open} className="max-h-[calc(100dvh-4rem)] overflow-y-auto border-t border-line bg-white lg:hidden">
         <nav aria-label="Menu móvel" className="mx-auto flex max-w-6xl flex-col gap-1 px-4 py-4">
           {mobileLink(first)}
 
@@ -177,17 +177,17 @@ export function Header({ showBlog = false }: { showBlog?: boolean }) {
             aria-expanded={mobileToolsOpen}
             aria-controls="menu-movel-ferramentas"
             onClick={() => setMobileToolsOpen((v) => !v)}
-            className={`flex min-h-12 items-center justify-between rounded-xl px-3 text-base font-semibold hover:bg-white/10 ${
-              toolActive ? "text-amber" : "text-white/90"
+            className={`flex min-h-12 items-center justify-between rounded-xl px-3 text-base font-semibold hover:bg-field ${
+              toolActive ? "text-accent-strong" : "text-ink-soft"
             }`}
           >
             Ferramentas
             <ChevronDown className={`h-5 w-5 transition-transform ${mobileToolsOpen ? "rotate-180" : ""}`} aria-hidden="true" />
           </button>
-          <div id="menu-movel-ferramentas" hidden={!mobileToolsOpen} className="mb-1 ml-3 border-l border-white/15 pl-2">
+          <div id="menu-movel-ferramentas" hidden={!mobileToolsOpen} className="mb-1 ml-3 border-l border-line pl-2">
             {TOOL_MENU.map((group) => (
               <div key={group.title} className="mt-2 first:mt-0">
-                <p className="px-3 pb-1 pt-2 text-xs font-bold uppercase tracking-wider text-white/50">{group.title}</p>
+                <p className="px-3 pb-1 pt-2 text-xs font-bold uppercase tracking-wider text-muted">{group.title}</p>
                 {group.items.map((key) => mobileLink(key, label(key), true))}
               </div>
             ))}
@@ -197,7 +197,7 @@ export function Header({ showBlog = false }: { showBlog?: boolean }) {
           <Link
             href="/#contador"
             onClick={close}
-            className="mt-2 flex h-12 items-center justify-center rounded-xl bg-amber font-display text-base font-bold uppercase tracking-wide text-brand-darker"
+            className="mt-2 flex h-12 items-center justify-center rounded-xl bg-success font-display text-base font-bold uppercase tracking-wide text-white hover:bg-success-strong"
           >
             Contar dias
           </Link>

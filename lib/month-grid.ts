@@ -31,9 +31,9 @@ export function monthGrid(year: number, month: number): (CalendarCell | null)[][
 
 /** Cores das células (mesmas do design system). */
 export const CELL_COLORS: Record<CalendarCellKind, { bg: string; fg: string }> = {
-  util: { bg: "#e6f4ec", fg: "#0b5e3d" },
-  "fim-de-semana": { bg: "#edf2ef", fg: "#5f6b65" },
-  feriado: { bg: "#f5b301", fg: "#082a20" },
+  util: { bg: "#e8f1fc", fg: "#0d47a1" },
+  "fim-de-semana": { bg: "#eef3fa", fg: "#5b6578" },
+  feriado: { bg: "#f5b301", fg: "#061d47" },
   "ponto-facultativo": { bg: "#fff4d1", fg: "#6b4b00" },
 };
 

@@ -33,7 +33,7 @@ export async function GET(_request: Request, { params }: { params: Promise<{ slu
 
   return new ImageResponse(
     (
-      <div style={{ width: "100%", height: "100%", display: "flex", alignItems: "center", background: "#0c3b2e", padding: "0 72px", gap: 56, fontFamily: "Saira" }}>
+      <div style={{ width: "100%", height: "100%", display: "flex", alignItems: "center", background: "#0b2e6b", padding: "0 72px", gap: 56, fontFamily: "Saira" }}>
         <div style={{ position: "absolute", right: -100, top: -170, width: 480, height: 480, borderRadius: 480, background: "rgba(15,122,80,0.35)" }} />
         <div style={{ display: "flex", flexDirection: "column", flex: 1 }}>
           <div style={{ fontSize: 26, fontWeight: 800, letterSpacing: 5, color: "#f5b301", textTransform: "uppercase" }}>Blog · Contador de Dias</div>
@@ -59,12 +59,12 @@ export async function GET(_request: Request, { params }: { params: Promise<{ slu
               gap: 6,
             }}
           >
-            <div style={{ display: "flex", justifyContent: "center", background: "#0c3b2e", color: "#ffffff", borderRadius: 14, padding: "8px 0", fontSize: 24, fontWeight: 800, textTransform: "uppercase" }}>
+            <div style={{ display: "flex", justifyContent: "center", background: "#0b2e6b", color: "#ffffff", borderRadius: 14, padding: "8px 0", fontSize: 24, fontWeight: 800, textTransform: "uppercase" }}>
               {MONTHS[month.month - 1]} {month.year}
             </div>
             <div style={{ display: "flex", gap: 6 }}>
               {["D", "S", "T", "Q", "Q", "S", "S"].map((h, i) => (
-                <div key={i} style={{ width: cell, display: "flex", justifyContent: "center", fontSize: 18, fontWeight: 800, color: "#5f6b65" }}>
+                <div key={i} style={{ width: cell, display: "flex", justifyContent: "center", fontSize: 18, fontWeight: 800, color: "#5b6578" }}>
                   {h}
                 </div>
               ))}

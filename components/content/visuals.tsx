@@ -244,13 +244,13 @@ export function CalendarIllustration({ year, month }: { year: number; month: num
   return (
     <svg viewBox={`0 0 ${7 * cell + 16} ${height}`} className="h-auto w-full max-w-sm" role="img" aria-label={`Calendário de ${MONTHS[month - 1]} de ${year}`}>
       <rect x="0" y="0" width={7 * cell + 16} height={height} rx="22" fill="#ffffff" />
-      <rect x="0" y="0" width={7 * cell + 16} height="44" rx="22" fill="#0c3b2e" />
-      <rect x="0" y="24" width={7 * cell + 16} height="20" fill="#0c3b2e" />
+      <rect x="0" y="0" width={7 * cell + 16} height="44" rx="22" fill="#0b2e6b" />
+      <rect x="0" y="24" width={7 * cell + 16} height="20" fill="#0b2e6b" />
       <text x={(7 * cell + 16) / 2} y="29" textAnchor="middle" fontSize="16" fontWeight="800" fill="#ffffff" fontFamily="Saira Variable, system-ui">
         {MONTHS[month - 1].toUpperCase()} {year}
       </text>
       {headers.map((h, i) => (
-        <text key={i} x={8 + i * cell + cell / 2} y="64" textAnchor="middle" fontSize="12" fontWeight="700" fill="#5f6b65">
+        <text key={i} x={8 + i * cell + cell / 2} y="64" textAnchor="middle" fontSize="12" fontWeight="700" fill="#5b6578">
           {h}
         </text>
       ))}
@@ -261,8 +261,8 @@ export function CalendarIllustration({ year, month }: { year: number; month: num
         const row = Math.floor(position / 7);
         const weekend = col === 0 || col === 6;
         const holiday = holidays.has(day);
-        const fill = holiday ? "#f5b301" : weekend ? "#edf2ef" : "#e6f4ec";
-        const color = holiday ? "#082a20" : weekend ? "#5f6b65" : "#0b5e3d";
+        const fill = holiday ? "#f5b301" : weekend ? "#eef3fa" : "#e8f1fc";
+        const color = holiday ? "#061d47" : weekend ? "#5b6578" : "#0d47a1";
         return (
           <g key={i}>
             <rect x={8 + col * cell + 3} y={top + row * cell + 3} width={cell - 6} height={cell - 6} rx="9" fill={fill} />
@@ -278,8 +278,8 @@ export function CalendarIllustration({ year, month }: { year: number; month: num
 
 export function CalendarLegend() {
   const items = [
-    ["#e6f4ec", "Dia útil"],
-    ["#edf2ef", "Fim de semana"],
+    ["#e8f1fc", "Dia útil"],
+    ["#eef3fa", "Fim de semana"],
     ["#f5b301", "Feriado nacional"],
   ];
   return (

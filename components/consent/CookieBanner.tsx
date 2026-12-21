@@ -14,7 +14,7 @@ export function CookieBanner() {
   return (
     <section
       aria-label="Aviso de cookies"
-      className="fixed inset-x-0 bottom-0 z-50 border-t border-line bg-white/98 shadow-[0_-8px_30px_-12px_rgb(12_59_46/0.35)]"
+      className="fixed inset-x-0 bottom-0 z-50 border-t border-line bg-white/98 shadow-[0_-8px_30px_-12px_rgb(11_46_107/0.35)]"
     >
       <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-3 sm:px-6 sm:py-4 md:flex-row md:items-center md:gap-6">
         <p className="text-sm leading-snug text-ink-soft">

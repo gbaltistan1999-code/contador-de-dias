@@ -2,29 +2,33 @@
 
 /* Design tokens — mude as cores aqui para re-tematizar o site inteiro. */
 @theme {
-  --color-brand-dark: #0c3b2e;
-  --color-brand-darker: #082a20;
-  --color-accent: #0f7a50;
-  --color-accent-strong: #0b5e3d;
-  --color-accent-soft: #e6f4ec;
-  --color-hero: #e3f2e9;
-  --color-tool-bg: #edf2ef;
-  --color-field: #f5f8f6;
+  --color-brand-dark: #0b2e6b;
+  --color-brand-darker: #061d47;
+  --color-accent: #1565c0;
+  --color-accent-strong: #0d47a1;
+  --color-accent-soft: #e8f1fc;
+  --color-hero: #eaf2fd;
+  --color-tool-bg: #eef3fa;
+  --color-field: #f4f7fb;
   --color-amber: #f5b301;
   --color-amber-soft: #fff4d1;
-  --color-paper: #f7f9f8;
-  --color-ink: #17201c;
-  --color-ink-soft: #33403a;
-  --color-muted: #5f6b65;
-  --color-line: #e3e9e5;
-  --color-line-strong: #cdd6d1;
+  /* Verde de ação (botões principais) e de resultado. Texto branco sobre success: contraste 5:1. */
+  --color-success: #15803d;
+  --color-success-strong: #166534;
+  --color-success-soft: #e8f5e9;
+  --color-paper: #f8fafc;
+  --color-ink: #0f172a;
+  --color-ink-soft: #334155;
+  --color-muted: #5b6578;
+  --color-line: #e2e8f0;
+  --color-line-strong: #cbd5e1;
   --color-whatsapp: #0b6b37;
 
   --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
   --font-display: "Saira Variable", system-ui, -apple-system, "Segoe UI", sans-serif;
 
-  --shadow-soft: 0 1px 2px rgb(12 59 46 / 0.06), 0 8px 24px -12px rgb(12 59 46 / 0.18);
-  --shadow-glow: 0 6px 18px -6px rgb(15 122 80 / 0.55);
+  --shadow-soft: 0 1px 2px rgb(11 46 107 / 0.06), 0 8px 24px -12px rgb(11 46 107 / 0.18);
+  --shadow-glow: 0 6px 18px -6px rgb(21 101 192 / 0.5);
 }
 
 html {
@@ -66,7 +70,7 @@ body {
 /* Faixa do hero com padrão de pontos sutil */
 .hero-pattern {
   background-color: var(--color-hero);
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22'%3E%3Ccircle cx='2' cy='2' r='1.4' fill='%230f7a50' fill-opacity='0.14'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22'%3E%3Ccircle cx='2' cy='2' r='1.4' fill='%231565c0' fill-opacity='0.12'/%3E%3C/svg%3E");
 }
 
 /* Texto corrido (artigos e páginas legais) */
@@ -203,5 +207,5 @@ summary::-webkit-details-marker {
 }
 
 dialog::backdrop {
-  background: rgb(8 42 32 / 0.55);
+  background: rgb(6 29 71 / 0.55);
 }
