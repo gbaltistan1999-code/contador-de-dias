@@ -20,7 +20,7 @@ export default function DiasUteisPage() {
         overlap
         breadcrumbs={[{ name: "Dias úteis", path: page.path }]}
         eyebrow="Com feriados nacionais"
-        title="Contador de Dias Úteis"
+        title="Contador e Calculadora de Dias Úteis"
         intro="Conte quantos dias úteis há entre duas datas ou descubra a data final de um prazo em dias úteis, descontando sábados, domingos e feriados nacionais."
       />
       <ToolOverlap>

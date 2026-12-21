@@ -37,9 +37,9 @@ export const PAGES = {
   uteis: {
     path: "/contador-de-dias-uteis/",
     label: "Dias úteis",
-    title: "Contador de Dias Úteis com Feriados Nacionais",
+    title: "Contador e Calculadora de Dias Úteis com Feriados",
     description:
-      "Conte dias úteis entre duas datas ou some dias úteis a uma data, descontando fins de semana e feriados nacionais. Opção de segunda a sábado.",
+      "Calculadora de dias úteis grátis: conte dias úteis entre duas datas ou some dias úteis a uma data, sem fins de semana e feriados nacionais.",
     summary: "Dias úteis entre datas e prazos em dias úteis, sem fins de semana e feriados.",
     group: "ferramenta",
     hasTool: true,
