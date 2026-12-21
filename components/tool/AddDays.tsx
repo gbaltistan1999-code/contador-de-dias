@@ -21,6 +21,7 @@ import {
   Switch,
   inputClass,
   labelClass,
+  Timeline,
 } from "./ui";
 
 const QUICK_AMOUNTS = ["7", "15", "30", "45", "60", "90", "120", "180"];
@@ -210,6 +211,17 @@ export function AddDays({
         ) : (
           <>
             <Highlight label="Data resultante" value={formatBR(ok.result)} sub={formatLong(ok.result)} />
+            {(() => {
+              const partida = { label: "Data de partida", date: formatBR(ok.start), sub: weekdayName(ok.start) };
+              const resultado = { label: "Data resultante", date: formatBR(ok.result), sub: weekdayName(ok.result) };
+              const total =
+                type === "uteis" && amountCheck.ok ? plural(amountCheck.value, "dia útil", "dias úteis") : formatDays(ok.calendarDays);
+              return ok.result >= ok.start ? (
+                <Timeline start={partida} end={resultado} total={total} />
+              ) : (
+                <Timeline start={resultado} end={partida} total={total} />
+              );
+            })()}
             {warning && (
               <div className="mt-4">
                 <Notice>{warning}</Notice>

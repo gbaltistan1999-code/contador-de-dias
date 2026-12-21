@@ -2,7 +2,7 @@
 
 import { useRef, useState } from "react";
 import { ArrowLeftRight, ChevronDown } from "lucide-react";
-import { formatBR, formatLong, toISO, type DayNumber } from "@/lib/dates";
+import { formatBR, formatLong, toISO, weekdayName, type DayNumber } from "@/lib/dates";
 import { countBetween, type HolidayEffect, type Workweek } from "@/lib/calculations";
 import { formatDays, formatDecimal, formatInt, formatPeriod, formatWeeks } from "@/lib/format";
 import { validateDate } from "@/lib/validation";
@@ -18,6 +18,7 @@ import {
   Segmented,
   ShowResultButton,
   Switch,
+  Timeline,
 } from "./ui";
 
 export type BetweenVariant = "padrao" | "uteis" | "semanas";
@@ -237,6 +238,20 @@ export function BetweenDates({
                 <>
                   {formatBR(result.from)} → {formatBR(result.to)} · {inclusive ? "contando o dia inicial" : "sem contar o dia inicial"}
                 </>
+              }
+            />
+            <Timeline
+              start={{ label: "Início", date: formatBR(result.from), sub: weekdayName(result.from) }}
+              end={{ label: "Fim", date: formatBR(result.to), sub: weekdayName(result.to) }}
+              total={formatDays(result.totalDays)}
+              parts={
+                result.businessDays !== null && result.weekdayHolidays !== null
+                  ? [
+                      { label: "Dias úteis", value: result.businessDays, className: "bg-success" },
+                      { label: workweek === "seg-sab" ? "Domingos" : "Sábados e domingos", value: result.restDays, className: "bg-line-strong" },
+                      { label: "Feriados em dia útil", value: result.weekdayHolidays, className: "bg-amber" },
+                    ]
+                  : undefined
               }
             />
             {result.holidayMessage && (

@@ -2,7 +2,7 @@
 
 import { forwardRef, useId, useRef, useState, type ReactNode, type RefObject } from "react";
 import { usePathname } from "next/navigation";
-import { AlertTriangle, ArrowRight, CalendarDays, Check, Copy, FileDown, Info, Link2, MessageCircle } from "lucide-react";
+import { AlertTriangle, ArrowRight, CalendarCheck, CalendarDays, Check, Copy, FileDown, Info, Link2, MessageCircle } from "lucide-react";
 import { buildToolUrl, whatsappUrl, withSlash } from "@/lib/links";
 import { siteConfig } from "@/lib/site-config";
 
@@ -399,11 +399,78 @@ export const ResultCard = forwardRef<
 
 export function Highlight({ label, value, sub }: { label: string; value: string; sub?: ReactNode }) {
   return (
-    <div className="rounded-2xl bg-accent-soft p-5 text-center sm:p-6">
-      <p className="text-xs font-semibold uppercase tracking-wider text-accent-strong">{label}</p>
-      <p className="mt-1 break-words font-display text-4xl font-extrabold leading-tight text-brand-dark sm:text-5xl">{value}</p>
-      {sub && <div className="mt-1.5 text-[15px] text-ink-soft">{sub}</div>}
+    <div className="relative overflow-hidden rounded-2xl border border-success/20 bg-success-soft p-5 text-center sm:p-6">
+      <CalendarCheck
+        className="pointer-events-none absolute -right-3 -top-3 h-24 w-24 text-success/10"
+        aria-hidden="true"
+      />
+      <p className="relative text-xs font-semibold uppercase tracking-wider text-success-strong">{label}</p>
+      <p className="relative mt-1 break-words font-display text-4xl font-extrabold leading-tight text-success-strong sm:text-5xl">{value}</p>
+      {sub && <div className="relative mt-1.5 text-[15px] text-ink-soft">{sub}</div>}
     </div>
+  );
+}
+
+/**
+ * Linha do tempo do período: início → fim, com o total no meio e, se informada,
+ * a divisão proporcional entre dias úteis, fins de semana e feriados.
+ */
+export function Timeline({
+  start,
+  end,
+  total,
+  parts,
+}: {
+  start: { label: string; date: string; sub?: string };
+  end: { label: string; date: string; sub?: string };
+  total: string;
+  parts?: { label: string; value: number; className: string }[];
+}) {
+  const sum = parts?.reduce((s, p) => s + p.value, 0) ?? 0;
+  const shown = parts?.filter((p) => p.value > 0) ?? [];
+  return (
+    <figure className="mt-4 rounded-2xl border border-line bg-white p-4 sm:p-5">
+      <figcaption className="text-xs font-semibold uppercase tracking-wider text-muted">Linha do tempo</figcaption>
+      <div className="relative mt-4 px-2">
+        <div className="absolute inset-x-2 top-1/2 h-1 -translate-y-1/2 rounded-full bg-gradient-to-r from-accent to-success" aria-hidden="true" />
+        <div className="relative flex items-center justify-between">
+          <span className="h-4 w-4 rounded-full border-[3px] border-white bg-accent shadow ring-2 ring-accent" aria-hidden="true" />
+          <span className="rounded-full bg-success px-3 py-1 font-display text-sm font-bold text-white shadow-[0_4px_12px_-4px_rgb(21_128_61/0.6)]">
+            {total}
+          </span>
+          <span className="h-4 w-4 rounded-full border-[3px] border-white bg-success shadow ring-2 ring-success" aria-hidden="true" />
+        </div>
+      </div>
+      <div className="mt-3 flex justify-between gap-4 text-sm">
+        <div>
+          <p className="text-xs text-muted">{start.label}</p>
+          <p className="font-semibold tabular-nums text-ink">{start.date}</p>
+          {start.sub && <p className="text-xs text-muted">{start.sub}</p>}
+        </div>
+        <div className="text-right">
+          <p className="text-xs text-muted">{end.label}</p>
+          <p className="font-semibold tabular-nums text-ink">{end.date}</p>
+          {end.sub && <p className="text-xs text-muted">{end.sub}</p>}
+        </div>
+      </div>
+      {sum > 0 && shown.length > 1 && (
+        <div className="mt-4">
+          <div className="flex h-3 overflow-hidden rounded-full bg-field" aria-hidden="true">
+            {shown.map((p) => (
+              <span key={p.label} className={p.className} style={{ width: `${(p.value / sum) * 100}%` }} />
+            ))}
+          </div>
+          <ul className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-xs text-ink-soft">
+            {shown.map((p) => (
+              <li key={p.label} className="inline-flex items-center gap-1.5">
+                <span className={`h-2.5 w-2.5 rounded-full ${p.className}`} aria-hidden="true" />
+                {p.label}: <strong className="font-semibold text-ink">{p.value}</strong>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+    </figure>
   );
 }
 
