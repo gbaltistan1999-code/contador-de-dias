@@ -155,6 +155,17 @@ export const PAGES = {
     hasTool: true,
     priority: 0.8,
   },
+  ferias: {
+    path: "/calculadora-de-ferias/",
+    label: "Calculadora de férias",
+    title: "Calculadora de Férias – Valor Líquido com 1/3 e Abono",
+    description:
+      "Calculadora de férias grátis: veja o valor líquido com 1/3, abono de 10 dias, desconto de INSS e IR, o prazo de pagamento e o dia da volta ao trabalho.",
+    summary: "Valor bruto e líquido das férias, com 1/3, abono, INSS, imposto de renda e as datas.",
+    group: "ferramenta",
+    hasTool: true,
+    priority: 0.8,
+  },
   gravidez: {
     path: "/calculadora-de-gravidez/",
     label: "Calculadora de gravidez",
@@ -288,7 +299,7 @@ export const MAIN_NAV: PageKey[] = ["home", "sobre"];
 /** Menu "Ferramentas" do cabeçalho, em grupos. Toda página de ferramenta nova deve entrar aqui. */
 export const TOOL_MENU: { title: string; items: PageKey[] }[] = [
   { title: "Contar dias", items: ["home", "uteis", "corridosUteis", "somar", "daqui30", "semanas"] },
-  { title: "Prazos e trabalho", items: ["prazos", "horas", "tempoServico", "feriados"] },
+  { title: "Prazos e trabalho", items: ["prazos", "horas", "tempoServico", "ferias", "feriados"] },
   { title: "Datas e contagem regressiva", items: ["faltam", "anoNovo", "diaSemana", "diaAno"] },
   { title: "Pessoal", items: ["idade", "gravidez"] },
 ];

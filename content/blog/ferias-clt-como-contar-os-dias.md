@@ -2,7 +2,7 @@
 title: "Férias CLT: Conta Sábado e Domingo? Como Contar os Dias"
 description: "Sim: férias são 30 dias corridos e contam sábados, domingos e feriados. Veja como achar o último dia e a volta, os prazos de pagamento e os dias proibidos."
 date: 2026-12-02
-updated: 2026-12-12
+updated: 2026-12-22
 tool: somar
 coverLabel: Férias CLT
 coverMonth: 2027-01
@@ -80,7 +80,7 @@ Em dezembro de 2027, por exemplo, o Natal cai em um sábado. Por isso, as féria
 
 ## Vender 10 dias de férias (abono pecuniário)
 
-O trabalhador pode **converter um terço das férias em dinheiro** — nas férias de 30 dias, isso equivale a 10 dias. É o chamado abono pecuniário (art. 143 da CLT). O pedido precisa ser feito **até 15 dias antes do fim do período aquisitivo**. Nesse caso, o descanso é de 20 dias, e os outros 10 são trabalhados e pagos.
+O trabalhador pode **converter um terço das férias em dinheiro** — nas férias de 30 dias, isso equivale a 10 dias. É o chamado abono pecuniário (art. 143 da CLT). O pedido precisa ser feito **até 15 dias antes do fim do período aquisitivo**. Nesse caso, o descanso é de 20 dias, e os outros 10 são trabalhados e pagos. O abono não tem desconto de INSS nem de imposto de renda; para ver o valor de cada parcela e o líquido, use a [calculadora de férias](/calculadora-de-ferias/).
 
 ## Férias coletivas
 

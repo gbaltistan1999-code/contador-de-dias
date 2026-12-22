@@ -601,3 +601,46 @@ export const TEMPO_SERVICO_FAQS: FaqItem[] = [
       "Pela Lei 12.506/2011, o aviso prévio é de 30 dias para quem tem até 1 ano na mesma empresa, com mais 3 dias por ano completo de serviço, até o limite de 90 dias. Quem tem 5 anos completos, por exemplo, tem 45 dias de aviso. Aqui vale só o tempo naquela empresa, e não a soma de todos os empregos.",
   },
 ];
+
+export const FERIAS_FAQS: FaqItem[] = [
+  {
+    question: "Como calcular o valor das férias?",
+    answer:
+      "Divida o salário bruto por 30 e multiplique pelos dias de férias. Some 1/3 desse valor, que é o adicional garantido pela Constituição. Do total, desconte o INSS e o imposto de renda. Com salário de R$ 3.000 e 30 dias, as férias somam R$ 3.000 + R$ 1.000 de 1/3 = R$ 4.000 brutos. O INSS é de R$ 368,60 e o imposto fica zerado pela redução de 2026, então o valor líquido é R$ 3.631,40.",
+  },
+  {
+    question: "As férias têm desconto de imposto de renda?",
+    answer:
+      "Sim. As férias e o 1/3 são tributados separadamente do salário do mês. Em 2026, a Lei 15.270/2025 zera o imposto quando os rendimentos tributáveis vão até R$ 5.000 e o reduz até R$ 7.350. Atenção: o 1/3 aumenta a base. Com salário de R$ 6.000, as férias de 30 dias somam R$ 8.000 e ficam acima do limite da redução.",
+  },
+  {
+    question: "Vender 10 dias de férias tem desconto?",
+    answer:
+      "Não. O abono pecuniário, que é a venda de 1/3 das férias, e o 1/3 sobre ele não têm desconto de INSS nem de imposto de renda, e também não entram no FGTS. Você descansa 20 dias, trabalha os outros 10 recebendo o salário normal e ainda recebe o abono pelos dias vendidos.",
+  },
+  {
+    question: "Quando a empresa tem que pagar as férias?",
+    answer:
+      "Até 2 dias antes do primeiro dia de férias (art. 145 da CLT). Para férias que começam numa segunda-feira, o pagamento deve sair até o sábado anterior. As férias também precisam ser avisadas por escrito com pelo menos 30 dias de antecedência.",
+  },
+  {
+    question: "Por que o salário do mês depois das férias vem menor?",
+    answer:
+      "Porque as férias são pagas adiantadas. O dinheiro dos dias de descanso já caiu antes de você sair, junto com o 1/3. No fim do mês, o holerite traz só os dias trabalhados, e às vezes o desconto do valor que foi adiantado. Não é um corte: é o mesmo dinheiro que você recebeu antes.",
+  },
+  {
+    question: "Horas extras e adicionais entram no cálculo das férias?",
+    answer:
+      "Sim. Horas extras, adicional noturno, insalubridade, periculosidade e comissões habituais fazem parte da remuneração das férias (art. 142 da CLT). Use a média mensal do período aquisitivo no campo de extras da calculadora.",
+  },
+  {
+    question: "Faltas diminuem os dias de férias?",
+    answer:
+      "Só as faltas sem justificativa no período aquisitivo. Com até 5 faltas, são 30 dias; de 6 a 14, 24 dias; de 15 a 23, 18 dias; de 24 a 32, 12 dias. Com mais de 32 faltas, o trabalhador perde as férias daquele período (art. 130 da CLT). Faltas com atestado médico ou previstas em lei não contam.",
+  },
+  {
+    question: "Quantos dias de férias proporcionais eu tenho?",
+    answer:
+      "São 2,5 dias por mês trabalhado no período aquisitivo, contando como mês inteiro a fração de 15 dias ou mais (art. 146 da CLT). Com 8 meses, por exemplo, são 20 dias. Na rescisão, as férias proporcionais são pagas com 1/3 e não têm desconto de INSS nem de imposto de renda.",
+  },
+];
