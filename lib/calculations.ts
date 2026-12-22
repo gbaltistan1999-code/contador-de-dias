@@ -116,11 +116,13 @@ export function countBetween(start: DayNumber, end: DayNumber, options: CountOpt
       const list = map.get(day)!;
       const rest = isRestDay(day, workweek);
       if (!rest && isNonWorkingHoliday(list, pf)) blockedWeekdays++;
+      // Ponto facultativo nacional no mesmo dia de um feriado estadual (ex.: Carnaval no RJ) já não é dia útil.
+      const blockedByFeriado = list.some((h) => h.kind === "feriado");
       for (const holiday of list) {
         let effect: HolidayEffect;
         if (rest) effect = "fim-de-semana";
         else if (holiday.kind === "feriado") effect = "reduz";
-        else effect = pf ? "ponto-reduz" : "ponto-contado";
+        else effect = pf || blockedByFeriado ? "ponto-reduz" : "ponto-contado";
         holidays.push({ holiday, effect });
       }
     }

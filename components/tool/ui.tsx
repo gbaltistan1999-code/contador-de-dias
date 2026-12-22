@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { AlertTriangle, ArrowRight, CalendarCheck, CalendarDays, Check, Copy, FileDown, Info, Link2, MessageCircle } from "lucide-react";
 import { buildToolUrl, whatsappUrl, withSlash } from "@/lib/links";
 import { siteConfig } from "@/lib/site-config";
+import { STATES, STATE_NOTES, isUF, type UF } from "@/lib/state-holidays";
 
 /* ---------- Cartão de entrada ---------- */
 
@@ -137,6 +138,44 @@ export function Switch({
           </p>
         )}
       </div>
+    </div>
+  );
+}
+
+/* ---------- Estado (feriados estaduais) ---------- */
+
+/** Lê a UF do parâmetro ?uf= da URL (ou null para só feriados nacionais). */
+export function ufFromParam(value: string | null): UF | null {
+  return isUF(value) ? (value.toUpperCase() as UF) : null;
+}
+
+export function StateSelect({ value, onChange }: { value: UF | null; onChange: (value: UF | null) => void }) {
+  const id = useId();
+  const note = value ? STATE_NOTES[value] : null;
+  return (
+    <div>
+      <label htmlFor={id} className={labelClass}>
+        Feriados estaduais
+      </label>
+      <select
+        id={id}
+        value={value ?? ""}
+        onChange={(e) => onChange(isUF(e.target.value) ? (e.target.value as UF) : null)}
+        aria-describedby={`${id}-d`}
+        className={inputClass}
+      >
+        <option value="">Só feriados nacionais</option>
+        {STATES.map((s) => (
+          <option key={s.uf} value={s.uf}>
+            {s.name} ({s.uf})
+          </option>
+        ))}
+      </select>
+      <p id={`${id}-d`} className="mt-1.5 text-xs leading-snug text-muted">
+        {note ? `${note} ` : ""}
+        Entram os feriados estaduais previstos em lei. Feriados municipais não entram, e o governo do estado ou o tribunal pode
+        mudar datas por decreto ou portaria.
+      </p>
     </div>
   );
 }

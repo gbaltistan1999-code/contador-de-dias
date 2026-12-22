@@ -5,6 +5,7 @@ import { ArrowLeftRight, ChevronDown } from "lucide-react";
 import { formatBR, formatLong, toISO, weekdayName, type DayNumber } from "@/lib/dates";
 import { countBetween, type HolidayEffect, type Workweek } from "@/lib/calculations";
 import { formatDays, formatDecimal, formatInt, formatPeriod, formatWeeks } from "@/lib/format";
+import { stateHolidayProvider, type UF } from "@/lib/state-holidays";
 import { validateDate } from "@/lib/validation";
 import {
   DateField,
@@ -17,8 +18,10 @@ import {
   Rows,
   Segmented,
   ShowResultButton,
+  StateSelect,
   Switch,
   Timeline,
+  ufFromParam,
 } from "./ui";
 
 export type BetweenVariant = "padrao" | "uteis" | "semanas";
@@ -54,7 +57,8 @@ export function BetweenDates({
   const [inclusiveInput, setInclusive] = useState<boolean | null>(null);
   const [pfInput, setPf] = useState<boolean | null>(null);
   const [workweekInput, setWorkweek] = useState<Workweek | null>(null);
-  const [optionsOpen, setOptionsOpen] = useState(variant === "uteis");
+  const [ufInput, setUf] = useState<UF | "" | null>(null);
+  const [optionsOpen, setOptionsOpen] = useState(variant === "uteis" || ufFromParam(params.get("uf")) !== null);
   const resultRef = useRef<HTMLDivElement>(null);
 
   // Campos começam vazios: o visitante informa as duas datas (links compartilhados ainda preenchem pela URL).
@@ -66,12 +70,18 @@ export function BetweenDates({
   const inclusive = inclusiveInput ?? params.get("inclusivo") === "1";
   const pf = pfInput ?? params.get("pf") === "1";
   const workweek: Workweek = workweekInput ?? (params.get("semana") === "seg-sab" ? "seg-sab" : "seg-sex");
+  const uf: UF | null = ufInput === null ? ufFromParam(params.get("uf")) : ufInput || null;
 
   const startCheck = validateDate(start, "Informe a data inicial.");
   const endCheck = validateDate(end, "Informe a data final.");
   const result =
     startCheck.ok && endCheck.ok
-      ? countBetween(startCheck.value, endCheck.value, { inclusive, workweek, pontosFacultativos: pf })
+      ? countBetween(startCheck.value, endCheck.value, {
+          inclusive,
+          workweek,
+          pontosFacultativos: pf,
+          extraHolidays: uf ? [stateHolidayProvider(uf)] : [],
+        })
       : null;
 
   const restLabel = workweek === "seg-sab" ? "Domingos" : "Fins de semana";
@@ -87,7 +97,8 @@ export function BetweenDates({
       `De ${formatBR(startCheck.value)} a ${formatBR(endCheck.value)}: ${formatDays(result.totalDays)}` +
       (result.businessDays !== null ? ` (${formatInt(result.businessDays)} ${result.businessDays === 1 ? "dia útil" : "dias úteis"})` : "") +
       `, ${formatWeeks(result.totalDays)}` +
-      (inclusive ? ", contando o dia inicial." : ", sem contar o dia inicial.");
+      (inclusive ? ", contando o dia inicial." : ", sem contar o dia inicial.") +
+      (uf && result.businessDays !== null ? ` Inclui feriados estaduais de ${uf}.` : "");
     if (result.reversed) summary += " A data final é anterior à inicial.";
   }
 
@@ -127,6 +138,7 @@ export function BetweenDates({
     inclusivo: inclusive ? "1" : undefined,
     semana: workweek === "seg-sab" ? "seg-sab" : undefined,
     pf: pf ? "1" : undefined,
+    uf: uf ?? undefined,
   };
 
   return (
@@ -189,6 +201,7 @@ export function BetweenDates({
                   { value: "seg-sab", label: "Segunda a sábado" },
                 ]}
               />
+              <StateSelect value={uf} onChange={(v) => setUf(v ?? "")} />
             </div>
           )}
         </div>

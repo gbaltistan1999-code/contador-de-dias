@@ -4,6 +4,7 @@ import { useId, useRef, useState } from "react";
 import { daysInYear, formatBR, formatLong, toCivil, toISO, weekdayName, type DayNumber } from "@/lib/dates";
 import { addDays, type AddOperation, type AddType, type Workweek } from "@/lib/calculations";
 import { formatDays, formatInt, plural } from "@/lib/format";
+import { stateHolidayProvider, type UF } from "@/lib/state-holidays";
 import { parseDayAmount, validateDate } from "@/lib/validation";
 import {
   DateField,
@@ -18,10 +19,12 @@ import {
   Rows,
   Segmented,
   ShowResultButton,
+  StateSelect,
   Switch,
   inputClass,
   labelClass,
   Timeline,
+  ufFromParam,
 } from "./ui";
 
 const QUICK_AMOUNTS = ["7", "15", "30", "45", "60", "90", "120", "180"];
@@ -43,6 +46,7 @@ export function AddDays({
   const [typeInput, setType] = useState<AddType | null>(null);
   const [workweekInput, setWorkweek] = useState<Workweek | null>(null);
   const [pfInput, setPf] = useState<boolean | null>(null);
+  const [ufInput, setUf] = useState<UF | "" | null>(null);
   const resultRef = useRef<HTMLDivElement>(null);
   const amountId = useId();
 
@@ -53,10 +57,11 @@ export function AddDays({
   const type: AddType = typeInput ?? (urlType === "uteis" ? "uteis" : urlType === "corridos" ? "corridos" : defaultType);
   const workweek: Workweek = workweekInput ?? (params.get("semana") === "seg-sab" ? "seg-sab" : "seg-sex");
   const pf = pfInput ?? params.get("pf") === "1";
+  const uf: UF | null = ufInput === null ? ufFromParam(params.get("uf")) : ufInput || null;
 
   const startCheck = validateDate(start, "Informe a data inicial.");
   const amountCheck = parseDayAmount(amount);
-  const options = { workweek, pontosFacultativos: pf };
+  const options = { workweek, pontosFacultativos: pf, extraHolidays: uf ? [stateHolidayProvider(uf)] : [] };
   const result = startCheck.ok && amountCheck.ok ? addDays(startCheck.value, amountCheck.value, op, type, options) : null;
   const ok = result && result.ok ? result : null;
 
@@ -81,7 +86,10 @@ export function AddDays({
     const what =
       ok.check.reason === "fim-de-semana"
         ? `um ${weekdayName(ok.result) === "sábado" ? "sábado" : "domingo"}`
-        : `um ${ok.check.reason === "feriado" ? "feriado" : "ponto facultativo"} (${ok.check.holidays.map((h) => h.name).join(", ")})`;
+        : `um ${ok.check.reason === "feriado" ? "feriado" : "ponto facultativo"} (${ok.check.holidays
+            .filter((h) => (ok.check.reason === "feriado" ? h.kind === "feriado" : true))
+            .map((h) => h.name)
+            .join(", ")})`;
     warning =
       `Esta data cai em ${what}. Em muitos prazos, o vencimento passa para o próximo dia útil` +
       (next.ok ? ` (${formatBR(next.result)})` : "") +
@@ -171,6 +179,7 @@ export function AddDays({
             />
           </div>
         )}
+        <StateSelect value={uf} onChange={(v) => setUf(v ?? "")} />
         <ShowResultButton target={resultRef} />
       </InputCard>
 
@@ -188,6 +197,7 @@ export function AddDays({
               tipo: type === "uteis" ? "uteis" : type !== defaultType ? "corridos" : undefined,
               semana: type === "uteis" && workweek === "seg-sab" ? "seg-sab" : undefined,
               pf: type === "uteis" && pf ? "1" : undefined,
+              uf: uf ?? undefined,
             }}
           />
         }
