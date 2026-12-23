@@ -659,3 +659,45 @@ export const FERIAS_FAQS: FaqItem[] = [
       "São 2,5 dias por mês trabalhado no período aquisitivo, contando como mês inteiro a fração de 15 dias ou mais (art. 146 da CLT). Com 8 meses, por exemplo, são 20 dias. Na rescisão, as férias proporcionais são pagas com 1/3 e não têm desconto de INSS nem de imposto de renda.",
   },
 ];
+
+export const MINUTOS_FAQS: FaqItem[] = [
+  {
+    question: "Como converter minutos em horas?",
+    answer:
+      "Divida os minutos por 60. A parte inteira são as horas, e o resto da divisão são os minutos que sobram. Por exemplo, 135 minutos ÷ 60 dá 2, com resto 15: são 2 horas e 15 minutos (02:15). Em horas decimais, 135 ÷ 60 = 2,25 h.",
+  },
+  {
+    question: "Quantas horas são 90 minutos?",
+    answer: "90 minutos são 1 hora e 30 minutos (01:30), ou 1,5 hora em decimal. É a duração de uma partida de futebol sem os acréscimos.",
+  },
+  {
+    question: "1,5 hora são quantos minutos?",
+    answer:
+      "90 minutos. Em horas decimais, a parte depois da vírgula é uma fração da hora, e não minutos: 0,5 hora é meia hora, ou 30 minutos. Por isso 1,5 hora é 1h30, e não 1h50. Da mesma forma, 2,25 horas são 2h15 e 0,75 hora são 45 minutos.",
+  },
+  {
+    question: "Quantos minutos tem um dia, uma semana e um ano?",
+    answer:
+      "Um dia tem 1.440 minutos (24 × 60). Uma semana tem 10.080 minutos, um mês de 30 dias tem 43.200 e um ano de 365 dias tem 525.600 minutos. Nos anos bissextos, com 366 dias, são 527.040 minutos.",
+  },
+  {
+    question: "Como calcular os minutos entre dois horários?",
+    answer:
+      "Transforme os dois horários em minutos desde a meia-noite (horas × 60 + minutos) e subtraia. De 09:40 a 15:05: 905 − 580 = 325 minutos, ou 5h25. Se o horário final for menor que o inicial, a conta passa da meia-noite: some 1.440 ao final. De 22:50 a 06:15 do dia seguinte são 445 minutos, ou 7h25.",
+  },
+  {
+    question: "Como somar minutos a um horário?",
+    answer:
+      "Converta os minutos em horas e minutos e some ao horário. 14:35 + 95 minutos: 95 minutos são 1h35, e 14:35 + 1h35 = 16:10. Se o resultado passar de 23:59, ele cai no dia seguinte: 23:00 + 90 minutos = 00:30.",
+  },
+  {
+    question: "Quantos minutos de atraso a empresa pode descontar?",
+    answer:
+      "Pela CLT, variações de até 5 minutos em cada marcação do ponto, com no máximo 10 minutos por dia, não são descontadas nem contadas como hora extra (art. 58, § 1º). Se passar desse limite, todo o tempo conta, e não só o que excedeu os 10 minutos.",
+  },
+  {
+    question: "Como converter minutos em horas no Excel?",
+    answer:
+      "Com os minutos na célula A1, use =A1/1440 e formate a célula como [h]:mm: 135 vira 2:15. Para horas decimais, use =A1/60. Para fazer o contrário, com um horário ou uma duração em A1, =A1*1440 dá o total em minutos (formate como número).",
+  },
+];

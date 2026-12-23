@@ -286,7 +286,8 @@ export default function CalculadoraDeHorasPage() {
             Para contar dias em vez de horas, use o <Link href={PAGES.home.path}>contador de dias</Link> ou o{" "}
             <Link href={PAGES.uteis.path}>contador de dias úteis</Link>. Para saber o prazo de um aviso prévio, veja o artigo{" "}
             <Link href="/blog/aviso-previo-como-contar/">aviso prévio proporcional</Link>, e para as férias,{" "}
-            <Link href="/blog/ferias-clt-como-contar-os-dias/">como contar os dias de férias</Link>.
+            <Link href="/blog/ferias-clt-como-contar-os-dias/">como contar os dias de férias</Link>. Para converter minutos em horas ou
+            contar os minutos entre dois horários, use a <Link href={PAGES.minutos.path}>calculadora de minutos</Link>.
           </p>
         </Prose>
       </Section>

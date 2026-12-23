@@ -155,6 +155,17 @@ export const PAGES = {
     hasTool: true,
     priority: 0.8,
   },
+  minutos: {
+    path: "/calculadora-de-minutos/",
+    label: "Calculadora de minutos",
+    title: "Calculadora de Minutos – Converter Minutos em Horas",
+    description:
+      "Calculadora de minutos grátis: converta minutos em horas e horas em minutos, conte os minutos entre dois horários e some minutos a um horário.",
+    summary: "Minutos em horas e horas em minutos, minutos entre horários e soma de minutos a um horário.",
+    group: "ferramenta",
+    hasTool: true,
+    priority: 0.8,
+  },
   ferias: {
     path: "/calculadora-de-ferias/",
     label: "Calculadora de férias",
@@ -299,7 +310,7 @@ export const MAIN_NAV: PageKey[] = ["home", "sobre"];
 /** Menu "Ferramentas" do cabeçalho, em grupos. Toda página de ferramenta nova deve entrar aqui. */
 export const TOOL_MENU: { title: string; items: PageKey[] }[] = [
   { title: "Contar dias", items: ["home", "uteis", "corridosUteis", "somar", "daqui30", "semanas"] },
-  { title: "Prazos e trabalho", items: ["prazos", "horas", "tempoServico", "ferias", "feriados"] },
+  { title: "Prazos e trabalho", items: ["prazos", "horas", "minutos", "tempoServico", "ferias", "feriados"] },
   { title: "Datas e contagem regressiva", items: ["faltam", "anoNovo", "diaSemana", "diaAno"] },
   { title: "Pessoal", items: ["idade", "gravidez"] },
 ];
