@@ -48,7 +48,7 @@ export default function CalculadoraDeHorasPage() {
         breadcrumbs={[{ name: "Calculadora de horas", path: page.path }]}
         eyebrow="Horas trabalhadas, soma e decimal"
         title="Calculadora de Horas"
-        intro="Calculadora de horas e de tempo: calcule as horas trabalhadas no dia descontando o intervalo, some ou subtraia horas, minutos e segundos e converta horas em decimal para a folha de pagamento."
+        intro="Calculadora de horas e minutos: calcule as horas trabalhadas no dia descontando o intervalo, some ou subtraia horas, minutos e segundos e converta horas em decimal para a folha de pagamento."
       />
       <ToolOverlap>
         <HoursCalculator />
@@ -128,7 +128,7 @@ export default function CalculadoraDeHorasPage() {
 
       <Section id="calculadora-de-tempo">
         <Prose>
-          <h2 className="!mt-0">Calculadora de tempo: some e subtraia durações</h2>
+          <h2 className="!mt-0">Calculadora de horas e minutos: some e subtraia durações</h2>
           <p>
             A mesma ferramenta funciona como <strong>calculadora de tempo</strong> para qualquer duração, não só para o ponto do
             trabalho. Ela soma e subtrai horas, minutos e segundos e já faz a conversão de 60 em 60, que é onde a conta de cabeça
