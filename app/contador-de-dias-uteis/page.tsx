@@ -89,8 +89,9 @@ export default function DiasUteisPage() {
               seu resultado está com um dia a mais, confira a opção do dia inicial.
             </li>
             <li>
-              <strong>Esquecer feriados locais.</strong> O contador considera apenas feriados nacionais. Feriados estaduais (como 9 de
-              julho em São Paulo) e municipais precisam ser descontados por você.
+              <strong>Esquecer feriados locais.</strong> Por padrão, o contador considera só os feriados nacionais. Para incluir os
+              estaduais (como 9 de julho em São Paulo), escolha o estado nas opções de contagem. Os municipais precisam ser descontados
+              por você.
             </li>
             <li>
               <strong>Ignorar recessos e suspensões.</strong> Tribunais têm recesso de 20/12 a 20/01 e podem suspender prazos por

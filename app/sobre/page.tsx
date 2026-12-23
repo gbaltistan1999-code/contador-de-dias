@@ -50,8 +50,8 @@ export default function SobrePage() {
 
       <h2>Limites</h2>
       <p>
-        Os resultados são informativos. Feriados estaduais e municipais, recessos forenses e regras específicas de contratos não são
-        considerados. Para prazos importantes, confirme com um profissional — veja o <Link href={PAGES.aviso.path}>aviso legal</Link>.
+        Os resultados são informativos. Feriados municipais, recessos forenses e regras específicas de contratos não são considerados, e os
+        feriados estaduais só entram quando você escolhe o estado. Para prazos importantes, confirme com um profissional — veja o <Link href={PAGES.aviso.path}>aviso legal</Link>.
       </p>
 
       <h2>Quem faz o site</h2>

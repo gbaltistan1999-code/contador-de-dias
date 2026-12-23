@@ -284,8 +284,8 @@ export default function CorridosUteisPage() {
 
           <h2>O que o cálculo não considera</h2>
           <p>
-            Feriados estaduais e municipais, recessos e feriados forenses, pontos facultativos extras de cada ano e regras específicas
-            de contratos não entram no cálculo. Saiba mais no <Link href={PAGES.aviso.path}>aviso legal</Link>.
+            Feriados municipais, recessos e feriados forenses, pontos facultativos extras de cada ano e regras específicas de contratos
+            não entram no cálculo. Os feriados estaduais entram só se você escolher o estado nas opções. Saiba mais no <Link href={PAGES.aviso.path}>aviso legal</Link>.
           </p>
         </Prose>
       </Container>

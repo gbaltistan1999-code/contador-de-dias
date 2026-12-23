@@ -25,7 +25,11 @@ export default function AvisoLegalPage() {
 
       <h2>O que o cálculo não considera</h2>
       <ul>
-        <li>Feriados estaduais e municipais;</li>
+        <li>Feriados municipais;</li>
+        <li>
+          Feriados estaduais, a menos que você escolha o estado nas ferramentas que oferecem essa opção. Mesmo assim, entram só os
+          previstos em lei estadual, sem as transferências feitas por decreto;
+        </li>
         <li>Feriados forenses, recessos (como o de 20/12 a 20/01) e suspensões de prazos pelos tribunais;</li>
         <li>Pontos facultativos extras publicados a cada ano pelo governo federal ou por estados e municípios;</li>
         <li>Regras próprias de contratos, editais, convenções coletivas ou órgãos específicos;</li>

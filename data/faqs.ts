@@ -54,7 +54,7 @@ export const HOME_FAQS: FaqItem[] = [
   {
     question: "O contador considera feriados estaduais e municipais?",
     answer:
-      "Não. O cálculo de dias úteis considera os feriados nacionais e, se você ativar a opção, os pontos facultativos nacionais. Feriados estaduais, municipais, recessos forenses e pontos facultativos extras de cada ano não entram, então confirme prazos locais com o órgão responsável.",
+      "Os estaduais, sim, se você escolher o estado no campo “Feriados estaduais” das opções de contagem. Entram os feriados criados por lei estadual, como 9 de julho em São Paulo e 23 de abril no Rio de Janeiro. Feriados municipais, recessos forenses, pontos facultativos extras e datas transferidas por decreto não entram, então confirme prazos locais com o órgão responsável.",
   },
   {
     question: "Quantos dias úteis tem um mês?",
@@ -92,7 +92,7 @@ export const UTEIS_FAQS: FaqItem[] = [
   {
     question: "Por que meu resultado é diferente do da empresa ou do tribunal?",
     answer:
-      "Normalmente por causa de feriados locais, recessos, pontos facultativos extras ou de uma regra diferente sobre o dia inicial. O contador usa apenas feriados nacionais. Para prazos com consequências jurídicas ou financeiras, confirme com um profissional.",
+      "Normalmente por causa de feriados locais, recessos, pontos facultativos extras ou de uma regra diferente sobre o dia inicial. O contador usa os feriados nacionais e, se você escolher o estado, os feriados estaduais previstos em lei; os municipais não entram. Para prazos com consequências jurídicas ou financeiras, confirme com um profissional.",
   },
 ];
 
@@ -143,17 +143,17 @@ export const SOMAR_FAQS: FaqItem[] = [
   {
     question: "A data de partida conta quando somo dias?",
     answer:
-      "Não. Somar 1 dia a 15/01/2026 resulta em 16/01/2026. É a mesma lógica de “daqui a X dias”: o dia de hoje é o ponto de partida e não entra na contagem.",
+      "Não. Somar 1 dia a 15/01/2027 resulta em 16/01/2027. É a mesma lógica de “daqui a X dias”: o dia de hoje é o ponto de partida e não entra na contagem.",
   },
   {
     question: "Qual a data daqui a 90 dias?",
     answer:
-      "Abra o modo “Adicionar dias”, deixe a data inicial como hoje e toque no atalho 90. O resultado mostra a data e o dia da semana. A partir de 15/01/2026, por exemplo, 90 dias corridos caem em 15/04/2026.",
+      "Abra o modo “Adicionar dias”, deixe a data inicial como hoje e toque no atalho 90. O resultado mostra a data e o dia da semana. A partir de 15/01/2027, por exemplo, 90 dias corridos caem em 15/04/2027, uma quinta-feira.",
   },
   {
     question: "Como subtrair dias de uma data?",
     answer:
-      "Escolha a operação “Subtrair”. Assim você descobre, por exemplo, que 45 dias antes de 10/03/2026 é sábado, 24/01/2026. Funciona com dias corridos e com dias úteis.",
+      "Escolha a operação “Subtrair”. Assim você descobre, por exemplo, que 45 dias antes de 10/03/2027 é domingo, 24/01/2027. Funciona com dias corridos e com dias úteis.",
   },
   {
     question: "E se o resultado cair num fim de semana ou feriado?",
@@ -163,6 +163,21 @@ export const SOMAR_FAQS: FaqItem[] = [
   {
     question: "Qual a quantidade máxima de dias?",
     answer: "Você pode somar ou subtrair até 36.500 dias, cerca de 100 anos. Aceitamos números inteiros, com ou sem ponto de milhar (1.000).",
+  },
+  {
+    question: "Somar 30 dias é o mesmo que somar 1 mês?",
+    answer:
+      "Nem sempre. Somar 30 dias avança exatamente 30 dias no calendário, e somar 1 mês leva ao mesmo dia do mês seguinte. Como os meses têm de 28 a 31 dias, os resultados mudam: 31/01/2027 mais 30 dias é 02/03/2027, mas mais 1 mês é 28/02/2027, o último dia de fevereiro.",
+  },
+  {
+    question: "Como somar dias úteis a uma data?",
+    answer:
+      "Escolha o tipo “Dias úteis” na calculadora. A contagem começa no próximo dia útil e pula sábados, domingos e feriados nacionais. Para incluir os feriados do seu estado, escolha o estado no campo “Feriados estaduais”. A partir de sexta-feira, 15/01/2027, por exemplo, 30 dias úteis terminam em 26/02/2027.",
+  },
+  {
+    question: "Como somar dias a uma data no Excel?",
+    answer:
+      "Com a data na célula A1, escreva =A1+30 para somar 30 dias corridos ou =A1-30 para subtrair. Para dias úteis, use =DIATRABALHO(A1;30), que pula fins de semana; os feriados só entram se você informar uma lista deles como terceiro argumento. Depois, formate a célula como data.",
   },
 ];
 

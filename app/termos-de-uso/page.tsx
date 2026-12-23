@@ -30,8 +30,9 @@ export default function TermosPage() {
       <h2>3. Natureza informativa dos resultados</h2>
       <p>
         Fazemos o possível para que os cálculos estejam corretos e os testamos com exemplos conhecidos. Ainda assim, os resultados
-        são informativos e não substituem a orientação de um profissional. O cálculo de dias úteis considera apenas feriados
-        nacionais e não inclui feriados estaduais, municipais, recessos ou regras específicas de contratos. Veja o{" "}
+        são informativos e não substituem a orientação de um profissional. O cálculo de dias úteis considera os feriados
+        nacionais e, nas ferramentas em que o usuário escolhe um estado, os feriados estaduais previstos em lei. Não inclui feriados
+        municipais, datas transferidas por decreto, recessos ou regras específicas de contratos. Veja o{" "}
         <Link href={PAGES.aviso.path}>aviso legal</Link>.
       </p>
 
