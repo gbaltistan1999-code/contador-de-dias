@@ -48,6 +48,9 @@ export default function SomarDiasPage() {
   const buildDay = getBuildDay();
   const page = PAGES.somar;
   const rows = exampleRows();
+  const from30 = plus(EXAMPLE_START, 30);
+  const eventStart = fromCivil(2027, 7, 10);
+  const eventEnd = fromCivil(2027, 7, 15);
   const before = addDays(fromCivil(2027, 3, 10), 45, "subtrair");
 
   // Feriados nacionais em dia útil que os 90 dias úteis do exemplo pulam.
@@ -73,7 +76,7 @@ export default function SomarDiasPage() {
         breadcrumbs={[{ name: "Somar dias", path: page.path }]}
         eyebrow="Calculadora de datas"
         title="Somar Dias a uma Data"
-        intro="Descubra que data cai daqui a 30, 60 ou 90 dias — ou quantos dias antes de uma data — com o dia da semana, em dias corridos ou úteis."
+        intro="Conte dias a partir de uma data: descubra que data cai daqui a 30, 60 ou 90 dias — ou quantos dias antes de uma data — com o dia da semana, em dias corridos ou úteis."
       />
       <ToolOverlap>
         <DayCounterTool buildDay={buildDay} modes={["somar"]} />
@@ -95,6 +98,34 @@ export default function SomarDiasPage() {
             contagem começa no próximo dia útil e pula sábados, domingos e feriados nacionais. Se o resultado em dias corridos cair num
             fim de semana ou feriado, aparece um aviso com o próximo dia útil.
           </p>
+        </Prose>
+      </Section>
+
+      <Section id="a-partir-de-uma-data">
+        <Prose>
+          <h2 className="!mt-0">Como contar dias a partir de uma data</h2>
+          <p>
+            Para contar dias a partir de uma data, <strong>o dia de partida não entra</strong>: o dia 1 é o dia seguinte. A partir de
+            sexta-feira, {formatBR(EXAMPLE_START)}, o 1º dia é {formatBR(EXAMPLE_START + 1)}, o 2º é {formatBR(EXAMPLE_START + 2)}, e
+            o 30º dia cai em <strong>{formatShortWithWeekday(from30)}</strong>. É assim que se contam prazos, garantias e expressões
+            como “30 dias a partir da entrega”.
+          </p>
+          <ul>
+            <li>
+              <strong>Quando o primeiro dia também conta:</strong> na duração de um evento, de uma viagem ou de uma internação, os dois
+              dias entram. De {formatBR(eventStart)} a {formatBR(eventEnd)} passam {eventEnd - eventStart} dias, mas o evento dura{" "}
+              {eventEnd - eventStart + 1}. No <Link href={PAGES.home.path}>contador de dias</Link>, ligue “Contar também o dia inicial
+              (+1 dia)”.
+            </li>
+            <li>
+              <strong>Contar a partir de hoje:</strong> a página <Link href={PAGES.daqui30.path}>daqui a 30 dias</Link> já mostra as
+              datas prontas, de 7 a 365 dias.
+            </li>
+            <li>
+              <strong>Saber quantos dias se passaram desde uma data:</strong> aí a conta é entre duas datas. Use o{" "}
+              <Link href={PAGES.home.path}>contador de dias entre datas</Link> com a data de hoje como final.
+            </li>
+          </ul>
         </Prose>
       </Section>
 

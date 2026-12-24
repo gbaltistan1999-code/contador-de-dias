@@ -141,6 +141,11 @@ export const PRAZOS_FAQS: FaqItem[] = [
 
 export const SOMAR_FAQS: FaqItem[] = [
   {
+    question: "Como contar dias a partir de uma data?",
+    answer:
+      "Comece a contar no dia seguinte à data de partida: ela é o ponto de partida e não entra na conta. A partir de sexta-feira, 15/01/2027, por exemplo, o 1º dia é 16/01 e o 30º dia cai no domingo, 14/02/2027. Na calculadora, informe a data, a quantidade de dias e veja o resultado com o dia da semana. Se o primeiro dia também precisar contar, como na duração de um evento, some 1 dia ao total.",
+  },
+  {
     question: "A data de partida conta quando somo dias?",
     answer:
       "Não. Somar 1 dia a 15/01/2027 resulta em 16/01/2027. É a mesma lógica de “daqui a X dias”: o dia de hoje é o ponto de partida e não entra na contagem.",
