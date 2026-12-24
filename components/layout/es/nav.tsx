@@ -1,0 +1,32 @@
+import { LogoMark } from "../Logo";
+
+/** Menu da versão em espanhol: só links para seções da própria página /es/. */
+export const ES_NAV = [
+  { href: "/es/#como-usar", label: "Cómo usar" },
+  { href: "/es/#corridos-habiles", label: "Corridos o hábiles" },
+  { href: "/es/#sumar-restar", label: "Sumar o restar" },
+  { href: "/es/#cuantos-faltan", label: "Cuántos faltan" },
+  { href: "/es/#excel", label: "Excel" },
+  { href: "/es/#preguntas", label: "Preguntas" },
+];
+
+/** No menu do computador cabem só estes (o menu móvel e o rodapé mostram todos). */
+export const ES_NAV_DESKTOP = ES_NAV.filter((item) => ["/es/#como-usar", "/es/#sumar-restar", "/es/#cuantos-faltan", "/es/#preguntas"].includes(item.href));
+
+export function EsLogo({ tone = "dark", onClick }: { tone?: "dark" | "light"; onClick?: () => void }) {
+  return (
+    <a
+      href="/es/"
+      onClick={onClick}
+      className={`flex min-h-11 items-center gap-2.5 font-display text-lg font-extrabold uppercase tracking-wide ${
+        tone === "dark" ? "text-brand-dark" : "text-white"
+      }`}
+      aria-label="Contador de Dias — inicio"
+    >
+      <LogoMark />
+      <span>
+        Contador de <span className={tone === "dark" ? "text-accent" : "text-[#7cb8ff]"}>Dias</span>
+      </span>
+    </a>
+  );
+}

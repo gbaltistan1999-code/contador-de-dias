@@ -8,6 +8,7 @@ import { BlogCover } from "@/components/content/BlogCover";
 import { getBuildDay } from "@/lib/build-date";
 import { authorSchema, organizationSchema, pageMetadata, webApplicationSchema, webPageSchema, websiteSchema } from "@/lib/seo";
 import { siteConfig } from "@/lib/site-config";
+import { HREFLANG_LANGUAGES } from "@/lib/hreflang";
 import { countBetween } from "@/lib/calculations";
 import { formatInt, formatPeriod } from "@/lib/format";
 import { fromCivil } from "@/lib/dates";
@@ -31,7 +32,8 @@ import {
 import { HolidayList } from "@/components/content/HolidayTable";
 import { UpcomingEvents } from "@/components/content/UpcomingEvents";
 
-export const metadata = pageMetadata("home");
+const homeMetadata = pageMetadata("home");
+export const metadata = { ...homeMetadata, alternates: { ...homeMetadata.alternates, languages: HREFLANG_LANGUAGES } };
 
 export default function HomePage() {
   const buildDay = getBuildDay();

@@ -18,5 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "yearly",
     priority: 0.6,
   }));
-  return [...pages, ...articles];
+  // Versão em espanhol da página inicial.
+  const spanish: MetadataRoute.Sitemap = [{ url: absoluteUrl("/es/"), changeFrequency: "monthly", priority: 0.9 }];
+  return [...pages, ...articles, ...spanish];
 }

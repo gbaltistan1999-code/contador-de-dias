@@ -6,10 +6,12 @@ import { AlertTriangle, ArrowRight, CalendarCheck, CalendarDays, Check, Copy, Fi
 import { buildToolUrl, whatsappUrl, withSlash } from "@/lib/links";
 import { siteConfig } from "@/lib/site-config";
 import { STATES, STATE_NOTES, isUF, type UF } from "@/lib/state-holidays";
+import { useUi } from "./ui-locale";
 
 /* ---------- Cartão de entrada ---------- */
 
 export function InputCard({ title, onClear, children }: { title: string; onClear?: () => void; children: ReactNode }) {
+  const t = useUi();
   return (
     <div className="rounded-2xl bg-white p-4 shadow-soft sm:p-6">
       <div className="mb-4 flex items-center justify-between gap-3">
@@ -23,7 +25,7 @@ export function InputCard({ title, onClear, children }: { title: string; onClear
             onClick={onClear}
             className="min-h-11 rounded-lg px-2 text-sm font-semibold text-accent-strong underline-offset-4 hover:underline"
           >
-            Limpar
+            {t.clear}
           </button>
         )}
       </div>
@@ -62,6 +64,7 @@ export function DateField({
 }) {
   const id = useId();
   const errorId = `${id}-erro`;
+  const t = useUi();
   return (
     <div>
       <label htmlFor={id} className={labelClass}>
@@ -85,7 +88,7 @@ export function DateField({
             onClick={onToday}
             className="h-12 shrink-0 rounded-xl border border-line bg-white px-3 text-sm font-semibold text-accent-strong hover:border-accent"
           >
-            Hoje
+            {t.today}
           </button>
         )}
       </div>
@@ -274,6 +277,7 @@ export function Notice({ tone = "amber", children }: { tone?: "amber" | "info"; 
 }
 
 export function ShowResultButton({ target, onClick }: { target: RefObject<HTMLDivElement | null>; onClick?: () => void }) {
+  const t = useUi();
   return (
     <button
       type="button"
@@ -288,7 +292,7 @@ export function ShowResultButton({ target, onClick }: { target: RefObject<HTMLDi
       className="flex h-14 w-full items-center justify-center gap-2 rounded-xl bg-accent font-display text-lg font-bold text-white shadow-glow transition hover:bg-accent-strong"
     >
       <ArrowRight className="h-5 w-5" aria-hidden="true" />
-      Mostrar resultado
+      {t.showResult}
     </button>
   );
 }
@@ -309,6 +313,7 @@ async function copyText(text: string): Promise<boolean> {
 
 export function ResultActions({ summary, params }: { summary: string | null; params: Record<string, string | undefined> }) {
   const pathname = withSlash(usePathname() || "/");
+  const t = useUi();
   const [status, setStatus] = useState<CopyStatus>(null);
   const timer = useRef<number | undefined>(undefined);
 
@@ -340,7 +345,7 @@ export function ResultActions({ summary, params }: { summary: string | null; par
           >
             <MessageCircle className="h-4 w-4" aria-hidden="true" />
             WhatsApp
-            <span className="sr-only">(abre em nova aba)</span>
+            <span className="sr-only">{t.newTab}</span>
           </a>
         )}
         <button
@@ -349,11 +354,11 @@ export function ResultActions({ summary, params }: { summary: string | null; par
           className={`${btn} text-ink-soft`}
           onClick={async () => {
             const url = buildToolUrl(window.location.origin, window.location.pathname, params);
-            show((await copyText(url)) ? { kind: "ok", text: "Link copiado!" } : { kind: "erro", text: "Não foi possível copiar o link. Copie pela barra de endereço." });
+            show((await copyText(url)) ? { kind: "ok", text: t.linkCopied } : { kind: "erro", text: t.linkCopyFail });
           }}
         >
           <Link2 className="h-4 w-4" aria-hidden="true" />
-          Copiar link
+          {t.copyLink}
         </button>
         <button
           type="button"
@@ -361,17 +366,17 @@ export function ResultActions({ summary, params }: { summary: string | null; par
           className={`${btn} text-ink-soft`}
           onClick={async () => {
             if (!summary) return;
-            show((await copyText(summary)) ? { kind: "ok", text: "Resultado copiado!" } : { kind: "erro", text: "Não foi possível copiar. Selecione o texto e copie manualmente." });
+            show((await copyText(summary)) ? { kind: "ok", text: t.resultCopied } : { kind: "erro", text: t.resultCopyFail });
           }}
         >
           <Copy className="h-4 w-4" aria-hidden="true" />
-          Copiar resultado
+          {t.copyResult}
         </button>
         <button
           type="button"
           disabled={disabled}
           className={`${btn} text-ink-soft`}
-          title="Abre a janela de impressão: escolha “Salvar como PDF”"
+          title={t.savePdfTitle}
           onClick={(e) => {
             // Imprime só este cartão de resultado (o navegador oferece "Salvar como PDF"). Sem biblioteca extra.
             const card = e.currentTarget.closest<HTMLElement>("[data-result-card]");
@@ -384,7 +389,7 @@ export function ResultActions({ summary, params }: { summary: string | null; par
             header.textContent = `${siteConfig.name} · ${siteConfig.url.replace("https://", "")}`;
             const footer = document.createElement("p");
             footer.className = "print-note";
-            footer.textContent = `Gerado em ${new Date().toLocaleDateString("pt-BR")}. Resultado informativo: confirme prazos importantes. Link: ${buildToolUrl(siteConfig.url, pathname, params)}`;
+            footer.textContent = t.printNote(new Date().toLocaleDateString(t.printDateLocale), buildToolUrl(siteConfig.url, pathname, params));
             root.append(header, card.cloneNode(true), footer);
             document.body.append(root);
             document.documentElement.setAttribute("data-printing", "");
@@ -398,7 +403,7 @@ export function ResultActions({ summary, params }: { summary: string | null; par
           }}
         >
           <FileDown className="h-4 w-4" aria-hidden="true" />
-          Salvar PDF
+          {t.savePdf}
         </button>
       </div>
       <p role="status" aria-live="polite" className={`min-h-5 text-xs font-semibold ${status?.kind === "erro" ? "text-red-700" : "text-accent-strong"}`}>
@@ -416,7 +421,8 @@ export function ResultActions({ summary, params }: { summary: string | null; par
 export const ResultCard = forwardRef<
   HTMLDivElement,
   { actions?: ReactNode; srSummary: string; children: ReactNode; title?: string }
->(function ResultCard({ actions, srSummary, children, title = "Resultado" }, ref) {
+>(function ResultCard({ actions, srSummary, children, title }, ref) {
+  const t = useUi();
   return (
     <div
       ref={ref}
@@ -425,7 +431,7 @@ export const ResultCard = forwardRef<
       className="@container overflow-hidden rounded-2xl bg-white shadow-soft outline-none focus-visible:ring-2 focus-visible:ring-accent"
     >
       <div className="flex flex-col gap-2 border-b border-line bg-field px-4 py-3 @lg:flex-row @lg:items-start @lg:justify-between sm:px-6">
-        <h2 className="pt-2 font-display text-lg font-bold text-brand-dark">{title}</h2>
+        <h2 className="pt-2 font-display text-lg font-bold text-brand-dark">{title ?? t.result}</h2>
         <div data-print-hide="">{actions}</div>
       </div>
       <p className="sr-only" aria-live="polite">
@@ -465,11 +471,12 @@ export function Timeline({
   total: string;
   parts?: { label: string; value: number; className: string }[];
 }) {
+  const t = useUi();
   const sum = parts?.reduce((s, p) => s + p.value, 0) ?? 0;
   const shown = parts?.filter((p) => p.value > 0) ?? [];
   return (
     <figure className="mt-4 rounded-2xl border border-line bg-white p-4 sm:p-5">
-      <figcaption className="text-xs font-semibold uppercase tracking-wider text-muted">Linha do tempo</figcaption>
+      <figcaption className="text-xs font-semibold uppercase tracking-wider text-muted">{t.timeline}</figcaption>
       <div className="relative mt-4 px-2">
         <div className="absolute inset-x-2 top-1/2 h-1 -translate-y-1/2 rounded-full bg-gradient-to-r from-accent to-success" aria-hidden="true" />
         <div className="relative flex items-center justify-between">
@@ -539,9 +546,10 @@ export function EmptyState({ message }: { message: string }) {
 }
 
 export function PrivacyLine() {
+  const t = useUi();
   return (
     <p className="mt-3 px-1 text-center text-sm text-muted">
-      Os cálculos são feitos no seu navegador. Nenhuma data é enviada ou armazenada. Não é preciso cadastro.
+      {t.privacy}
     </p>
   );
 }

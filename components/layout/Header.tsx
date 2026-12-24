@@ -7,6 +7,7 @@ import { ChevronDown, Menu, X } from "lucide-react";
 import { MAIN_NAV, MENU_LABELS, PAGES, TOOL_MENU, type PageKey } from "@/data/pages";
 import { withSlash } from "@/lib/links";
 import { Logo } from "./Logo";
+import { LangSwitch } from "./LangSwitch";
 
 const TOOL_PATHS = new Set(TOOL_MENU.flatMap((g) => g.items.map((key) => PAGES[key].path)));
 const label = (key: PageKey) => MENU_LABELS[key] ?? PAGES[key].label;
@@ -155,6 +156,9 @@ export function Header({ showBlog = false }: { showBlog?: boolean }) {
             Contar dias
           </Link>
         </nav>
+
+        {/* Seletor de idioma só na página inicial (a versão em espanhol existe apenas para ela). */}
+        {pathname === "/" && <LangSwitch current="pt" className="ml-auto lg:ml-0" />}
 
         <button
           type="button"

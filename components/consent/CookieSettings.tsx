@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { X } from "lucide-react";
 import { siteConfig } from "@/lib/site-config";
+import { UI_STRINGS, type Locale, type UiStrings } from "@/lib/i18n/ui";
 import { useConsent } from "./ConsentProvider";
 
 function Toggle({
@@ -41,7 +42,7 @@ function Toggle({
   );
 }
 
-function SettingsForm() {
+function SettingsForm({ t }: { t: UiStrings["cookies"] }) {
   const { choice, save, withdraw, closeSettings } = useConsent();
   const [analytics, setAnalytics] = useState(choice?.analytics ?? false);
   const [marketing, setMarketing] = useState(choice?.marketing ?? false);
@@ -59,16 +60,16 @@ function SettingsForm() {
       <div className="space-y-3">
         <Toggle
           id="consent-necessary"
-          label="Necessários"
-          description="Guardam apenas a sua escolha sobre cookies (chave cdd-consent no seu navegador). Sempre ativos."
+          label={t.necessary}
+          description={t.necessaryDescription}
           checked
           disabled
         />
         {hasAnalytics && (
           <Toggle
             id="consent-analytics"
-            label="Análise"
-            description="Estatísticas de uso anônimas para melhorar o site."
+            label={t.analytics}
+            description={t.analyticsDescription}
             checked={analytics}
             onChange={setAnalytics}
           />
@@ -76,16 +77,15 @@ function SettingsForm() {
         {hasMarketing && (
           <Toggle
             id="consent-marketing"
-            label="Marketing"
-            description="Anúncios e medição de anúncios."
+            label={t.marketing}
+            description={t.marketingDescription}
             checked={marketing}
             onChange={setMarketing}
           />
         )}
         {!hasAnalytics && !hasMarketing && (
           <p className="rounded-2xl bg-field p-4 text-sm text-ink-soft">
-            No momento não usamos cookies ou serviços de análise nem de marketing. Se isso mudar, esta janela mostrará as novas
-            opções e pediremos a sua escolha novamente.
+            {t.noneInUse}
           </p>
         )}
       </div>
@@ -99,7 +99,7 @@ function SettingsForm() {
           }}
           className="min-h-11 rounded-xl px-3 text-sm font-semibold text-accent-strong underline underline-offset-2"
         >
-          Retirar consentimento
+          {t.withdraw}
         </button>
         <div className="flex gap-2">
           <button
@@ -107,10 +107,10 @@ function SettingsForm() {
             onClick={closeSettings}
             className="min-h-11 flex-1 rounded-xl border border-line-strong bg-white px-4 text-sm font-semibold"
           >
-            Cancelar
+            {t.cancel}
           </button>
           <button type="submit" className="min-h-11 flex-1 rounded-xl bg-accent px-4 text-sm font-semibold text-white">
-            Salvar preferências
+            {t.savePreferences}
           </button>
         </div>
       </div>
@@ -118,7 +118,8 @@ function SettingsForm() {
   );
 }
 
-export function CookieSettings() {
+export function CookieSettings({ locale = "pt" }: { locale?: Locale }) {
+  const t = UI_STRINGS[locale].cookies;
   const { settingsOpen, closeSettings } = useConsent();
   const ref = useRef<HTMLDialogElement>(null);
 
@@ -142,18 +143,18 @@ export function CookieSettings() {
       <div className="p-5 sm:p-7">
         <div className="mb-4 flex items-start justify-between gap-4">
           <h2 id="cookie-settings-title" className="font-display text-2xl font-extrabold text-brand-dark">
-            Configurações de cookies
+            {t.title}
           </h2>
           <button
             type="button"
             onClick={closeSettings}
-            aria-label="Fechar"
+            aria-label={t.close}
             className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl hover:bg-field"
           >
             <X className="h-5 w-5" aria-hidden="true" />
           </button>
         </div>
-        {settingsOpen && <SettingsForm />}
+        {settingsOpen && <SettingsForm t={t} />}
       </div>
     </dialog>
   );
