@@ -77,7 +77,7 @@ A Páscoa é a referência de quase todo o calendário móvel. Contando a partir
 | Pentecostes | 49 dias depois | 16/05 (domingo) |
 | Corpus Christi | 60 dias depois | 27/05 (quinta) |
 
-Como a Páscoa de 2027 é cedo, todo o restante vem antes também. O [Carnaval 2027](/blog/carnaval-2027/) cai já no começo de fevereiro, e **Corpus Christi chega em 27 de maio**, e não em junho. Por isso, junho, julho e agosto de 2027 não têm nenhum feriado nacional, como mostra o artigo [Feriados 2027](/blog/feriados-2027/).
+Como a Páscoa de 2027 é cedo, todo o restante vem antes também. O [Carnaval 2027](/blog/carnaval-2027/) cai já no começo de fevereiro, e **[Corpus Christi](/blog/corpus-christi-2027/) chega em 27 de maio**, e não em junho. Por isso, junho, julho e agosto de 2027 não têm nenhum feriado nacional, como mostra o artigo [Feriados 2027](/blog/feriados-2027/).
 
 Quer conferir alguma dessas contas? Use a calculadora para [somar 60 dias a 28/03/2027](/somar-dias-a-uma-data/?modo=somar&data=2027-03-28&dias=60#contador) e chegar a Corpus Christi.
 

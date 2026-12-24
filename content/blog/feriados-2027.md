@@ -39,7 +39,7 @@ Carnaval e Corpus Christi **não são feriados nacionais**. No calendário feder
 | 10/02/2027 | quarta-feira | Quarta-feira de Cinzas (até as 14h) |
 | 27/05/2027 | quinta-feira | Corpus Christi |
 
-Em muitas cidades, o Carnaval e Corpus Christi são feriados por lei municipal ou estadual. Por isso, vale conferir o calendário oficial da sua cidade.
+Em muitas cidades, o Carnaval e Corpus Christi são feriados por lei municipal ou estadual. Por isso, vale conferir o calendário oficial da sua cidade. Para Corpus Christi, veja quem tem folga e como fica a emenda no artigo [Corpus Christi 2027](/blog/corpus-christi-2027/).
 
 ## Feriados prolongados em 2027
 
