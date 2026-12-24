@@ -11,6 +11,8 @@ const nextConfig: NextConfig = {
   images: { unoptimized: true },
   poweredByHeader: false,
   turbopack: { root: projectRoot },
+  // Dois layouts raiz (app/(pt) e app/(es)): o 404 global fica em app/global-not-found.tsx.
+  experimental: { globalNotFound: true },
 };
 
 export default nextConfig;

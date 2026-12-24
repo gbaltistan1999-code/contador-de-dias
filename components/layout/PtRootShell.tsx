@@ -1,6 +1,4 @@
 import type { Metadata, Viewport } from "next";
-import "@fontsource-variable/saira";
-import "./globals.css";
 import { siteConfig } from "@/lib/site-config";
 import { getBuildDay } from "@/lib/build-date";
 import { hasPosts } from "@/lib/blog";
@@ -12,7 +10,11 @@ import { CookieBanner } from "@/components/consent/CookieBanner";
 import { CookieSettings } from "@/components/consent/CookieSettings";
 import { ConsentScripts } from "@/components/consent/ConsentScripts";
 
-export const metadata: Metadata = {
+/**
+ * Estrutura raiz das páginas em português (<html lang="pt-BR">, cabeçalho, rodapé e consentimento).
+ * Usada pelo layout de app/(pt) e pelo app/global-not-found.tsx, para que o 404 continue idêntico.
+ */
+export const ptRootMetadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: { default: siteConfig.name, template: `%s | ${siteConfig.name}` },
   description: siteConfig.description,
@@ -21,13 +23,13 @@ export const metadata: Metadata = {
   verification: siteConfig.googleSiteVerification ? { google: siteConfig.googleSiteVerification } : undefined,
 };
 
-export const viewport: Viewport = {
+export const rootViewport: Viewport = {
   themeColor: "#0b2e6b",
   width: "device-width",
   initialScale: 1,
 };
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export function PtRootShell({ children }: { children: React.ReactNode }) {
   const year = toCivil(getBuildDay()).year;
   const showBlog = hasPosts();
   return (
