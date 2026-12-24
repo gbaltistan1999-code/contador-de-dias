@@ -8,6 +8,9 @@ import { BlogCover } from "@/components/content/BlogCover";
 import { getBuildDay } from "@/lib/build-date";
 import { authorSchema, organizationSchema, pageMetadata, webApplicationSchema, webPageSchema, websiteSchema } from "@/lib/seo";
 import { siteConfig } from "@/lib/site-config";
+import { countBetween } from "@/lib/calculations";
+import { formatInt, formatPeriod } from "@/lib/format";
+import { fromCivil } from "@/lib/dates";
 import { DayCounterTool } from "@/components/tool/DayCounterTool";
 import { AdSlot, Faq, JsonLd, NextStep, Prose, RelatedPages, Section, ShortcutsCard } from "@/components/content/blocks";
 import {
@@ -34,6 +37,8 @@ export default function HomePage() {
   const buildDay = getBuildDay();
   const page = PAGES.home;
   const posts = getAllPosts().slice(0, 3);
+  // Exemplo de "contar dias até hoje", com data fixa para o texto não envelhecer.
+  const sinceExample = countBetween(fromCivil(2026, 3, 1), fromCivil(2026, 12, 24));
 
   return (
     <>
@@ -264,7 +269,25 @@ export default function HomePage() {
         </div>
 
         <Prose className="mt-12">
-          <h2 className="!mt-0">Quantos dias faltam?</h2>
+          <h2 className="!mt-0">Contar dias até hoje</h2>
+          <p>
+            Para saber <strong>quantos dias se passaram desde uma data até hoje</strong>, informe essa data como data inicial e toque
+            em <strong>“Hoje”</strong> na data final. O contador usa a data do seu aparelho e mostra o total de dias, as semanas e o
+            período em anos, meses e dias.
+          </p>
+          <p>
+            Exemplo: quem começou num emprego, numa dieta ou num tratamento em <strong>01/03/2026</strong> e quer saber quantos dias se
+            passaram até <strong>24/12/2026</strong> encontra <strong>{formatInt(sinceExample.totalDays)} dias</strong>, ou{" "}
+            {formatPeriod(sinceExample.period)}. Se o primeiro dia também precisa contar, como em “estou no dia X do tratamento”, ative
+            “Contar também o dia inicial (+1 dia)” e o resultado passa a {formatInt(sinceExample.totalDays + 1)}.
+          </p>
+          <p>
+            A conta muda a cada dia: em 25/12/2026, já seriam {formatInt(sinceExample.totalDays + 1)} dias desde 01/03/2026. Ao copiar o link do
+            resultado, a data final fica gravada nele. Para atualizar, abra o link e toque em “Hoje” de novo. Para saber há quantos
+            dias você nasceu, a <Link href={PAGES.idade.path}>calculadora de idade</Link> mostra o total de dias vividos.
+          </p>
+
+          <h2>Quantos dias faltam?</h2>
           <p>
             Para saber quantos dias faltam para uma data, use o modo “Quantos dias faltam” na ferramenta acima ou veja a tabela das
             próximas datas comemorativas, atualizada automaticamente com a data de hoje. Para uma contagem regressiva completa, com

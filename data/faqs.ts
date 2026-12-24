@@ -27,6 +27,11 @@ export const HOME_FAQS: FaqItem[] = [
       "Na contagem de dias entre datas, a regra mais usada é não contar o dia inicial e contar o dia final. Depois, defina se a contagem é em dias corridos, com todos os dias do calendário, ou em dias úteis, sem fins de semana e feriados. Exemplo: de 01/03/2027 a 31/03/2027 são 30 dias corridos, ou 31 se você contar também o primeiro dia. Em dias úteis, são 21, porque a conta tira os fins de semana e a Sexta-feira Santa (26/03). Na ferramenta acima, basta informar as duas datas para ver os dois resultados.",
   },
   {
+    question: "Como contar quantos dias se passaram até hoje?",
+    answer:
+      "Informe a data de início como data inicial e toque em “Hoje” na data final. O contador mostra na hora quantos dias se passaram, além das semanas e do período em anos, meses e dias. De 01/03/2026 a 24/12/2026, por exemplo, são 298 dias. Se o primeiro dia também precisa contar, ative a opção “+1 dia”.",
+  },
+  {
     question: "Quanto é 90 dias a partir de uma data?",
     answer:
       "Some 90 dias corridos à data de partida, sem contar o próprio dia de partida. Por exemplo, 90 dias a partir de 27/11/2026 caem em 25/02/2027. Use o modo “Adicionar dias” com o atalho 90 para calcular a partir de qualquer data, em dias corridos ou úteis.",
