@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { ALL_PAGES } from "@/data/pages";
 import { getAllPosts } from "@/lib/blog";
+import { getAllEsPosts } from "@/lib/blog-es";
 import { absoluteUrl } from "@/lib/links";
 
 export const dynamic = "force-static";
@@ -19,6 +20,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
   // Versão em espanhol da página inicial.
-  const spanish: MetadataRoute.Sitemap = [{ url: absoluteUrl("/es/"), changeFrequency: "monthly", priority: 0.9 }];
+  const spanish: MetadataRoute.Sitemap = [
+    { url: absoluteUrl("/es/"), changeFrequency: "monthly", priority: 0.9 },
+    ...getAllEsPosts().map((post) => ({
+      url: absoluteUrl(post.path),
+      lastModified: post.updated ?? post.date,
+      changeFrequency: "yearly" as const,
+      priority: 0.6,
+    })),
+  ];
   return [...pages, ...articles, ...spanish];
 }

@@ -1,6 +1,7 @@
 import type { CSSProperties } from "react";
 import { siFacebook, siInstagram, siPinterest, siTiktok, siX, siYoutube, type SimpleIcon } from "simple-icons";
 import { siteConfig } from "@/lib/site-config";
+import { getAllEsPosts } from "@/lib/blog-es";
 import { CookieSettingsButton } from "@/components/consent/CookieSettingsButton";
 import { ES_NAV, EsLogo } from "./nav";
 
@@ -27,6 +28,7 @@ const headingClass = "font-display text-sm font-extrabold uppercase tracking-wid
 
 export function EsFooter({ year }: { year: number }) {
   const socials = Object.entries(siteConfig.socialLinks).filter(([, url]) => Boolean(url));
+  const posts = getAllEsPosts();
   return (
     <footer className="mt-20 bg-brand-dark text-white">
       <div aria-hidden="true" className="h-1 bg-gradient-to-r from-accent via-[#42a5f5] to-[#22c55e]" />
@@ -60,6 +62,20 @@ export function EsFooter({ year }: { year: number }) {
               </li>
             ))}
           </ul>
+          {posts.length > 0 && (
+            <>
+              <h2 className={`mt-8 ${headingClass}`}>Artículos</h2>
+              <ul className="mt-4 space-y-1 text-[15px]">
+                {posts.map((post) => (
+                  <li key={post.slug}>
+                    <a href={post.path} className={linkClass}>
+                      {post.coverLabel}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
         </nav>
 
         <nav aria-label="Información legal">
