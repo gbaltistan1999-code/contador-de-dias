@@ -20,9 +20,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
   // Versão em espanhol da página inicial.
+  const esPosts = getAllEsPosts();
   const spanish: MetadataRoute.Sitemap = [
     { url: absoluteUrl("/es/"), changeFrequency: "monthly", priority: 0.9 },
-    ...getAllEsPosts().map((post) => ({
+    ...(esPosts.length ? [{ url: absoluteUrl("/es/blog/"), changeFrequency: "weekly" as const, priority: 0.6 }] : []),
+    ...esPosts.map((post) => ({
       url: absoluteUrl(post.path),
       lastModified: post.updated ?? post.date,
       changeFrequency: "yearly" as const,

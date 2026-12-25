@@ -10,6 +10,7 @@ export function EsBlogCover({
   highlight,
   alt,
   caption,
+  decorative = false,
   className = "",
 }: {
   label: string;
@@ -18,14 +19,16 @@ export function EsBlogCover({
   highlight: number[];
   alt: string;
   caption?: string;
+  /** Na lista de artigos a capa é só decorativa (o título vem logo abaixo). */
+  decorative?: boolean;
   className?: string;
 }) {
   const weeks = month ? esMonthGrid(month.year, month.month, range, highlight) : [];
   return (
-    <figure className={className}>
+    <figure className={className} aria-hidden={decorative ? true : undefined}>
       <div
-        role="img"
-        aria-label={alt}
+        role={decorative ? undefined : "img"}
+        aria-label={decorative ? undefined : alt}
         className="@container relative aspect-[1200/630] w-full overflow-hidden rounded-[1.5rem] bg-brand-dark sm:rounded-[2rem]"
       >
         <div
@@ -80,7 +83,7 @@ export function EsBlogCover({
           </div>
         </div>
       </div>
-      {caption && <figcaption className="mt-3 text-center text-sm text-muted">{caption}</figcaption>}
+      {caption && !decorative && <figcaption className="mt-3 text-center text-sm text-muted">{caption}</figcaption>}
     </figure>
   );
 }

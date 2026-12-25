@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, ChevronRight } from "lucide-react";
 import { formatEsPostDate, getAllEsPosts, getEsPost } from "@/lib/blog-es";
@@ -66,7 +67,8 @@ export default async function EsBlogPostPage({ params }: { params: Promise<{ slu
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Inicio", item: absoluteUrl("/es/") },
-        { "@type": "ListItem", position: 2, name: post.coverLabel, item: url },
+        { "@type": "ListItem", position: 2, name: "Blog", item: absoluteUrl("/es/blog/") },
+        { "@type": "ListItem", position: 3, name: post.coverLabel, item: url },
       ],
     },
   ];
@@ -82,6 +84,12 @@ export default async function EsBlogPostPage({ params }: { params: Promise<{ slu
                 <a href="/es/" className="font-semibold text-accent-strong hover:underline">
                   Inicio
                 </a>
+              </li>
+              <li className="flex items-center gap-1">
+                <ChevronRight className="h-3.5 w-3.5" aria-hidden="true" />
+                <Link href="/es/blog/" className="font-semibold text-accent-strong hover:underline">
+                  Blog
+                </Link>
               </li>
               <li className="flex items-center gap-1">
                 <ChevronRight className="h-3.5 w-3.5" aria-hidden="true" />

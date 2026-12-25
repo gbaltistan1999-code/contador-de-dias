@@ -10,6 +10,9 @@ export const ES_NAV = [
   { href: "/es/#preguntas", label: "Preguntas" },
 ];
 
+/** Link do blog: só no cabeçalho (o rodapé não o mostra). */
+export const ES_BLOG_LINK = { href: "/es/blog/", label: "Blog" };
+
 /** No menu do computador cabem só estes (o menu móvel e o rodapé mostram todos). */
 export const ES_NAV_DESKTOP = ES_NAV.filter((item) => ["/es/#como-usar", "/es/#sumar-restar", "/es/#cuantos-faltan", "/es/#preguntas"].includes(item.href));
 
@@ -18,7 +21,7 @@ export function EsLogo({ tone = "dark", onClick }: { tone?: "dark" | "light"; on
     <a
       href="/es/"
       onClick={onClick}
-      className={`flex min-h-11 items-center gap-2.5 font-display text-lg font-extrabold uppercase tracking-wide ${
+      className={`flex min-h-11 shrink-0 items-center gap-2.5 whitespace-nowrap font-display text-lg font-extrabold uppercase tracking-wide ${
         tone === "dark" ? "text-brand-dark" : "text-white"
       }`}
       aria-label="Contador de Dias — inicio"

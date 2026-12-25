@@ -1,13 +1,16 @@
 "use client";
 
 import { useState } from "react";
+import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import { LangSwitch } from "../LangSwitch";
-import { ES_NAV, ES_NAV_DESKTOP, EsLogo } from "./nav";
+import { ES_BLOG_LINK, ES_NAV, ES_NAV_DESKTOP, EsLogo } from "./nav";
 
 export function EsHeader() {
   const [open, setOpen] = useState(false);
   const close = () => setOpen(false);
+  const pathname = usePathname() || "";
+  const blogActive = pathname.startsWith("/es/blog");
   const linkClass =
     "whitespace-nowrap rounded-lg px-3 py-2 text-[15px] font-semibold text-ink-soft transition-colors hover:bg-accent-soft hover:text-accent-strong";
 
@@ -18,10 +21,17 @@ export function EsHeader() {
 
         <nav aria-label="Principal" className="hidden items-center gap-1 lg:flex">
           {ES_NAV_DESKTOP.map((item) => (
-            <a key={item.href} href={item.href} className={linkClass}>
+            <a key={item.href} href={item.href} className={`${linkClass} ${item.href === "/es/#preguntas" ? "hidden xl:block" : ""}`}>
               {item.label}
             </a>
           ))}
+          <a
+            href={ES_BLOG_LINK.href}
+            aria-current={blogActive ? "page" : undefined}
+            className={`${linkClass} ${blogActive ? "bg-accent-soft text-accent-strong" : ""}`}
+          >
+            {ES_BLOG_LINK.label}
+          </a>
           <a
             href="/es/#contador"
             className="ml-3 inline-flex h-11 items-center whitespace-nowrap rounded-xl bg-success px-5 font-display text-sm font-bold uppercase tracking-wide text-white shadow-[0_6px_16px_-8px_rgb(21_128_61/0.7)] transition hover:-translate-y-px hover:bg-success-strong"
@@ -56,6 +66,14 @@ export function EsHeader() {
               {item.label}
             </a>
           ))}
+          <a
+            href={ES_BLOG_LINK.href}
+            onClick={close}
+            aria-current={blogActive ? "page" : undefined}
+            className={`flex min-h-12 items-center rounded-xl px-3 text-base font-semibold hover:bg-field ${blogActive ? "bg-accent-soft text-accent-strong" : "text-ink-soft"}`}
+          >
+            {ES_BLOG_LINK.label}
+          </a>
           <a
             href="/es/#contador"
             onClick={close}
