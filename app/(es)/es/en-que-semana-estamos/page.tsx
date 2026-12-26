@@ -188,6 +188,10 @@ export default function WeekNumberPage() {
             <li><strong>2032, 2037 y 2043</strong>: los próximos años con 53 semanas.</li>
           </ul>
           <p>2027 tiene 52 semanas: la última va del lunes 27 de diciembre de 2027 al domingo 2 de enero de 2028.</p>
+          <p>
+            Para ver las semanas de cada año hasta 2036, las semanas de cada mes y los días laborables, lee{" "}
+            <Link href="/es/blog/cuantas-semanas-tiene-un-ano/">¿Cuántas semanas tiene un año?</Link>
+          </p>
         </Prose>
       </Section>
 
