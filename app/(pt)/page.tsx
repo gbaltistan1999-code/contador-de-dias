@@ -261,10 +261,21 @@ export default function HomePage() {
         <div className="mt-6 max-w-3xl">
           <HolidayList buildDay={buildDay} />
           <p className="mt-3 text-sm text-muted">
-            Fonte: {siteConfig.holidaysSource}. Conferido em {siteConfig.holidaysVerifiedOn}. A lista mostra só os feriados nacionais;
+            A lista mostra só os feriados nacionais;
             para incluir os estaduais na conta, escolha o estado nas opções de contagem. Veja o{" "}
             <Link href={PAGES.feriados.path} className="font-semibold text-accent-strong underline underline-offset-2">
               calendário completo de feriados nacionais
+            </Link>
+            .
+          </p>
+          <p className="mt-4 text-[15px] text-ink-soft">
+            Planejando 2027? Veja os feriadões e os dias úteis de cada mês em{" "}
+            <Link href="/blog/feriados-2027/" className="font-semibold text-accent-strong underline underline-offset-2">
+              Feriados 2027: calendário completo e feriados prolongados
+            </Link>{" "}
+            e as datas de pagamento do salário em{" "}
+            <Link href="/blog/quinto-dia-util-2027/" className="font-semibold text-accent-strong underline underline-offset-2">
+              Quinto dia útil 2027: datas de pagamento de cada mês
             </Link>
             .
           </p>

@@ -55,6 +55,8 @@ export const siteConfig = {
 
   /** Conferência do calendário de feriados (revisar todo mês de dezembro). */
   holidaysVerifiedOn: "28/11/2026",
+  /** Ano conferido com a portaria acima. Os outros anos são calculados pelas regras da lei. */
+  holidaysVerifiedYear: 2026,
   holidaysSource: "Portaria MGI nº 11.460, de 29 de dezembro de 2025 (calendário de feriados nacionais e pontos facultativos de 2026)",
 
   /** Espaços de anúncio: desligados no lançamento. */
