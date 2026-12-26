@@ -36,9 +36,9 @@ import { useSearch, useToday } from "./useToday";
 
 const DEPENDENTS = ["0", "1", "2", "3", "4", "5"] as const;
 
-type Check<T> = { ok: true; value: T } | { ok: false; error: string | null };
+export type Check<T> = { ok: true; value: T } | { ok: false; error: string | null };
 
-function checkMoney(text: string, required: boolean, showEmpty: boolean): Check<number> {
+export function checkMoney(text: string, required: boolean, showEmpty: boolean): Check<number> {
   if (!text.trim()) {
     if (!required) return { ok: true, value: 0 };
     return { ok: false, error: showEmpty ? "Informe o salário bruto mensal." : null };
@@ -50,7 +50,7 @@ function checkMoney(text: string, required: boolean, showEmpty: boolean): Check<
   return { ok: true, value: cents };
 }
 
-function MoneyField({
+export function MoneyField({
   label,
   value,
   onChange,

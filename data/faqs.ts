@@ -716,3 +716,51 @@ export const MINUTOS_FAQS: FaqItem[] = [
       "Com os minutos na célula A1, use =A1/1440 e formate a célula como [h]:mm: 135 vira 2:15. Para horas decimais, use =A1/60. Para fazer o contrário, com um horário ou uma duração em A1, =A1*1440 dá o total em minutos (formate como número).",
   },
 ];
+
+export const DIAS_TRABALHADOS_FAQS: FaqItem[] = [
+  {
+    question: "Como calcular o salário por dias trabalhados?",
+    answer:
+      "Divida o salário mensal por 30 para achar o valor do dia e multiplique pelos dias trabalhados. Com salário de R$ 3.000,00, o dia vale R$ 100,00; 12 dias trabalhados dão R$ 1.200,00 brutos. A calculadora faz essa conta e já mostra o INSS, o imposto de renda e o valor líquido estimado.",
+  },
+  {
+    question: "Por que o salário é dividido por 30, e não pelos dias do mês?",
+    answer:
+      "Porque o salário do mensalista é calculado sobre um mês de 30 dias (art. 64 da CLT). Por isso, quem trabalha o mês inteiro recebe o salário cheio tanto em fevereiro quanto em meses de 31 dias. Algumas empresas usam os dias reais do mês nos meses incompletos; a calculadora mostra as duas formas.",
+  },
+  {
+    question: "Entrei no dia 10. Quantos dias vou receber no primeiro mês?",
+    answer:
+      "No mês de 30 dias usado pela folha, são 21 dias (30 − 9). Em dias corridos, num mês de 31 dias, seriam 22. A diferença vem do método de cada empresa: confira no holerite qual foi usado.",
+  },
+  {
+    question: "O que é saldo de salário?",
+    answer:
+      "É o valor dos dias trabalhados no mês em que o contrato termina. Ele é pago na rescisão, em qualquer tipo de desligamento, inclusive na justa causa, e as verbas rescisórias devem ser pagas em até 10 dias depois do fim do contrato (art. 477, § 6º, da CLT).",
+  },
+  {
+    question: "Quanto é descontado por uma falta injustificada?",
+    answer:
+      "O valor do dia e, além dele, o descanso semanal remunerado (DSR) da semana em que houve a falta (Lei 605/1949, art. 6º). Com salário de R$ 3.000,00, uma falta pode custar R$ 100,00 do dia mais R$ 100,00 do DSR.",
+  },
+  {
+    question: "Quais faltas não podem ser descontadas?",
+    answer:
+      "As faltas justificadas por lei, como as do art. 473 da CLT: até 2 dias pelo falecimento de cônjuge, pais, filhos, irmãos ou dependente; até 3 dias pelo casamento; 1 dia a cada 12 meses para doar sangue; e o tempo necessário para comparecer à Justiça. A falta por doença comprovada com atestado médico também não é descontada.",
+  },
+  {
+    question: "Como calcular o valor da hora de trabalho?",
+    answer:
+      "Divida o salário mensal pelo divisor da sua jornada: 220 para 44 horas semanais, 200 para 40 horas, 180 para 36 horas e 150 para 30 horas. Com salário de R$ 3.000,00 e jornada de 44 horas, a hora vale cerca de R$ 13,64.",
+  },
+  {
+    question: "Sábados e domingos entram nos dias trabalhados?",
+    answer:
+      "No salário do mensalista, sim: a conta usa dias corridos, porque o descanso semanal já está pago dentro do salário mensal. Se você precisa saber só quantos dias úteis há num período, use o contador de dias úteis.",
+  },
+  {
+    question: "Quantos dias preciso trabalhar no mês para ele contar no 13º salário?",
+    answer:
+      "Pelo menos 15 dias no mês (Lei 4.090/1962). Com 15 dias ou mais, o mês conta como 1/12 do 13º; com menos, não conta.",
+  },
+];

@@ -155,6 +155,17 @@ export const PAGES = {
     hasTool: true,
     priority: 0.8,
   },
+  diasTrabalhados: {
+    path: "/calculadora-de-dias-trabalhados/",
+    label: "Calculadora de dias trabalhados",
+    title: "Calculadora de Dias Trabalhados – Salário Proporcional",
+    description:
+      "Calculadora de dias trabalhados grátis: veja o salário proporcional aos dias, o saldo de salário na rescisão, o valor do dia e da hora e o desconto de faltas.",
+    summary: "Salário proporcional aos dias trabalhados, saldo de salário, valor do dia e da hora e desconto de faltas.",
+    group: "ferramenta",
+    hasTool: true,
+    priority: 0.8,
+  },
   minutos: {
     path: "/calculadora-de-minutos/",
     label: "Calculadora de minutos",
@@ -310,7 +321,7 @@ export const MAIN_NAV: PageKey[] = ["home", "sobre"];
 /** Menu "Ferramentas" do cabeçalho, em grupos. Toda página de ferramenta nova deve entrar aqui. */
 export const TOOL_MENU: { title: string; items: PageKey[] }[] = [
   { title: "Contar dias", items: ["home", "uteis", "corridosUteis", "somar", "daqui30", "semanas"] },
-  { title: "Prazos e trabalho", items: ["prazos", "horas", "minutos", "tempoServico", "ferias", "feriados"] },
+  { title: "Prazos e trabalho", items: ["prazos", "horas", "minutos", "tempoServico", "ferias", "diasTrabalhados", "feriados"] },
   { title: "Datas e contagem regressiva", items: ["faltam", "anoNovo", "diaSemana", "diaAno"] },
   { title: "Pessoal", items: ["idade", "gravidez"] },
 ];
