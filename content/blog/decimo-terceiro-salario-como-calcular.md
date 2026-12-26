@@ -49,7 +49,7 @@ Na prática, isso decide o valor de quem entra ou sai da empresa no meio do mês
 - **Admissão em 20/03/2026:** são só 12 dias em março, que não conta. O 13º fica com **9 meses**: **R$ 2.250**.
 - **O limite em março:** quem foi admitido até **17 de março** soma 15 dias no mês (de 17 a 31) e ganha esse 1/12. Em meses de 30 dias, o limite é o dia 16.
 
-Para contar os dias trabalhados em um mês sem errar, use o [contador de dias](/?modo=entre&inicio=2026-03-10&fim=2026-03-31&inclusivo=1#contador) com a opção de contar também o dia inicial, já que o dia da admissão é um dia trabalhado.
+Para contar os dias trabalhados em um mês sem errar, use a [calculadora de dias trabalhados](/calculadora-de-dias-trabalhados/?inicio=2026-03-10&fim=2026-03-31&salario=3000), que já conta o dia da admissão como dia trabalhado e mostra também o salário proporcional do mês.
 
 ### Faltas reduzem o 13º?
 

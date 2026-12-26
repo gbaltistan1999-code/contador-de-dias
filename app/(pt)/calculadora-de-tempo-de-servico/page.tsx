@@ -74,7 +74,7 @@ export default function CalculadoraTempoDeServicoPage() {
       <Hero
         overlap
         breadcrumbs={[{ name: "Calculadora de tempo de serviço", path: page.path }]}
-        eyebrow="Anos, meses e dias trabalhados"
+        eyebrow="Anos, meses e dias de serviço"
         title="Calculadora de Tempo de Serviço"
         intro="Some todos os seus períodos de trabalho e veja o tempo de serviço total em anos, meses e dias. A calculadora desconta os dias em que dois empregos se sobrepõem, mostra quanto falta para uma meta de anos e serve para conferir o tempo antes de falar com o INSS, o RH ou o órgão público."
       />
