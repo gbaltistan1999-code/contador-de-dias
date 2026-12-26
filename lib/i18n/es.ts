@@ -39,6 +39,19 @@ export function formatLongEs(day: DayNumber): string {
   return `${weekdayEs(day)}, ${formatDayMonthYearEs(day)}`;
 }
 
+/** "del lunes 21 al domingo 27 de diciembre de 2026" (mesmo mês), com mês e ano só quando mudam. */
+export function formatRangeEs(start: DayNumber, end: DayNumber): string {
+  const a = toCivil(start);
+  const b = toCivil(end);
+  const from =
+    a.year !== b.year
+      ? formatDayMonthYearEs(start)
+      : a.month !== b.month
+        ? `${a.day} de ${MONTHS_ES[a.month - 1]}`
+        : String(a.day);
+  return `del ${weekdayEs(start)} ${from} al ${weekdayEs(end)} ${formatDayMonthYearEs(end)}`;
+}
+
 export function pluralEs(value: number, singular: string, pluralForm: string): string {
   return `${formatInt(value)} ${Math.abs(value) === 1 ? singular : pluralForm}`;
 }

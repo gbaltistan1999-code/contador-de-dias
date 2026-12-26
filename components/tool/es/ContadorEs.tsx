@@ -594,7 +594,14 @@ function TodayFactsEs({ today }: { today: DayNumber }) {
     { label: "Hoy", value: formatBR(today) },
     { label: "Día de la semana", value: weekdayEs(today) },
     { label: "Día del año", value: `${formatInt(doy)} de ${total}` },
-    { label: "Semana ISO", value: `${isoWeek(today).week}` },
+    {
+      label: "Semana ISO",
+      value: (
+        <a href="/es/en-que-semana-estamos/" className="text-accent-strong underline-offset-2 hover:underline">
+          {`Semana ${isoWeek(today).week}`}
+        </a>
+      ),
+    },
     { label: `Hasta el fin de ${year}`, value: formatDaysEs(total - doy) },
   ];
   return (

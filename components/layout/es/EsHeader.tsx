@@ -4,13 +4,14 @@ import { useState } from "react";
 import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import { LangSwitch } from "../LangSwitch";
-import { ES_BLOG_LINK, ES_NAV, ES_NAV_DESKTOP, EsLogo } from "./nav";
+import { ES_BLOG_LINK, ES_NAV, ES_NAV_DESKTOP, ES_WEEK_LINK, EsLogo } from "./nav";
 
 export function EsHeader() {
   const [open, setOpen] = useState(false);
   const close = () => setOpen(false);
   const pathname = usePathname() || "";
   const blogActive = pathname.startsWith("/es/blog");
+  const weekActive = pathname.startsWith(ES_WEEK_LINK.href.slice(0, -1));
   const linkClass =
     "whitespace-nowrap rounded-lg px-3 py-2 text-[15px] font-semibold text-ink-soft transition-colors hover:bg-accent-soft hover:text-accent-strong";
 
@@ -21,10 +22,17 @@ export function EsHeader() {
 
         <nav aria-label="Principal" className="hidden items-center gap-1 lg:flex">
           {ES_NAV_DESKTOP.map((item) => (
-            <a key={item.href} href={item.href} className={`${linkClass} ${item.href === "/es/#preguntas" ? "hidden xl:block" : ""}`}>
+            <a key={item.href} href={item.href} className={`${linkClass} ${item.href === "/es/#preguntas" || item.href === "/es/#sumar-restar" ? "hidden xl:block" : ""}`}>
               {item.label}
             </a>
           ))}
+          <a
+            href={ES_WEEK_LINK.href}
+            aria-current={weekActive ? "page" : undefined}
+            className={`${linkClass} ${weekActive ? "bg-accent-soft text-accent-strong" : ""}`}
+          >
+            {ES_WEEK_LINK.label}
+          </a>
           <a
             href={ES_BLOG_LINK.href}
             aria-current={blogActive ? "page" : undefined}
@@ -66,6 +74,14 @@ export function EsHeader() {
               {item.label}
             </a>
           ))}
+          <a
+            href={ES_WEEK_LINK.href}
+            onClick={close}
+            aria-current={weekActive ? "page" : undefined}
+            className={`flex min-h-12 items-center rounded-xl px-3 text-base font-semibold hover:bg-field ${weekActive ? "bg-accent-soft text-accent-strong" : "text-ink-soft"}`}
+          >
+            {ES_WEEK_LINK.label}
+          </a>
           <a
             href={ES_BLOG_LINK.href}
             onClick={close}

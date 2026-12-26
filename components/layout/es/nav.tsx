@@ -10,6 +10,9 @@ export const ES_NAV = [
   { href: "/es/#preguntas", label: "Preguntas" },
 ];
 
+/** Página do número de semana: só no cabeçalho. */
+export const ES_WEEK_LINK = { href: "/es/en-que-semana-estamos/", label: "Número de semana" };
+
 /** Link do blog: só no cabeçalho (o rodapé não o mostra). */
 export const ES_BLOG_LINK = { href: "/es/blog/", label: "Blog" };
 
