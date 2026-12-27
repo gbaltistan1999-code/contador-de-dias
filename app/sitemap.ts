@@ -28,7 +28,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Páginas em espanhol: atualize a data quando o conteúdo mudar (mesma regra de "updated" em data/pages.ts).
   const esPosts = getAllEsPosts();
   const spanish: MetadataRoute.Sitemap = [
-    { url: absoluteUrl("/es/"), lastModified: "2026-12-24", changeFrequency: "monthly", priority: 0.9 },
+    { url: absoluteUrl("/es/"), lastModified: "2026-12-28", changeFrequency: "monthly", priority: 0.9 },
     { url: absoluteUrl("/es/en-que-semana-estamos/"), lastModified: "2026-12-26", changeFrequency: "monthly", priority: 0.8 },
     ...(esPosts.length ? [{ url: absoluteUrl("/es/blog/"), lastModified: latest("2026-12-25", esPosts), changeFrequency: "weekly" as const, priority: 0.6 }] : []),
     ...esPosts.map((post) => ({

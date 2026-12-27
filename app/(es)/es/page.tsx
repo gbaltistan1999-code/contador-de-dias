@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Plus } from "lucide-react";
 import { getBuildDay } from "@/lib/build-date";
 import { ogImage } from "@/lib/og";
@@ -134,6 +135,10 @@ export default function SpanishHomePage() {
           </p>
           <p>
             Por ejemplo, del 1 al 12 de junio de 2026, contando ambos días, hay 12 días corridos y 10 días hábiles de lunes a viernes.
+          </p>
+          <p>
+            Si planificas por semanas, ten en cuenta que un año de 365 días equivale a 52 semanas y 1 día. Mira{" "}
+            <Link href="/es/blog/cuantas-semanas-tiene-un-ano/">cuántas semanas tiene un año</Link> y qué años llegan a 53.
           </p>
           <p>Esta herramienta no descuenta feriados. Si tu plazo incluye alguno, réstalo del resultado.</p>
         </Prose>
