@@ -66,7 +66,7 @@ export default function Daqui30DiasPage() {
           { name: "Daqui a 30 dias", path: page.path },
         ]}
         eyebrow="Calculadora de datas"
-        title="Daqui a 30 Dias: Que Data Será?"
+        title="Daqui a 30 Dias É Que Dia?"
         intro="Veja na hora a data exata daqui a 30 dias, contando a partir de hoje, com o dia da semana, a data em 30 dias úteis e os feriados que aparecem no caminho. Quer outro número? Escolha 7, 15, 45, 60, 90 dias ou qualquer outro."
       />
       <ToolOverlap>

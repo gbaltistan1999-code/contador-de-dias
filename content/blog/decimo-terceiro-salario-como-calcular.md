@@ -3,6 +3,7 @@ title: "13º Salário: Como Calcular, Proporcional e Datas"
 description: "Veja como calcular o 13º salário integral e proporcional, a regra dos 15 dias, as datas das parcelas em 2026 e 2027, as médias e o 13º do INSS."
 date: 2026-12-11
 tool: home
+sources: decimoTerceiro, decimoTerceiroPagamento
 coverLabel: 13º salário
 coverMonth: 2026-12
 coverCaption: Dezembro de 2026, com o Natal (25) em destaque. A 2ª parcela do 13º vence em 20/12, que cai num domingo; por isso deve ser paga até sexta-feira, 18/12.
@@ -114,7 +115,7 @@ Na demissão sem justa causa com **aviso prévio indenizado**, os dias do aviso 
 
 - **Licença-maternidade:** conta normalmente para o 13º. Os meses de licença não reduzem o valor. Veja as regras da licença em [licença-maternidade e paternidade](/blog/licenca-maternidade-e-paternidade/).
 - **Afastamento por doença:** a empresa paga o 13º dos meses trabalhados, incluindo os primeiros 15 dias de afastamento. Pelo período em que você recebeu o benefício do INSS, quem paga a parte proporcional é o próprio INSS, como **abono anual**.
-- **Férias:** contam normalmente, como meses trabalhados.
+- **Férias:** contam normalmente, como meses trabalhados. Para saber quanto você recebe nas férias, com o terço e os descontos, use a [calculadora de férias](/calculadora-de-ferias/).
 
 ## Quem tem direito ao 13º
 

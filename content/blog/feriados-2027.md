@@ -4,6 +4,7 @@ description: Veja todos os feriados nacionais de 2027 com dia da semana, os feri
 date: 2026-11-29
 updated: 2026-12-11
 tool: feriados
+sources: feriados, conscienciaNegra
 coverLabel: Feriados 2027
 coverMonth: 2027-11
 coverCaption: Novembro de 2027 concentra três feriados nacionais: Finados (terça, 2/11), Proclamação da República (segunda, 15/11) e Consciência Negra (sábado, 20/11).

@@ -51,10 +51,10 @@ export const siteConfig = {
   contactEmail: "contadordedias173@gmail.com",
 
   /** Data da última revisão das páginas legais (dd/mm/aaaa). */
-  legalLastUpdated: "28/11/2026",
+  legalLastUpdated: "28/12/2026",
 
   /** Conferência do calendário de feriados (revisar todo mês de dezembro). */
-  holidaysVerifiedOn: "28/11/2026",
+  holidaysVerifiedOn: "28/12/2026",
   /** Ano conferido com a portaria acima. Os outros anos são calculados pelas regras da lei. */
   holidaysVerifiedYear: 2026,
   holidaysSource: "Portaria MGI nº 11.460, de 29 de dezembro de 2025 (calendário de feriados nacionais e pontos facultativos de 2026)",

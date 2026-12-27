@@ -1,9 +1,10 @@
 ---
-title: "Férias CLT: Conta Sábado e Domingo? Como Contar os Dias"
-description: "Sim: férias são 30 dias corridos e contam sábados, domingos e feriados. Veja como achar o último dia e a volta, os prazos de pagamento e os dias proibidos."
+title: "Férias CLT Contam Sábado e Domingo? Dias e Data de Volta"
+description: "Férias contam sábados, domingos e feriados. Veja a tabela de 2027 com a data de volta para 10, 15, 20 e 30 dias, o prazo de pagamento e os dias proibidos."
 date: 2026-12-02
-updated: 2026-12-22
-tool: somar
+updated: 2026-12-28
+tool: ferias
+sources: clt, constituicao
 coverLabel: Férias CLT
 coverMonth: 2027-01
 coverAlt: Capa “Férias CLT”: calendário de janeiro de 2027, com o feriado do dia 1º em destaque.
@@ -21,7 +22,30 @@ Os dias de férias são **corridos**: entram na conta sábados, domingos e feria
 - **Último dia de férias:** terça-feira, 2 de fevereiro de 2027;
 - **Retorno ao trabalho:** quarta-feira, 3 de fevereiro de 2027.
 
-Um jeito fácil de achar o dia de retorno é **somar a quantidade de dias de férias à data de início**. Faça a conta na calculadora de somar dias: [04/01/2027 + 30 dias = 03/02/2027](/somar-dias-a-uma-data/?modo=somar&data=2027-01-04&dias=30#contador). O resultado é o dia em que você volta ao trabalho.
+Um jeito fácil de achar o dia de retorno é **somar a quantidade de dias de férias à data de início**. Faça a conta na calculadora de somar dias: [04/01/2027 + 30 dias = 03/02/2027](/somar-dias-a-uma-data/?modo=somar&data=2027-01-04&dias=30#contador). O resultado é o dia em que você volta ao trabalho. Para ver a data de volta junto com o valor líquido e o prazo de pagamento, use a [calculadora de férias](/calculadora-de-ferias/).
+
+## Tabela 2027: que dia volto das férias?
+
+Encontre o primeiro dia de férias e a quantidade de dias. A tabela mostra o **dia seguinte ao fim das férias**:
+
+| Início | 10 dias | 15 dias | 20 dias | 30 dias |
+| --- | --- | --- | --- | --- |
+| 04/01 (seg) | 14/01 (qui) | 19/01 (ter) | 24/01 (dom) | 03/02 (qua) |
+| 01/02 (seg) | 11/02 (qui) | 16/02 (ter) | 21/02 (dom) | 03/03 (qua) |
+| 01/03 (seg) | 11/03 (qui) | 16/03 (ter) | 21/03 (dom) | 31/03 (qua) |
+| 05/04 (seg) | 15/04 (qui) | 20/04 (ter) | 25/04 (dom) | 05/05 (qua) |
+| 03/05 (seg) | 13/05 (qui) | 18/05 (ter) | 23/05 (dom) | 02/06 (qua) |
+| 07/06 (seg) | 17/06 (qui) | 22/06 (ter) | 27/06 (dom) | 07/07 (qua) |
+| 05/07 (seg) | 15/07 (qui) | 20/07 (ter) | 25/07 (dom) | 04/08 (qua) |
+| 02/08 (seg) | 12/08 (qui) | 17/08 (ter) | 22/08 (dom) | 01/09 (qua) |
+| 08/09 (qua) | 18/09 (sáb) | 23/09 (qui) | 28/09 (ter) | 08/10 (sex) |
+| 04/10 (seg) | 14/10 (qui) | 19/10 (ter) | 24/10 (dom) | 03/11 (qua) |
+| 03/11 (qua) | 13/11 (sáb) | 18/11 (qui) | 23/11 (ter) | 03/12 (sex) |
+| 06/12 (seg) | 16/12 (qui) | 21/12 (ter) | 26/12 (dom) | 05/01/2028 (qua) |
+
+Se a data cair no seu dia de folga, como um sábado ou domingo, você volta no próximo dia da sua escala. Quem trabalha de segunda a sexta e tira 20 dias a partir de 4 de janeiro, por exemplo, volta na segunda-feira, 25 de janeiro.
+
+Em setembro e novembro, a tabela começa na quarta-feira porque as férias não podem começar na véspera dos feriados de 7 de setembro e 2 de novembro.
 
 ## Período aquisitivo e período concessivo
 

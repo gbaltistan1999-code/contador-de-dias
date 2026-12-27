@@ -3,6 +3,7 @@ title: "Troca de Presentes: A Loja É Obrigada a Trocar? Prazos"
 description: "Troca de presentes de Natal: quando a loja é obrigada a trocar, prazos de 7, 30 e 90 dias do CDC, troca sem nota e exemplos de datas para 2026 e 2027."
 date: 2026-12-15
 tool: prazos
+sources: cdc, codigoCivil
 coverLabel: Troca de presentes
 coverMonth: 2026-12
 coverCaption: Presente comprado na quinta-feira, 24/12/2026, véspera de Natal (25). Com política de troca de 30 dias, o prazo vai até sábado, 23/01/2027.

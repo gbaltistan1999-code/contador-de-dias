@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { dayOfYear, daysInYear, formatDayMonthYear, isLeapYear, isoWeek, julianCode, parseISO, toCivil, toISO, weekdayName, type DayNumber } from "@/lib/dates";
+import { dayOfYear, daysInYear, formatDayMonthYear, isLeapYear, isoWeek, julianCode, MONTHS, parseISO, toCivil, toISO, weekdayName, type DayNumber } from "@/lib/dates";
 import { formatDays, formatDecimal, formatInt } from "@/lib/format";
 import { DateField, Highlight, Rows } from "./ui";
 import { useToday } from "./useToday";
@@ -14,7 +14,7 @@ export function DayOfYearTool({ buildDay }: { buildDay: DayNumber }) {
   const isToday = day === today;
   const error = value && parsed === null ? "Data inválida. Use uma data entre os anos 1000 e 9999." : null;
 
-  const { year } = toCivil(day);
+  const { year, month } = toCivil(day);
   const doy = dayOfYear(day);
   const total = daysInYear(year);
   const passed = doy - 1;
@@ -57,6 +57,7 @@ export function DayOfYearTool({ buildDay }: { buildDay: DayNumber }) {
           rows={[
             { label: `Dias de ${year} que já passaram (sem contar ${isToday ? "hoje" : "a data"})`, value: formatDays(passed) },
             { label: `Dias que faltam para acabar ${year} (sem contar ${isToday ? "hoje" : "a data"})`, value: formatDays(remaining) },
+            { label: "Mês e ano", value: `${MONTHS[month - 1]} (mês ${month}) de ${year}` },
             { label: "Semana do ano (ISO 8601)", value: week.year === year ? `semana ${week.week}` : `semana ${week.week} de ${week.year}` },
             { label: "Data juliana (AADDD)", value: julianCode(day) },
             { label: `${year} é bissexto?`, value: isLeapYear(year) ? "sim, 366 dias" : "não, 365 dias" },

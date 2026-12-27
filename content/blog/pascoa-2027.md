@@ -56,7 +56,7 @@ A Páscoa muda de data todo ano porque segue uma regra ligada à Lua, definida p
 Dois detalhes deixam a conta diferente da astronomia pura:
 
 - O dia **21 de março é fixo** na regra, mesmo que o equinócio real caia em 20 de março;
-- A “lua cheia” usada é a **lua cheia eclesiástica**, calculada por tabelas, que pode diferir em um ou dois dias da lua cheia que vemos no céu.
+- A “lua cheia” usada é a **lua cheia eclesiástica**, calculada por tabelas, que pode diferir em um ou dois dias da lua cheia que vemos no céu. As datas astronômicas estão no [calendário lunar de 2027](/blog/fases-da-lua-2027/).
 
 Por causa dessa regra, a Páscoa sempre cai entre **22 de março e 25 de abril**. Os extremos são raros: a última vez que ela caiu em 22 de março foi em 1818, e a próxima só será em 2285. Já em 25 de abril, a última foi em 1943 e a próxima será em **2038**.
 

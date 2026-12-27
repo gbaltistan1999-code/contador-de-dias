@@ -2,7 +2,7 @@ import Link from "next/link";
 import { PAGES } from "@/data/pages";
 import { pageMetadata } from "@/lib/seo";
 import { siteConfig } from "@/lib/site-config";
-import { LegalPage, ReviewNote } from "@/components/content/LegalPage";
+import { LegalPage } from "@/components/content/LegalPage";
 
 export const metadata = pageMetadata("privacidade");
 
@@ -14,11 +14,11 @@ export default function PrivacidadePage() {
       title="Política de Privacidade"
       intro="Como o Contador de Dias trata dados pessoais, de acordo com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018)."
     >
-      <ReviewNote>
-        Esta política descreve o funcionamento técnico do site no lançamento. Antes de publicar, peça a revisão de um profissional
-        jurídico, informe o nome e a identificação do controlador e indique o provedor de hospedagem utilizado (por exemplo, Vercel,
-        Cloudflare ou Netlify), com o link para a política de privacidade dele.
-      </ReviewNote>
+      <h2 className="!mt-0">Quem é responsável pelo site</h2>
+      <p>
+        O {siteConfig.name} é mantido por <Link href={siteConfig.author.path}>{siteConfig.author.name}</Link>, controlador dos dados
+        pessoais tratados pelo site. Para falar sobre privacidade, use a página de <Link href={PAGES.contato.path}>contato</Link>.
+      </p>
 
       <h2>1. Resumo</h2>
       <ul>
@@ -50,10 +50,15 @@ export default function PrivacidadePage() {
 
       <h2>5. Registros técnicos da hospedagem</h2>
       <p>
-        Como qualquer site, o provedor de hospedagem pode registrar automaticamente dados técnicos de acesso, como endereço IP, data
+        O site é hospedado na <strong>Vercel</strong>. Como em qualquer site, o provedor de hospedagem pode registrar automaticamente dados técnicos de acesso, como endereço IP, data
         e hora, página acessada e tipo de navegador, para fins de segurança, prevenção de abusos e funcionamento do serviço. Esses
-        registros são tratados pelo provedor de hospedagem conforme a política dele e não são usados por nós para identificar
+        registros são tratados pela Vercel conforme o{" "}
+        <a href="https://vercel.com/legal/privacy-notice">aviso de privacidade dela</a> (em inglês) e não são usados por nós para identificar
         visitantes.
+      </p>
+      <p>
+        O rodapé mostra os selos de dois diretórios de ferramentas, Twelve Tools e Findly.tools. As imagens são carregadas dos sites
+        deles, que por isso podem receber dados técnicos do seu acesso, como o endereço IP e o tipo de navegador.
       </p>
 
       <h2>6. Contato por e-mail</h2>

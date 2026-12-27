@@ -1,8 +1,9 @@
 ---
 title: "Licença-Maternidade e Paternidade 2027: Quantos Dias"
-description: "Veja quantos dias tem a licença-maternidade (120 ou 180) e a nova licença-paternidade (10 dias em 2027), como contar a data de volta e tabelas com datas."
+description: "Licença-maternidade 2027: 120 dias (cerca de 4 meses) ou 180 dias (6 meses). Veja a tabela com a data de volta e os 10 dias da nova licença-paternidade."
 date: 2026-12-09
 tool: somar
+sources: constituicao, clt, empresaCidada, licencaPaternidade, licencaInternacao
 coverLabel: Licença-maternidade
 coverMonth: 2027-07
 coverCaption: Julho de 2027. Uma licença-maternidade de 120 dias que começa no parto, em 10 de março de 2027, termina na quarta-feira, 7 de julho.
@@ -144,7 +145,7 @@ Os 60 dias extras da Empresa Cidadã são pagos pela própria empresa, que receb
 ## Depois da licença
 
 - **Amamentação:** até o bebê completar 6 meses, a mãe tem direito a **dois descansos de meia hora por dia** para amamentar (CLT, art. 396). Quando a saúde do bebê exigir, esse prazo de 6 meses pode ser ampliado.
-- **Férias depois da licença:** é comum emendar as férias com o fim da licença. Para a mãe, isso depende de acordo com a empresa. Veja [como contar os dias de férias](/blog/ferias-clt-como-contar-os-dias/).
+- **Férias depois da licença:** é comum emendar as férias com o fim da licença. Para a mãe, isso depende de acordo com a empresa. Veja [como contar os dias de férias](/blog/ferias-clt-como-contar-os-dias/) e [quanto você recebe de férias](/calculadora-de-ferias/).
 - **Dias até a volta:** para saber quantos dias faltam para o retorno, use a ferramenta [quantos dias faltam](/quantos-dias-faltam/).
 
 ## Perguntas frequentes

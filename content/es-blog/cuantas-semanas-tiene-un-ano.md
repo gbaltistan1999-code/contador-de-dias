@@ -66,7 +66,7 @@ Algunos calendarios, como los de Estados Unidos, empiezan la semana en domingo y
 | 2035 | 365 | lunes | 52 | 261 |
 | 2036 | 366 | martes | 52 | 262 |
 
-Los días de lunes a viernes no descuentan festivos: cada país, región y ciudad tiene los suyos.
+Los días de lunes a viernes no descuentan festivos: cada país, región y ciudad tiene los suyos. En marzo, por ejemplo, cuentan los de la [Semana Santa 2027](/es/blog/semana-santa-2027/).
 
 ## ¿Cuántas semanas tiene un mes?
 

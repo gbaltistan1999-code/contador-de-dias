@@ -132,7 +132,8 @@ export default function CorridosUteisPage() {
             </li>
           </ul>
           <p>
-            Se a sua contagem precisa incluir o dia de partida, como na duração de uma viagem ou de uma licença, use o modo{" "}
+            Se a sua contagem precisa incluir o dia de partida, como na duração de uma viagem ou de uma{" "}
+            <Link href="/blog/licenca-maternidade-e-paternidade/">licença-maternidade</Link>, use o modo{" "}
             <strong>Entre datas</strong> e marque a opção “Contar também o dia inicial”.
           </p>
         </Prose>
@@ -293,7 +294,7 @@ export default function CorridosUteisPage() {
       <Faq items={CORRIDOS_FAQS} title="Perguntas sobre dias corridos" />
 
       <RelatedPages
-        pages={["uteis", "somar", "home", "feriados"]}
+        pages={["uteis", "somar", "home", "feriados", "daqui30", "ferias"]}
         labels={{ uteis: "Calcular dias úteis", somar: "Somar dias a uma data", home: "Contar dias entre datas", feriados: "Lista de feriados nacionais" }}
       />
 

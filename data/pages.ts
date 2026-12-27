@@ -81,7 +81,7 @@ export const PAGES = {
   daqui30: {
     path: "/daqui-a-30-dias/",
     label: "Daqui a 30 dias",
-    title: "Daqui a 30 Dias: Que Data Será? Calculadora a Partir de Hoje",
+    title: "Daqui a 30 Dias É Que Dia? Data a Partir de Hoje",
     description:
       "Veja que data será daqui a 30 dias a partir de hoje, com o dia da semana, a data em 30 dias úteis e uma tabela para 7, 15, 45, 60, 90 e 180 dias.",
     summary: "A data exata daqui a 30 dias (ou qualquer outro número), contando a partir de hoje.",

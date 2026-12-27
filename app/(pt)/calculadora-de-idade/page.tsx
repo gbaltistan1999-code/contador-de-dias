@@ -261,7 +261,8 @@ export default function CalculadoraDeIdadePage() {
             Para saber em que dia da semana você nasceu, use a ferramenta <Link href={PAGES.diaSemana.path}>que dia da semana foi</Link>.
             Para contar os dias entre duas datas quaisquer, o <Link href={PAGES.home.path}>contador de dias</Link>. E para acompanhar
             quanto falta para uma data especial, a <Link href={PAGES.faltam.path}>contagem regressiva</Link>. Para somar os anos
-            trabalhados em vários empregos, use a <Link href={PAGES.tempoServico.path}>calculadora de tempo de serviço</Link>.
+            trabalhados em vários empregos, use a <Link href={PAGES.tempoServico.path}>calculadora de tempo de serviço</Link>. Está esperando
+            um bebê? A <Link href={PAGES.gravidez.path}>calculadora de gravidez</Link> mostra as semanas e a data provável do parto.
           </p>
         </Prose>
       </Section>
@@ -269,7 +270,7 @@ export default function CalculadoraDeIdadePage() {
       <Faq items={IDADE_FAQS} title="Perguntas sobre o cálculo da idade" />
 
       <RelatedPages
-        pages={["diaSemana", "home", "faltam", "semanas"]}
+        pages={["diaSemana", "home", "faltam", "semanas", "gravidez", "diaAno"]}
         labels={{ diaSemana: "Dia da semana em que você nasceu", home: "Contar dias entre datas", faltam: "Quantos dias faltam", semanas: "Semanas entre datas" }}
       />
 

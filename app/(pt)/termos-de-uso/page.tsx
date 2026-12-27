@@ -2,21 +2,18 @@ import Link from "next/link";
 import { PAGES } from "@/data/pages";
 import { pageMetadata } from "@/lib/seo";
 import { siteConfig } from "@/lib/site-config";
-import { LegalPage, ReviewNote } from "@/components/content/LegalPage";
+import { LegalPage } from "@/components/content/LegalPage";
 
 export const metadata = pageMetadata("termos");
 
 export default function TermosPage() {
   return (
     <LegalPage page={PAGES.termos} title="Termos de Uso" intro={`Condições para usar o ${siteConfig.name}. Ao acessar o site, você concorda com estes termos.`}>
-      <ReviewNote>
-        Revise estes termos com um profissional jurídico antes da publicação e inclua a identificação do responsável pelo site.
-      </ReviewNote>
-
-      <h2>1. O serviço</h2>
+      <h2 className="!mt-0">1. O serviço</h2>
       <p>
         O {siteConfig.name} oferece, gratuitamente e sem cadastro, ferramentas online para contar dias entre datas, contar dias
         úteis, somar ou subtrair dias e acompanhar contagens regressivas, além de conteúdos informativos sobre contagem de prazos.
+        O responsável pelo site é <Link href={siteConfig.author.path}>{siteConfig.author.name}</Link>.
       </p>
 
       <h2>2. Uso permitido</h2>

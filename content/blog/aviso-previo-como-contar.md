@@ -4,6 +4,7 @@ description: Veja quantos dias de aviso prévio você tem (30 + 3 por ano, até 
 date: 2026-12-06
 updated: 2026-12-19
 tool: somar
+sources: clt, avisoPrevio, codigoCivil
 coverLabel: Aviso prévio
 coverMonth: 2027-04
 coverCaption: Abril de 2027, com o feriado de Tiradentes (21) em destaque. Um aviso prévio de 39 dias dado em 1º de março de 2027 termina na sexta-feira, 9 de abril.
@@ -94,7 +95,7 @@ Exemplo: Ana, com 3 anos de empresa, é dispensada com aviso indenizado na **seg
 | Se o aviso fosse de 30 dias | 14/04/2027 | 14 | não |
 | Com o aviso proporcional de 39 dias | 23/04/2027 | 23 | **sim** |
 
-Com os 9 dias extras, abril passa a contar, e Ana recebe **mais 1/12 de 13º salário e mais 1/12 de férias com o adicional de um terço**. Vale conferir essa data no termo de rescisão.
+Com os 9 dias extras, abril passa a contar, e Ana recebe **mais 1/12 de 13º salário e mais 1/12 de férias com o adicional de um terço**. Vale conferir essa data no termo de rescisão. Os dias trabalhados no mês da saída são pagos à parte: veja como [calcular o saldo de salário](/calculadora-de-dias-trabalhados/).
 
 ## Prazo para pagar a rescisão
 

@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { marked } from "marked";
 import { PAGES, type PageKey } from "@/data/pages";
+import { SOURCES, type SourceKey } from "@/data/sources";
 import { MONTHS, formatDayMonthYear, parseISO } from "./dates";
 import { joinPt } from "./format";
 import { monthGrid, parseYearMonth } from "./month-grid";
@@ -21,6 +22,8 @@ export interface BlogPost {
   updated?: string;
   /** Ferramenta recomendada no fim do artigo (chave de data/pages.ts). */
   tool?: PageKey;
+  /** Fontes oficiais listadas no fim do artigo (chaves de data/sources.ts). */
+  sources: SourceKey[];
   readingMinutes: number;
   html: string;
   /** Capa: texto curto em destaque na imagem (ex.: "Feriados 2027"). Padrão: o título. */
@@ -84,6 +87,11 @@ function readPost(file: string): (BlogPost & { draft: boolean }) | null {
     throw new Error(`content/blog/${file}: "coverMonth" deve estar no formato aaaa-mm.`);
   }
 
+  const sources = (data.sources ?? "").split(",").map((s) => s.trim()).filter(Boolean);
+  for (const key of sources) {
+    if (!(key in SOURCES)) throw new Error(`content/blog/${file}: fonte "${key}" não existe em data/sources.ts.`);
+  }
+
   const words = body.split(/\s+/).filter(Boolean).length;
   return {
     slug,
@@ -93,6 +101,7 @@ function readPost(file: string): (BlogPost & { draft: boolean }) | null {
     date: data.date,
     updated: data.updated || undefined,
     tool: (data.tool as PageKey) || undefined,
+    sources: sources as SourceKey[],
     readingMinutes: Math.max(1, Math.round(words / 200)),
     // Tabelas ficam dentro de uma caixa com rolagem horizontal própria (no celular a página não "vaza" para o lado).
     html: (marked.parse(body, { gfm: true, async: false }) as string)

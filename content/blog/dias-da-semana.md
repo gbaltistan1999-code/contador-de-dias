@@ -131,9 +131,9 @@ Mas atenção: para algumas regras, como o pagamento do salário até o quinto d
 
 ## Por que a semana tem sete dias?
 
-A semana de sete dias é muito antiga. Ela é associada aos povos da Mesopotâmia e à tradição judaica, e ganhou força porque, a olho nu, os antigos conheciam **sete astros** que se moviam no céu: o Sol, a Lua, Marte, Mercúrio, Júpiter, Vênus e Saturno — justamente os que deram nome aos dias em várias línguas. A semana também se encaixa, de forma aproximada, nas fases da Lua, que mudam a cada cerca de sete dias.
+A semana de sete dias é muito antiga. Ela é associada aos povos da Mesopotâmia e à tradição judaica, e ganhou força porque, a olho nu, os antigos conheciam **sete astros** que se moviam no céu: o Sol, a Lua, Marte, Mercúrio, Júpiter, Vênus e Saturno — justamente os que deram nome aos dias em várias línguas. A semana também se encaixa, de forma aproximada, nas [fases da Lua](/blog/fases-da-lua-2027/), que mudam a cada cerca de sete dias.
 
-Como um ano comum tem 365 dias, ele tem **52 semanas e 1 dia**. É por isso que a mesma data cai em um dia da semana diferente a cada ano.
+Como um ano comum tem 365 dias, ele tem **52 semanas e 1 dia**. É por isso que a mesma data cai em um dia da semana diferente a cada ano. Para saber quantas semanas há em outro período, use a calculadora de [semanas entre datas](/contar-semanas-entre-datas/).
 
 ## Descubra o dia da semana de qualquer data
 

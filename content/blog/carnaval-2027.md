@@ -40,7 +40,7 @@ Como as regras mudam de cidade para cidade, confira o calendário oficial do seu
 
 ## Por que a data do Carnaval muda todo ano?
 
-O Carnaval não tem data fixa porque depende da **Páscoa**. A Páscoa cai no primeiro domingo após a lua cheia que ocorre em 21 de março ou logo depois, segundo o calendário da Igreja. A partir dela, a conta é simples:
+O Carnaval não tem data fixa porque depende da **Páscoa**. A Páscoa cai no primeiro domingo após a [lua cheia](/blog/fases-da-lua-2027/) que ocorre em 21 de março ou logo depois, segundo o calendário da Igreja. A partir dela, a conta é simples:
 
 - **Terça-feira de Carnaval:** 47 dias antes da Páscoa;
 - **Segunda-feira de Carnaval:** 48 dias antes;

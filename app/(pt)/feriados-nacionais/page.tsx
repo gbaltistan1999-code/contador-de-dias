@@ -49,14 +49,14 @@ export default function FeriadosPage() {
             outro.
           </p>
           <p>
-            Os <strong>feriados móveis</strong> dependem da data da Páscoa, que varia entre 22 de março e 25 de abril. A partir dela
+            Os <strong>feriados móveis</strong> dependem da <Link href="/blog/pascoa-2027/">data da Páscoa</Link>, que varia entre 22 de março e 25 de abril. A partir dela
             são calculados:
           </p>
           <ul>
-            <li>Carnaval: segunda-feira (48 dias antes) e terça-feira (47 dias antes) — pontos facultativos;</li>
+            <li><Link href="/blog/carnaval-2027/">Carnaval</Link>: segunda-feira (48 dias antes) e terça-feira (47 dias antes) — pontos facultativos;</li>
             <li>Quarta-feira de Cinzas: 46 dias antes — ponto facultativo até as 14h;</li>
             <li>Paixão de Cristo (Sexta-feira Santa): 2 dias antes — feriado;</li>
-            <li>Corpus Christi: 60 dias depois — ponto facultativo.</li>
+            <li><Link href="/blog/corpus-christi-2027/">Corpus Christi</Link>: 60 dias depois — ponto facultativo.</li>
           </ul>
 
           <h2>Feriado ou ponto facultativo?</h2>
@@ -70,7 +70,7 @@ export default function FeriadosPage() {
           <h2>O que não está nestas tabelas</h2>
           <ul>
             <li>Feriados estaduais (por exemplo, a Data Magna de cada estado) e municipais (aniversário da cidade, padroeiro);</li>
-            <li>Feriados e recessos forenses, como o recesso de 20 de dezembro a 20 de janeiro;</li>
+            <li>Feriados e recessos forenses, como o <Link href="/blog/recesso-forense/">recesso forense e a suspensão de prazos</Link> de 20 de dezembro a 20 de janeiro;</li>
             <li>
               Pontos facultativos extras definidos a cada ano pela portaria federal — em 2026, por exemplo, as emendas de 20/04 e
               05/06, o Dia do Servidor Público (28/10) e as tardes de 24/12 e 31/12.

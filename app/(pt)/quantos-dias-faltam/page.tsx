@@ -1,15 +1,23 @@
 import Link from "next/link";
 import { PAGES } from "@/data/pages";
 import { FALTAM_FAQS } from "@/data/faqs";
-import { EVENTS } from "@/lib/events";
+import { EVENTS, type EventId } from "@/lib/events";
 import { getBuildDay } from "@/lib/build-date";
 import { pageMetadata, webApplicationSchema, webPageSchema } from "@/lib/seo";
 import { DayCounterTool } from "@/components/tool/DayCounterTool";
 import { AdSlot, Faq, JsonLd, NextStep, Prose, RelatedPages, Section } from "@/components/content/blocks";
 import { Hero, ToolOverlap } from "@/components/content/visuals";
 import { UpcomingEvents } from "@/components/content/UpcomingEvents";
+import { MonthCountdown } from "@/components/content/MonthCountdown";
 
 export const metadata = pageMetadata("faltam");
+
+/** Artigo com a data explicada de cada evento (quando existe). */
+const EVENT_ARTICLES: Partial<Record<EventId, { href: string; label: string }>> = {
+  carnaval: { href: "/blog/carnaval-2027/", label: "datas do Carnaval 2027" },
+  pascoa: { href: "/blog/pascoa-2027/", label: "Páscoa e Semana Santa 2027" },
+  "dia-das-maes": { href: "/blog/dia-das-maes-2027/", label: "Dia das Mães 2027" },
+};
 
 export default function QuantosDiasFaltamPage() {
   const buildDay = getBuildDay();
@@ -40,6 +48,16 @@ export default function QuantosDiasFaltamPage() {
         </div>
       </Section>
 
+      <Section
+        id="por-mes"
+        title="Quantos dias faltam para cada mês"
+        intro="Contagem até o primeiro dia de cada um dos próximos 12 meses. Para outro dia do mês, toque no nome do mês e troque a data."
+      >
+        <div className="max-w-3xl">
+          <MonthCountdown buildDay={buildDay} />
+        </div>
+      </Section>
+
       <Section id="como-calculamos">
         <Prose>
           <h2 className="!mt-0">Como calculamos quantos dias faltam</h2>
@@ -53,11 +71,20 @@ export default function QuantosDiasFaltamPage() {
           </p>
           <h3>Como cada data é definida</h3>
           <ul>
-            {EVENTS.map((event) => (
-              <li key={event.id}>
-                <strong>{event.name}:</strong> {event.rule}.
-              </li>
-            ))}
+            {EVENTS.map((event) => {
+              const article = EVENT_ARTICLES[event.id];
+              return (
+                <li key={event.id}>
+                  <strong>{event.name}:</strong> {event.rule}.
+                  {article && (
+                    <>
+                      {" "}
+                      Veja <Link href={article.href}>{article.label}</Link>.
+                    </>
+                  )}
+                </li>
+              );
+            })}
           </ul>
           <p>
             As datas que dependem da Páscoa são calculadas pelo algoritmo de Meeus/Jones/Butcher, o mesmo usado para os feriados
@@ -82,7 +109,7 @@ export default function QuantosDiasFaltamPage() {
       <Faq items={FALTAM_FAQS} title="Perguntas sobre a contagem regressiva" />
 
       <RelatedPages
-        pages={["home", "somar", "feriados", "semanas"]}
+        pages={["home", "somar", "feriados", "semanas", "anoNovo", "daqui30"]}
         labels={{ home: "Contador de dias", somar: "Data daqui a X dias", feriados: "Próximos feriados" }}
       />
 

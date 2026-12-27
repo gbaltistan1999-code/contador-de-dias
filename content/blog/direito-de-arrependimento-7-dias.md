@@ -4,6 +4,7 @@ description: Como contar os 7 dias do direito de arrependimento em compras onlin
 date: 2026-12-04
 updated: 2026-12-15
 tool: somar
+sources: cdc, codigoCivil
 coverLabel: Direito de arrependimento
 coverMonth: 2026-12
 coverCaption: Produto recebido na sexta-feira, 18/12/2026, tem o 7º dia no Natal (25/12). Pela regra do Código Civil, o prazo passa para segunda-feira, 28/12.

@@ -4,6 +4,7 @@ description: Aprenda a calcular a hora extra passo a passo, com divisor 220, adi
 date: 2026-12-09
 updated: 2026-12-11
 tool: horas
+sources: constituicao, clt, descansoSemanal
 coverLabel: Hora extra
 coverMonth: 2027-03
 coverCaption: Março de 2027, com a Sexta-feira Santa (26) em destaque. Hora extra feita em feriado e não compensada é paga em dobro, com adicional de 100%.
@@ -45,7 +46,7 @@ O divisor representa quantas horas a jornada soma em um mês, **incluindo o desc
 | 36 horas | 180 | R$ 18,33 | R$ 27,50 |
 | 30 horas | 150 | R$ 22,00 | R$ 33,00 |
 
-Para a jornada de 40 horas, o divisor 200 está confirmado pela Súmula 431 do TST. Algumas categorias, como bancários e profissionais com lei própria, têm regras específicas. Na dúvida, confira o divisor que aparece no seu holerite.
+Para a jornada de 40 horas, o divisor 200 está confirmado pela Súmula 431 do TST. Algumas categorias, como bancários e profissionais com lei própria, têm regras específicas. Na dúvida, confira o divisor que aparece no seu holerite. Para achar o valor da sua hora e do seu dia a partir do salário, use a [calculadora de dias trabalhados](/calculadora-de-dias-trabalhados/).
 
 ## Adicional de 50% ou de 100%: quando vale cada um
 
@@ -63,7 +64,7 @@ Dois pontos geram confusão:
 
 ## Transforme os minutos em decimal antes de multiplicar
 
-Dinheiro se multiplica por horas **decimais**. Uma hora tem 60 minutos, então 20 minutos são 20 ÷ 60 = 0,33 hora, não 0,20.
+Dinheiro se multiplica por horas **decimais**. Uma hora tem 60 minutos, então 20 minutos são 20 ÷ 60 = 0,33 hora, não 0,20. Para outros valores, use a [conversão de minutos em horas](/calculadora-de-minutos/).
 
 Veja o tamanho do erro com a hora extra de R$ 22,50:
 

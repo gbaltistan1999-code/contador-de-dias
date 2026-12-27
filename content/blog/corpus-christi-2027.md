@@ -75,7 +75,7 @@ Corpus Christi depende da [Páscoa](/blog/pascoa-2027/). A festa é celebrada na
 
 Você pode conferir a conta na calculadora: [28/03/2027 + 60 dias](/somar-dias-a-uma-data/?modo=somar&data=2027-03-28&dias=60#contador) dá 27/05/2027.
 
-Como a Páscoa pode cair entre 22 de março e 25 de abril, Corpus Christi sempre fica entre **21 de maio e 24 de junho**. Em 2027, a Páscoa é cedo (28 de março), e por isso Corpus Christi também chega cedo, ainda em maio. Uma consequência: **junho, julho e agosto de 2027 não têm nenhum feriado nacional**, como mostra o artigo [Feriados 2027](/blog/feriados-2027/).
+Como a Páscoa pode cair entre 22 de março e 25 de abril, Corpus Christi sempre fica entre **21 de maio e 24 de junho**. Em 2027, a Páscoa é cedo (28 de março), e por isso Corpus Christi também chega cedo, ainda em maio. É o mesmo mês do [Dia das Mães](/blog/dia-das-maes-2027/), que será no dia 9. Uma consequência: **junho, julho e agosto de 2027 não têm nenhum feriado nacional**, como mostra o artigo [Feriados 2027](/blog/feriados-2027/).
 
 ## O que é Corpus Christi
 

@@ -295,7 +295,7 @@ export default function CalculadoraDeHorasPage() {
       <Faq items={HORAS_FAQS} title="Perguntas sobre o cálculo de horas" />
 
       <RelatedPages
-        pages={["uteis", "home", "somar", "idade"]}
+        pages={["uteis", "home", "somar", "idade", "minutos", "diasTrabalhados"]}
         labels={{ uteis: "Contar dias úteis", home: "Contar dias entre datas", somar: "Data daqui a X dias", idade: "Calculadora de idade" }}
       />
 

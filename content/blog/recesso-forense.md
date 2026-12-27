@@ -1,9 +1,10 @@
 ---
-title: "Recesso Forense 2026/2027: Datas e Prazos Suspensos"
+title: "Recesso Forense 2026/2027: Quando os Prazos Voltam"
 description: "Prazos processuais ficam suspensos de 20/12/2026 a 20/01/2027 e voltam em 21/01. Veja a diferença entre recesso e suspensão e exemplos de contagem."
 date: 2026-12-11
 updated: 2026-12-13
 tool: prazos
+sources: cpc, clt, cpp
 coverLabel: Recesso forense
 coverMonth: 2027-01
 coverCaption: Janeiro de 2027, com a Confraternização Universal (1º) em destaque. A suspensão dos prazos vai até quarta-feira, 20/01, e a contagem volta a correr na quinta-feira, 21/01.

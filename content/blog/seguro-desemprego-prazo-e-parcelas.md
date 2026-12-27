@@ -2,7 +2,9 @@
 title: "Seguro-Desemprego: Prazo para Pedir, Parcelas e Valores"
 description: "Peça o seguro-desemprego de 7 a 120 dias após a demissão. Veja quantas parcelas você recebe, a tabela de valores de 2026, as datas de pagamento e exemplos."
 date: 2026-12-12
+updated: 2026-12-28
 tool: somar
+sources: seguroDesemprego, seguroDesempregoPedido, clt
 coverLabel: Seguro-desemprego
 coverMonth: 2027-04
 coverCaption: Abril de 2027, com o feriado de Tiradentes (21) em destaque. Quem foi dispensado em 15 de dezembro de 2026 tem até quarta-feira, 14 de abril, o 120º dia, para pedir o seguro-desemprego.
@@ -56,6 +58,20 @@ Além disso, cada pedido exige um tempo mínimo de trabalho logo antes da dispen
 
 Os meses não precisam ser na mesma empresa, e conta como mês trabalhado aquele em que você trabalhou **15 dias ou mais**.
 
+### Exemplos: 11 meses, 1 ano e 8 meses, 2 e 3 anos de carteira assinada
+
+Para quem trabalhou sem interrupção até a dispensa e só nesse emprego nos últimos 36 meses:
+
+| Tempo de carteira | 1º pedido | 2º pedido |
+| --- | --- | --- |
+| 11 meses | não tem direito | 3 parcelas |
+| 1 ano | 4 parcelas | 4 parcelas |
+| 1 ano e 8 meses (20 meses) | 4 parcelas | 4 parcelas |
+| 2 anos | 5 parcelas | 5 parcelas |
+| 3 anos ou mais | 5 parcelas | 5 parcelas |
+
+Teve mais de um emprego no período? Some os contratos na [calculadora de tempo de serviço](/calculadora-de-tempo-de-servico/), que desconta os dias sobrepostos.
+
 ## Quanto vale cada parcela em 2026
 
 O valor é calculado sobre a **média dos 3 últimos salários** antes da dispensa. A tabela de 2026, em vigor desde 11 de janeiro de 2026, é esta:
@@ -89,7 +105,7 @@ A **primeira parcela** é liberada cerca de **30 dias depois do pedido**, e as s
 | 4ª | 05/05/2027 |
 | 5ª | 04/06/2027 |
 
-As datas exatas aparecem no aplicativo **Carteira de Trabalho Digital** e podem variar alguns dias. O dinheiro é pago pela **Caixa**, em conta poupança social digital (app Caixa Tem), conta da própria Caixa ou nas agências e lotéricas. Para saber a data de qualquer parcela, some múltiplos de 30 dias à data do pedido na calculadora de [somar dias a uma data](/somar-dias-a-uma-data/).
+Vai pedir hoje? Veja [que data será daqui a 30 dias](/daqui-a-30-dias/) para estimar a 1ª parcela. As datas exatas aparecem no aplicativo **Carteira de Trabalho Digital** e podem variar alguns dias. O dinheiro é pago pela **Caixa**, em conta poupança social digital (app Caixa Tem), conta da própria Caixa ou nas agências e lotéricas. Para saber a data de qualquer parcela, some múltiplos de 30 dias à data do pedido na calculadora de [somar dias a uma data](/somar-dias-a-uma-data/).
 
 ## Como pedir o seguro-desemprego
 
@@ -115,7 +131,7 @@ Depois de receber o seguro-desemprego, é preciso esperar **16 meses**, contados
 
 ## Seguro-desemprego, 13º e férias
 
-O seguro-desemprego não substitui as verbas da rescisão. Na demissão sem justa causa, você também recebe o saldo de salário, o [13º salário proporcional](/blog/decimo-terceiro-salario-como-calcular/), as férias vencidas e proporcionais com um terço (veja [como contar os dias de férias](/blog/ferias-clt-como-contar-os-dias/)), o aviso prévio e a multa de 40% sobre o FGTS, além do saque do saldo do FGTS. As parcelas do seguro-desemprego **não** têm desconto de INSS nem de Imposto de Renda.
+O seguro-desemprego não substitui as verbas da rescisão. Na demissão sem justa causa, você também recebe o [saldo de salário](/calculadora-de-dias-trabalhados/), o [13º salário proporcional](/blog/decimo-terceiro-salario-como-calcular/), as férias vencidas e proporcionais com um terço (veja [como contar os dias de férias](/blog/ferias-clt-como-contar-os-dias/)), o aviso prévio e a multa de 40% sobre o FGTS, além do saque do saldo do FGTS. As parcelas do seguro-desemprego **não** têm desconto de INSS nem de Imposto de Renda.
 
 ## Perguntas frequentes
 

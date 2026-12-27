@@ -94,6 +94,7 @@ export default function CalculadoraDeMinutosPage() {
           <p>
             Os resultados ficam só no seu navegador. Os botões de WhatsApp, link e PDF guardam a conta. Para calcular as horas
             trabalhadas com intervalo ou somar várias durações, use a <Link href={PAGES.horas.path}>calculadora de horas</Link>.
+            Se for calcular horas extras, veja <Link href="/blog/hora-extra-como-calcular/">como transformar os minutos em valor</Link>.
           </p>
         </Prose>
       </Section>

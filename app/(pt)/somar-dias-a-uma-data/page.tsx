@@ -299,7 +299,9 @@ export default function SomarDiasPage() {
           </ul>
           <p>
             Para contar o intervalo entre duas datas que você já conhece, use o <Link href={PAGES.home.path}>contador de dias</Link>.
-            Para prazos em dias úteis com mais detalhes, use o <Link href={PAGES.uteis.path}>contador de dias úteis</Link>.
+            Para prazos em dias úteis com mais detalhes, use o <Link href={PAGES.uteis.path}>contador de dias úteis</Link>. Vai trocar um
+            produto ou reclamar de defeito? Veja os{" "}
+            <Link href="/blog/troca-de-presentes/">prazos de 7, 30 e 90 dias para troca</Link>.
           </p>
         </Prose>
       </Section>
@@ -307,7 +309,7 @@ export default function SomarDiasPage() {
       <Faq items={SOMAR_FAQS} title="Perguntas sobre somar dias" />
 
       <RelatedPages
-        pages={["home", "uteis", "corridosUteis", "faltam"]}
+        pages={["home", "uteis", "corridosUteis", "faltam", "daqui30", "prazos"]}
         labels={{ home: "Contar dias entre datas", uteis: "Somar dias úteis", faltam: "Quantos dias faltam para uma data" }}
       />
 

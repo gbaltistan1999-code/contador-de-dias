@@ -35,13 +35,3 @@ export function LegalPage({
     </>
   );
 }
-
-/** Caixa amarela de revisão para o responsável pelo site. */
-export function ReviewNote({ children }: { children: ReactNode }) {
-  return (
-    <aside className="rounded-2xl border border-amber bg-amber-soft p-5 text-[15px] leading-relaxed text-ink" aria-label="Nota para o responsável pelo site">
-      <p className="font-display font-bold uppercase tracking-wide text-[#6b4b00]">Nota para o responsável</p>
-      <div className="mt-1">{children}</div>
-    </aside>
-  );
-}

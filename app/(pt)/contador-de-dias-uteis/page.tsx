@@ -45,7 +45,8 @@ export default function DiasUteisPage() {
           <ul>
             <li>
               <strong>Semana de trabalho:</strong> “Segunda a sexta” é o padrão de bancos, repartições e prazos processuais. “Segunda a
-              sábado” serve para regras em que o sábado é útil, como o pagamento de salário até o 5º dia útil. Para prazos de
+              sábado” serve para regras em que o sábado é útil, como o pagamento de salário até o{" "}
+              <Link href="/blog/quinto-dia-util-2027/">quinto dia útil</Link>. Para prazos de
               processos, com a suspensão de fim de ano e a publicação no DJe, use a{" "}
               <Link href={PAGES.prazos.path}>calculadora de prazos processuais</Link>.
             </li>
@@ -94,7 +95,7 @@ export default function DiasUteisPage() {
               por você.
             </li>
             <li>
-              <strong>Ignorar recessos e suspensões.</strong> Tribunais têm recesso de 20/12 a 20/01 e podem suspender prazos por
+              <strong>Ignorar recessos e suspensões.</strong> Os tribunais <Link href="/blog/recesso-forense/">suspendem os prazos de 20/12 a 20/01</Link> e podem suspender prazos por
               outros motivos. Isso não entra no cálculo.
             </li>
             <li>
@@ -113,7 +114,7 @@ export default function DiasUteisPage() {
       <Faq items={UTEIS_FAQS} title="Perguntas sobre dias úteis" />
 
       <RelatedPages
-        pages={["home", "corridosUteis", "feriados", "somar"]}
+        pages={["home", "corridosUteis", "feriados", "somar", "prazos", "diasTrabalhados"]}
         labels={{ home: "Contador de dias entre datas", corridosUteis: "Calculadora de dias corridos", somar: "Somar dias a uma data" }}
       />
 

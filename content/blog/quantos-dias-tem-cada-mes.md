@@ -108,7 +108,7 @@ Em dias, todo ano tem 52 semanas e mais 1 ou 2 dias. Mas na numeração de seman
 
 ## Curiosidades do calendário
 
-- **Meses “gêmeos”:** em um ano comum, alguns meses começam sempre no mesmo dia da semana e têm o mesmo calendário nas primeiras semanas. Em 2027, **janeiro e outubro** começam numa sexta-feira; **fevereiro, março e novembro**, numa segunda; **abril e julho**, numa quinta; e **setembro e dezembro**, numa quarta.
+- **Meses “gêmeos”:** em um ano comum, alguns meses começam sempre no mesmo dia da semana e têm o mesmo calendário nas primeiras semanas. Em 2027, **janeiro e outubro** começam numa sexta-feira; **fevereiro, março e novembro**, numa segunda; **abril e julho**, numa quinta; e **setembro e dezembro**, numa quarta. A ordem e as abreviações estão no artigo [dias da semana](/blog/dias-da-semana/).
 - **Nos anos bissextos, os pares mudam:** em 2028, janeiro, abril e julho começam no mesmo dia (sábado), assim como fevereiro e agosto (terça).
 - **O fevereiro “perfeito”:** quando fevereiro tem 28 dias e começa num domingo, ele ocupa exatamente quatro linhas no calendário, sem sobrar nenhum dia. Isso aconteceu em **2026** e só voltará a acontecer em **2037**.
 - **Sexta-feira 13 em 2027:** haverá apenas uma, em **agosto**. Em 2028, a única será em outubro.
@@ -126,13 +126,13 @@ Pelo Código Civil (art. 132, § 3º), um prazo contado em **meses** termina no 
 | 15/01/2027 | 15/02/2027 | 14/02/2027 |
 | 31/01/2027 | 01/03/2027 (não existe 31/02) | 02/03/2027 |
 
-Por isso, quando um contrato, edital ou lei diz “30 dias”, conte dias; quando diz “um mês”, procure o mesmo dia no mês seguinte. Para contar prazos em dias, use a calculadora de [somar dias a uma data](/somar-dias-a-uma-data/).
+Por isso, quando um contrato, edital ou lei diz “30 dias”, conte dias; quando diz “um mês”, procure o mesmo dia no mês seguinte. Se a contagem começa hoje, veja [a data daqui a 30 dias](/daqui-a-30-dias/); para começar em outro dia, use a calculadora de [somar dias a uma data](/somar-dias-a-uma-data/).
 
 ### O “mês comercial” de 30 dias
 
 Em várias contas, por convenção, todo mês vale **30 dias**:
 
-- **Salário:** quem recebe por mês ganha o mesmo valor em fevereiro e em março. Para calcular o valor de um dia (em um desconto por falta, por exemplo), a referência usada é **1/30 do salário**, porque a CLT adota 30 dias como base para o mensalista (art. 64). Com salário de R$ 3.000, um dia vale R$ 100 em qualquer mês.
+- **Salário:** quem recebe por mês ganha o mesmo valor em fevereiro e em março. Para calcular o valor de um dia (em um desconto por falta, por exemplo), a referência usada é **1/30 do salário**, porque a CLT adota 30 dias como base para o mensalista (art. 64). Com salário de R$ 3.000, um dia vale R$ 100 em qualquer mês. Para o seu salário, use a [calculadora de dias trabalhados](/calculadora-de-dias-trabalhados/).
 - **Juros e finanças:** muitos cálculos usam o “ano comercial” de **360 dias**, com 12 meses de 30 dias, em vez do ano civil de 365.
 
 Já para contar quantos dias existem de verdade entre duas datas, o [contador de dias](/) usa sempre o calendário real, com os 28, 29, 30 ou 31 dias de cada mês.
@@ -161,7 +161,7 @@ Depende do mês: 28, 29, 30 ou 31 dias. Em média, um mês tem cerca de 30,4 dia
 
 ### Quantas semanas tem um mês?
 
-Quatro semanas e mais alguns dias: 4 semanas e 3 dias nos meses de 31 dias, 4 semanas e 2 dias nos de 30 e exatamente 4 semanas em fevereiro de 28 dias. Por isso um mês pode ter 4 ou 5 sábados, conforme o dia da semana em que começa.
+Quatro semanas e mais alguns dias: 4 semanas e 3 dias nos meses de 31 dias, 4 semanas e 2 dias nos de 30 e exatamente 4 semanas em fevereiro de 28 dias. Por isso um mês pode ter 4 ou 5 sábados, conforme o dia da semana em que começa. Para contar as semanas de um período qualquer, use a [calculadora de semanas entre datas](/contar-semanas-entre-datas/).
 
 ### Quantos dias úteis tem um mês?
 

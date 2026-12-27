@@ -298,7 +298,8 @@ export default function CalculadoraTempoDeServicoPage() {
           <p>
             Para contar os dias entre duas datas quaisquer, use o <Link href={PAGES.home.path}>contador de dias</Link>. Para saber a
             idade exata, a <Link href={PAGES.idade.path}>calculadora de idade</Link>. E para conferir prazos de processos e
-            recursos, a <Link href={PAGES.prazos.path}>calculadora de prazos</Link>.
+            recursos, a <Link href={PAGES.prazos.path}>calculadora de prazos</Link>. Para saber quanto vale um mês incompleto de trabalho,
+            use a <Link href={PAGES.diasTrabalhados.path}>calculadora de dias trabalhados</Link>.
           </p>
         </Prose>
       </Section>
@@ -306,7 +307,7 @@ export default function CalculadoraTempoDeServicoPage() {
       <Faq items={TEMPO_SERVICO_FAQS} title="Perguntas sobre o tempo de serviço" />
 
       <RelatedPages
-        pages={["home", "idade", "prazos", "horas"]}
+        pages={["home", "idade", "prazos", "horas", "diasTrabalhados", "ferias"]}
         labels={{ home: "Contar dias entre datas", idade: "Calculadora de idade", prazos: "Calculadora de prazos", horas: "Calculadora de horas trabalhadas" }}
       />
 

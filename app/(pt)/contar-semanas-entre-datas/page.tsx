@@ -75,7 +75,7 @@ export default function SemanasPage() {
       <Faq items={SEMANAS_FAQS} title="Perguntas sobre semanas" />
 
       <RelatedPages
-        pages={["home", "somar", "uteis", "faltam"]}
+        pages={["home", "somar", "uteis", "faltam", "gravidez", "daqui30"]}
         labels={{ home: "Contar dias entre datas", somar: "Somar semanas ou dias", faltam: "Contagem regressiva para uma data" }}
       />
 

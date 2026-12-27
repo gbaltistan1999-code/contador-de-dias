@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ChevronRight } from "lucide-react";
 import { PAGES } from "@/data/pages";
+import { SOURCES } from "@/data/sources";
 import { formatPostDate, getAllPosts, getPost, getRelatedPosts } from "@/lib/blog";
 import { absoluteUrl } from "@/lib/links";
 import { authorSchema, buildMetadata } from "@/lib/seo";
@@ -98,6 +99,22 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           <Prose className="mx-auto">
             <div dangerouslySetInnerHTML={{ __html: post.html }} className="prose-content" />
           </Prose>
+          {post.sources.length > 0 && (
+            <section aria-labelledby="fontes" className="mx-auto mt-10 max-w-3xl rounded-2xl border border-line bg-white p-5 shadow-soft">
+              <h2 id="fontes" className="font-display text-lg font-bold text-brand-dark">
+                Fontes oficiais
+              </h2>
+              <ul className="mt-2 space-y-1.5 text-[15px]">
+                {post.sources.map((key) => (
+                  <li key={key}>
+                    <a href={SOURCES[key].url} className="text-accent-strong hover:underline">
+                      {SOURCES[key].name}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
           <aside aria-label="Sobre o autor" className="mx-auto mt-10 flex max-w-3xl items-start gap-4 rounded-2xl border border-line bg-white p-5 shadow-soft">
             <Image src={author.image} alt={`Foto de ${author.name}`} width={64} height={64} className="h-16 w-16 shrink-0 rounded-full object-cover" />
             <div>
@@ -108,8 +125,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                 </Link>
               </p>
               <p className="mt-1 text-[15px] leading-relaxed text-ink-soft">
-                Desenvolvedor web e criador das ferramentas do {siteConfig.name}. As regras citadas neste artigo foram conferidas na lei
-                ou na fonte oficial indicada no texto.
+                Desenvolvedor web e criador das ferramentas do {siteConfig.name}.
+                {post.sources.length > 0 && " As leis e páginas oficiais citadas neste artigo estão na lista de fontes acima."}
               </p>
             </div>
           </aside>
