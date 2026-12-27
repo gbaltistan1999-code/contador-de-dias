@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Plus } from "lucide-react";
 import { getBuildDay } from "@/lib/build-date";
+import { ogImage } from "@/lib/og";
 import { siteConfig } from "@/lib/site-config";
 import { HREFLANG_LANGUAGES } from "@/lib/hreflang";
 import { ContadorEs } from "@/components/tool/es/ContadorEs";
@@ -24,8 +25,9 @@ export const metadata: Metadata = {
     siteName: siteConfig.name,
     title: TITLE,
     description: DESCRIPTION,
+    images: [ogImage("/es/", TITLE)],
   },
-  twitter: { card: "summary", title: TITLE, description: DESCRIPTION },
+  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: [ogImage("/es/", TITLE)] },
 };
 
 const FAQS = [

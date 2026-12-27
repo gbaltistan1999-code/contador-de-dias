@@ -38,16 +38,17 @@ export function Footer({ year, showBlog = false }: { year: number; showBlog?: bo
           >
             Contar dias agora
           </Link>
-          {/* Selos de diretórios: as imagens precisam ser carregadas dos próprios sites para a verificação. */}
+          {/* Selos de diretórios: as imagens precisam ser carregadas dos próprios sites para a verificação.
+              nofollow: são links em troca do cadastro, e o Google pede que esse tipo de link seja marcado. */}
           <p className="mt-8 flex flex-wrap items-center gap-3">
-            <a href="https://twelve.tools" target="_blank" rel="noopener" className="inline-block opacity-90 transition hover:opacity-100">
+            <a href="https://twelve.tools" target="_blank" rel="nofollow noopener" className="inline-block opacity-90 transition hover:opacity-100">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src="https://twelve.tools/badge2-dark.svg" alt="Featured on Twelve Tools" width={148} height={40} loading="lazy" decoding="async" />
             </a>
             <a
               href="https://findly.tools/contador-de-dias?utm_source=contador-de-dias"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="nofollow noopener noreferrer"
               className="inline-block opacity-90 transition hover:opacity-100"
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { ChevronRight } from "lucide-react";
 import { formatEsPostDate, getAllEsPosts } from "@/lib/blog-es";
+import { ogImage } from "@/lib/og";
 import { siteConfig } from "@/lib/site-config";
 import { Container, JsonLd } from "@/components/content/blocks";
 import { EsBlogCover } from "@/components/content/es/EsBlogCover";
@@ -16,8 +17,8 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   alternates: { canonical: URL_BLOG },
   robots: getAllEsPosts().length ? { index: true, follow: true } : { index: false, follow: true },
-  openGraph: { type: "website", locale: "es_ES", url: URL_BLOG, siteName: siteConfig.name, title: TITLE, description: DESCRIPTION },
-  twitter: { card: "summary", title: TITLE, description: DESCRIPTION },
+  openGraph: { type: "website", locale: "es_ES", url: URL_BLOG, siteName: siteConfig.name, title: TITLE, description: DESCRIPTION, images: [ogImage("/es/blog/", TITLE)] },
+  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: [ogImage("/es/blog/", TITLE)] },
 };
 
 export default function EsBlogPage() {

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ChevronRight, Plus } from "lucide-react";
 import { getBuildDay } from "@/lib/build-date";
+import { ogImage } from "@/lib/og";
 import { siteConfig } from "@/lib/site-config";
 import { JsonLd, Prose, Section } from "@/components/content/blocks";
 import { ToolOverlap } from "@/components/content/visuals";
@@ -19,8 +20,8 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   alternates: { canonical: URL_PAGE },
   robots: { index: true, follow: true },
-  openGraph: { type: "website", locale: "es_ES", url: URL_PAGE, siteName: siteConfig.name, title: TITLE, description: DESCRIPTION },
-  twitter: { card: "summary", title: TITLE, description: DESCRIPTION },
+  openGraph: { type: "website", locale: "es_ES", url: URL_PAGE, siteName: siteConfig.name, title: TITLE, description: DESCRIPTION, images: [ogImage("/es/en-que-semana-estamos/", TITLE)] },
+  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: [ogImage("/es/en-que-semana-estamos/", TITLE)] },
 };
 
 const FAQS = [

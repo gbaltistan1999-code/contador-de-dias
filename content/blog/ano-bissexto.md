@@ -2,7 +2,7 @@
 title: "Qual Foi o Último Ano Bissexto? Lista, Próximo e Regra"
 description: "O último ano bissexto foi 2024 e o próximo será 2028. Veja a lista de anos bissextos de 2000 a 2060, a regra dos anos terminados em 00 e por que 2100 não será."
 date: 2026-12-03
-updated: 2026-12-12
+updated: 2026-12-28
 tool: diaSemana
 coverLabel: Ano bissexto
 coverMonth: 2028-02
@@ -61,7 +61,7 @@ Essa regra das exceções existe porque as “quase 6 horas” que sobram por an
 | 2056 | terça-feira |
 | 2060 | domingo |
 
-O último ano bissexto foi **2024**, quando o 29 de fevereiro caiu numa quinta-feira. Quer saber o dia da semana de outra data? Use a ferramenta [que dia da semana foi](/dia-da-semana/?data=2028-02-29#contador), que também informa se o ano é bissexto.
+Quer saber o dia da semana de outra data? Use a ferramenta [que dia da semana foi](/dia-da-semana/?data=2028-02-29#contador), que também informa se o ano é bissexto.
 
 ## Anos bissextos anteriores
 
@@ -111,54 +111,22 @@ O [contador de dias](/) já considera os anos bissextos automaticamente, tanto p
 
 ## Perguntas frequentes
 
-### 2028 é ano bissexto?
+### 2026 e 2027 são anos bissextos?
 
-Sim. 2028 é divisível por 4 e não termina em 00, então terá 366 dias e um 29 de fevereiro, que cairá numa terça-feira.
-
-### Qual foi o último ano bissexto?
-
-2024. O 29 de fevereiro de 2024 caiu numa quinta-feira. O próximo ano bissexto será 2028, e depois 2032 e 2036.
-
-### 2026 é ano bissexto?
-
-Não. 2026 não é divisível por 4, então tem 365 dias e fevereiro termina no dia 28. 2027 também não será bissexto; o próximo é 2028.
-
-### 2027 é ano bissexto?
-
-Não. 2027 não é divisível por 4 (2027 ÷ 4 = 506,75), então terá 365 dias e fevereiro terminará no dia 28. O próximo ano bissexto será 2028.
-
-### 2025 foi ano bissexto?
-
-Não. 2025 foi um ano comum, com 365 dias. O último ano bissexto foi 2024, e antes dele, 2020.
-
-### Por que 2100 não será bissexto?
-
-Porque termina em 00 e não é divisível por 400. Pela regra do calendário gregoriano, só os anos terminados em 00 divisíveis por 400 (como 2000 e 2400) são bissextos.
-
-### Quantos dias tem um ano bissexto?
-
-366 dias, com fevereiro tendo 29 dias em vez de 28. Veja a tabela com [quantos dias tem cada mês](/blog/quantos-dias-tem-cada-mes/) e quantas semanas e horas tem o ano.
-
-### Quando vai ser o próximo ano bissexto?
-
-Em 2028. Depois dele, os próximos serão 2032, 2036, 2040 e 2044. Entre 2024 e 2028 há três anos comuns: 2025, 2026 e 2027.
-
-### Ano bissexto acontece de quanto em quanto tempo?
-
-A cada 4 anos, na grande maioria das vezes. A exceção são os anos terminados em 00 que não são divisíveis por 400, como 1900 e 2100: neles, o intervalo entre dois anos bissextos chega a 8 anos (de 2096 a 2104, por exemplo).
-
-### 2024 foi ano bissexto?
-
-Sim. 2024 foi o último ano bissexto: teve 366 dias, e o 29 de fevereiro caiu numa quinta-feira.
-
-### 2022 foi ano bissexto?
-
-Não. 2022 não é divisível por 4 (2022 ÷ 4 = 505,5), então teve 365 dias. Os anos bissextos mais próximos dele foram 2020 e 2024.
+Não. Nenhum dos dois é divisível por 4, então ambos têm 365 dias e fevereiro termina no dia 28. O próximo 29 de fevereiro será em 2028.
 
 ### Como saber se um ano é bissexto?
 
 Divida o ano por 4. Se a divisão for exata e o ano não terminar em 00, ele é bissexto. Se terminar em 00, só é bissexto quando também for divisível por 400. Na ferramenta [que dia da semana foi](/dia-da-semana/), qualquer data mostra se o ano é bissexto.
 
-### 2000 foi ano bissexto?
+### Por que 2000 foi bissexto e 2100 não será?
 
-Sim. Embora termine em 00, 2000 é divisível por 400, por isso teve 29 de fevereiro.
+Os dois terminam em 00, e nesse caso o ano só é bissexto se for divisível por 400. A divisão é exata para 2000, mas não para 2100.
+
+### Quantos dias tem um ano bissexto?
+
+366 dias, com fevereiro tendo 29 dias em vez de 28. Veja a tabela com [quantos dias tem cada mês](/blog/quantos-dias-tem-cada-mes/) e quantas semanas e horas tem o ano.
+
+### Ano bissexto acontece de quanto em quanto tempo?
+
+A cada 4 anos, na grande maioria das vezes. A exceção são os anos terminados em 00 que não são divisíveis por 400, como 1900 e 2100: neles, o intervalo entre dois anos bissextos chega a 8 anos (de 2096 a 2104, por exemplo).

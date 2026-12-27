@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { PAGES, type PageKey, type SitePage } from "@/data/pages";
 import { absoluteUrl } from "./links";
+import { ogImage } from "./og";
 import { siteConfig } from "./site-config";
 
 export function pageMetadata(key: PageKey): Metadata {
@@ -9,6 +10,7 @@ export function pageMetadata(key: PageKey): Metadata {
 
 export function buildMetadata(page: Pick<SitePage, "path" | "title" | "description">, noindex = false): Metadata {
   const url = absoluteUrl(page.path);
+  const image = ogImage(page.path, page.title);
   return {
     title: { absolute: page.title },
     description: page.description,
@@ -21,8 +23,9 @@ export function buildMetadata(page: Pick<SitePage, "path" | "title" | "descripti
       siteName: siteConfig.name,
       title: page.title,
       description: page.description,
+      images: [image],
     },
-    twitter: { card: "summary", title: page.title, description: page.description },
+    twitter: { card: "summary_large_image", title: page.title, description: page.description, images: [{ url: image.url, alt: image.alt }] },
   };
 }
 

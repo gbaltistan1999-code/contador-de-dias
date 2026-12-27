@@ -20,6 +20,12 @@ export interface SitePage {
   /** true para páginas com a ferramenta embutida (recebem schema WebApplication). */
   hasTool?: boolean;
   priority: number;
+  /**
+   * Data (AAAA-MM-DD) da última mudança real no conteúdo da página; vira o lastmod do sitemap.
+   * Só mude quando o conteúdo mudar: o Google ignora o lastmod de sites que o atualizam sem motivo.
+   * No /blog/, vale a data do artigo mais novo, se for posterior a esta.
+   */
+  updated: string;
 }
 
 export const PAGES = {
@@ -33,6 +39,7 @@ export const PAGES = {
     group: "home",
     hasTool: true,
     priority: 1,
+    updated: "2026-12-27",
   },
   uteis: {
     path: "/contador-de-dias-uteis/",
@@ -44,6 +51,7 @@ export const PAGES = {
     group: "ferramenta",
     hasTool: true,
     priority: 0.9,
+    updated: "2026-12-28",
   },
   prazos: {
     path: "/calculadora-de-prazos/",
@@ -55,6 +63,7 @@ export const PAGES = {
     group: "ferramenta",
     hasTool: true,
     priority: 0.9,
+    updated: "2026-12-13",
   },
   somar: {
     path: "/somar-dias-a-uma-data/",
@@ -66,6 +75,7 @@ export const PAGES = {
     group: "ferramenta",
     hasTool: true,
     priority: 0.9,
+    updated: "2026-12-28",
   },
   faltam: {
     path: "/quantos-dias-faltam/",
@@ -77,6 +87,7 @@ export const PAGES = {
     group: "ferramenta",
     hasTool: true,
     priority: 0.8,
+    updated: "2026-12-28",
   },
   daqui30: {
     path: "/daqui-a-30-dias/",
@@ -88,6 +99,7 @@ export const PAGES = {
     group: "ferramenta",
     hasTool: true,
     priority: 0.8,
+    updated: "2026-12-28",
   },
   anoNovo: {
     path: "/quantos-dias-faltam-para-o-ano-novo/",
@@ -99,6 +111,7 @@ export const PAGES = {
     group: "ferramenta",
     hasTool: true,
     priority: 0.8,
+    updated: "2026-12-13",
   },
   semanas: {
     path: "/contar-semanas-entre-datas/",
@@ -110,6 +123,7 @@ export const PAGES = {
     group: "ferramenta",
     hasTool: true,
     priority: 0.7,
+    updated: "2026-12-28",
   },
   diaSemana: {
     path: "/dia-da-semana/",
@@ -121,6 +135,7 @@ export const PAGES = {
     group: "ferramenta",
     hasTool: true,
     priority: 0.8,
+    updated: "2026-12-12",
   },
   diaAno: {
     path: "/dia-do-ano/",
@@ -132,6 +147,7 @@ export const PAGES = {
     group: "ferramenta",
     hasTool: true,
     priority: 0.7,
+    updated: "2026-12-28",
   },
   idade: {
     path: "/calculadora-de-idade/",
@@ -143,6 +159,7 @@ export const PAGES = {
     group: "ferramenta",
     hasTool: true,
     priority: 0.8,
+    updated: "2026-12-28",
   },
   tempoServico: {
     path: "/calculadora-de-tempo-de-servico/",
@@ -154,6 +171,7 @@ export const PAGES = {
     group: "ferramenta",
     hasTool: true,
     priority: 0.8,
+    updated: "2026-12-28",
   },
   diasTrabalhados: {
     path: "/calculadora-de-dias-trabalhados/",
@@ -165,6 +183,7 @@ export const PAGES = {
     group: "ferramenta",
     hasTool: true,
     priority: 0.8,
+    updated: "2026-12-26",
   },
   minutos: {
     path: "/calculadora-de-minutos/",
@@ -176,6 +195,7 @@ export const PAGES = {
     group: "ferramenta",
     hasTool: true,
     priority: 0.8,
+    updated: "2026-12-28",
   },
   ferias: {
     path: "/calculadora-de-ferias/",
@@ -187,6 +207,7 @@ export const PAGES = {
     group: "ferramenta",
     hasTool: true,
     priority: 0.8,
+    updated: "2026-12-22",
   },
   gravidez: {
     path: "/calculadora-de-gravidez/",
@@ -198,6 +219,7 @@ export const PAGES = {
     group: "ferramenta",
     hasTool: true,
     priority: 0.8,
+    updated: "2026-12-12",
   },
   horas: {
     path: "/calculadora-de-horas/",
@@ -209,6 +231,7 @@ export const PAGES = {
     group: "ferramenta",
     hasTool: true,
     priority: 0.8,
+    updated: "2026-12-28",
   },
   corridosUteis: {
     path: "/dias-corridos-e-dias-uteis/",
@@ -220,6 +243,7 @@ export const PAGES = {
     group: "ferramenta",
     hasTool: true,
     priority: 0.8,
+    updated: "2026-12-28",
   },
   feriados: {
     path: "/feriados-nacionais/",
@@ -230,6 +254,7 @@ export const PAGES = {
     summary: "Calendário de feriados e pontos facultativos deste ano e do próximo.",
     group: "guia",
     priority: 0.7,
+    updated: "2026-12-28",
   },
   blog: {
     path: "/blog/",
@@ -240,6 +265,7 @@ export const PAGES = {
     summary: "Artigos sobre prazos, dias úteis, feriados e datas.",
     group: "guia",
     priority: 0.6,
+    updated: "2026-12-24",
   },
   autor: {
     path: "/autor/ashfaq-ahmed/",
@@ -250,25 +276,29 @@ export const PAGES = {
     summary: "Quem cria as ferramentas e escreve os artigos do site.",
     group: "institucional",
     priority: 0.4,
+    updated: "2026-12-20",
   },
   sobre: {
     path: "/sobre/",
     label: "Sobre",
-    title: "Sobre o Contador de Dias",
+    title: "Sobre o Contador de Dias: Como os Cálculos São Feitos",
     description:
       "Conheça o Contador de Dias: o que a ferramenta faz, como os cálculos funcionam, quais regras seguimos e como mantemos os feriados atualizados.",
     summary: "Como o site funciona e como os cálculos são feitos.",
     group: "institucional",
     priority: 0.4,
+    updated: "2026-12-28",
   },
   contato: {
     path: "/contato/",
     label: "Contato",
-    title: "Contato – Contador de Dias",
-    description: "Fale com o Contador de Dias para relatar erros de cálculo, sugerir melhorias ou tirar dúvidas sobre o site.",
+    title: "Contato: Fale com o Contador de Dias e Relate Erros",
+    description:
+      "Fale com o Contador de Dias por e-mail para relatar erros de cálculo, sugerir melhorias ou tirar dúvidas sobre as ferramentas e os artigos do site.",
     summary: "Relate erros ou envie sugestões.",
     group: "institucional",
     priority: 0.3,
+    updated: "2026-12-28",
   },
   privacidade: {
     path: "/politica-de-privacidade/",
@@ -279,6 +309,7 @@ export const PAGES = {
     summary: "Como tratamos dados pessoais (LGPD).",
     group: "legal",
     priority: 0.2,
+    updated: "2026-12-28",
   },
   termos: {
     path: "/termos-de-uso/",
@@ -288,6 +319,7 @@ export const PAGES = {
     summary: "Condições de uso do site.",
     group: "legal",
     priority: 0.2,
+    updated: "2026-12-28",
   },
   cookies: {
     path: "/politica-de-cookies/",
@@ -298,6 +330,7 @@ export const PAGES = {
     summary: "O que fica salvo no seu navegador.",
     group: "legal",
     priority: 0.2,
+    updated: "2026-12-28",
   },
   aviso: {
     path: "/aviso-legal/",
@@ -308,6 +341,7 @@ export const PAGES = {
     summary: "Limites dos cálculos e quando confirmar prazos.",
     group: "legal",
     priority: 0.2,
+    updated: "2026-12-28",
   },
 } satisfies Record<string, SitePage>;
 
