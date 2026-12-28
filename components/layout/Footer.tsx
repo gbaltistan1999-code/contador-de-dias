@@ -54,6 +54,10 @@ export function Footer({ year, showBlog = false }: { year: number; showBlog?: bo
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src="https://findly.tools/badges/findly-tools-badge-light.svg" alt="Featured on Findly.tools" width={175} height={55} loading="lazy" decoding="async" />
             </a>
+            <a href="https://uno.directory" target="_blank" rel="nofollow noopener" className="inline-block opacity-90 transition hover:opacity-100">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="https://uno.directory/uno-directory.svg" alt="Listed on Uno Directory" width={133} height={40} loading="lazy" decoding="async" />
+            </a>
           </p>
         </div>
 
