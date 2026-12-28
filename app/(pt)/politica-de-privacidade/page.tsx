@@ -57,7 +57,7 @@ export default function PrivacidadePage() {
         visitantes.
       </p>
       <p>
-        O rodapé mostra os selos de três diretórios de ferramentas: Twelve Tools, Findly.tools e Uno Directory. As imagens são carregadas dos sites
+        O rodapé mostra os selos de quatro diretórios de ferramentas: Twelve Tools, Findly.tools, Uno Directory e Startup Benchmarks. As imagens são carregadas dos sites
         deles, que por isso podem receber dados técnicos do seu acesso, como o endereço IP e o tipo de navegador.
       </p>
 

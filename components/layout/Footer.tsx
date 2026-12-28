@@ -58,6 +58,15 @@ export function Footer({ year, showBlog = false }: { year: number; showBlog?: bo
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src="https://uno.directory/uno-directory.svg" alt="Listed on Uno Directory" width={133} height={40} loading="lazy" decoding="async" />
             </a>
+            <a
+              href="https://startupbenchmarks.com/product/contador-de-dias"
+              target="_blank"
+              rel="nofollow noopener"
+              className="inline-block opacity-90 transition hover:opacity-100"
+            >
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="https://startupbenchmarks.com/assets/images/badge.png" alt="Listed on Startup Benchmarks" width={265} height={54} loading="lazy" decoding="async" />
+            </a>
           </p>
         </div>
 
