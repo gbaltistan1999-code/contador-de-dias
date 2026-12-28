@@ -58,6 +58,15 @@ export function Footer({ year, showBlog = false }: { year: number; showBlog?: bo
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src="https://uno.directory/uno-directory.svg" alt="Listed on Uno Directory" width={133} height={40} loading="lazy" decoding="async" />
             </a>
+            <a
+              href="https://huzzler.so/products/O3B8Hx1vcC/contadordediases-com?utm_source=huzzler_product_website&utm_medium=badge&utm_campaign=free_listing"
+              target="_blank"
+              rel="nofollow noopener noreferrer"
+              className="inline-block opacity-90 transition hover:opacity-100"
+            >
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="https://huzzler.so/assets/images/embeddable-badges/featured.png" alt="Huzzler Embed Badge" width={159} height={55} loading="lazy" decoding="async" />
+            </a>
           </p>
         </div>
 
