@@ -58,6 +58,15 @@ export function Footer({ year, showBlog = false }: { year: number; showBlog?: bo
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src="https://uno.directory/uno-directory.svg" alt="Listed on Uno Directory" width={133} height={40} loading="lazy" decoding="async" />
             </a>
+            <a
+              href="https://bestsky.tools?utm_source=badge"
+              target="_blank"
+              rel="nofollow noopener"
+              className="inline-block opacity-90 transition hover:opacity-100"
+            >
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="https://assets.bestsky.tools/badges/featured-light.svg" alt="Featured on BestskyTools" width={150} height={48} loading="lazy" decoding="async" />
+            </a>
           </p>
         </div>
 
