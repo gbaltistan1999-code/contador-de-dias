@@ -26,6 +26,9 @@ export const siteConfig = {
     "calculadora de datas",
   ],
 
+  /** Código do Pinterest para reivindicar o site (meta p:domain_verify, só na página inicial). Não remova: o Pinterest pode conferir de novo. */
+  pinterestDomainVerify: "70f3d08f72bfd6a31217028e3d71454d",
+
   /** Código de verificação do Google Search Console (meta google-site-verification). */
   googleSiteVerification: "3euyemrhoIMAzN9d_0efHdgp5lWW2_6gZszUTRa9bfQ",
 

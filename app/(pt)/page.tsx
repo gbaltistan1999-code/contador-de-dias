@@ -33,7 +33,11 @@ import { HolidayList } from "@/components/content/HolidayTable";
 import { UpcomingEvents } from "@/components/content/UpcomingEvents";
 
 const homeMetadata = pageMetadata("home");
-export const metadata = { ...homeMetadata, alternates: { ...homeMetadata.alternates, languages: HREFLANG_LANGUAGES } };
+export const metadata = {
+  ...homeMetadata,
+  alternates: { ...homeMetadata.alternates, languages: HREFLANG_LANGUAGES },
+  other: { "p:domain_verify": siteConfig.pinterestDomainVerify },
+};
 
 export default function HomePage() {
   const buildDay = getBuildDay();
