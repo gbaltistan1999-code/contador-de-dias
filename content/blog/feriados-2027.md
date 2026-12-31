@@ -61,7 +61,7 @@ Um feriado vira “feriadão” quando cai colado ao fim de semana (segunda ou s
 
 \*\* Depende de emenda (a segunda-feira ou a sexta-feira entre o feriado e o fim de semana). A emenda **não é automática**: precisa ser concedida pela empresa, por acordo ou, no serviço público, por portaria.
 
-O destaque de 2027 é a sequência de **três feriados na terça-feira** (7 de setembro, 12 de outubro e 2 de novembro). Com emenda na segunda, cada um deles pode virar um descanso de quatro dias. Já Tiradentes, em uma quarta-feira, não forma feriado prolongado.
+O destaque de 2027 é a sequência de **três feriados na terça-feira** (7 de setembro, 12 de outubro e 2 de novembro). Com emenda na segunda, cada um deles pode virar um descanso de quatro dias. Já Tiradentes, em uma quarta-feira, não forma feriado prolongado. Para juntar esses feriados às férias, veja as [melhores datas para tirar férias em 2027](/blog/melhores-datas-para-tirar-ferias-2027/).
 
 ### Feriados que caem no sábado
 

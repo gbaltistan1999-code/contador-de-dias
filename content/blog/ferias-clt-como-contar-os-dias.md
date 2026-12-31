@@ -92,7 +92,7 @@ Sim. Desde a reforma trabalhista de 2017, com a **concordância do empregado**, 
 - um período precisa ter **pelo menos 14 dias corridos**;
 - os outros dois, **pelo menos 5 dias corridos** cada.
 
-Exemplos válidos para 30 dias: 14 + 10 + 6, 15 + 15, ou 20 + 5 + 5. Já 10 + 10 + 10 **não é permitido**, porque nenhum período chega a 14 dias.
+Exemplos válidos para 30 dias: 14 + 10 + 6, 15 + 15, ou 20 + 5 + 5. Já 10 + 10 + 10 **não é permitido**, porque nenhum período chega a 14 dias. Para escolher os períodos que mais rendem com os feriados, veja [quando tirar férias em 2027](/blog/melhores-datas-para-tirar-ferias-2027/).
 
 **Exemplo:** um período de 14 dias começando na segunda-feira, 1º de março de 2027, termina no domingo, 14 de março, e o retorno é na segunda-feira, 15 de março.
 
