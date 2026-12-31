@@ -2,7 +2,7 @@
 title: Quinto Dia Útil 2027: Datas de Pagamento de Cada Mês
 description: O quinto dia útil de janeiro de 2027 é quinta-feira, 07/01. Veja a data de cada mês de 2027, como calcular e por que o sábado conta como dia útil.
 date: 2026-11-30
-updated: 2026-12-11
+updated: 2027-01-01
 tool: uteis
 sources: clt
 coverLabel: Quinto dia útil 2027
@@ -54,7 +54,7 @@ Lembre que, em dezembro, além do salário, a 2ª parcela do [13º salário](/bl
 
 O artigo 459, § 1º, da CLT determina que, quando o salário é mensal, o pagamento deve ser feito **até o quinto dia útil do mês seguinte** ao trabalhado. A empresa pode pagar antes, nunca depois. Quem entrou no meio do mês recebe só pelos dias trabalhados: calcule o [salário proporcional](/calculadora-de-dias-trabalhados/).
 
-Para essa contagem, a orientação do Ministério do Trabalho (Instrução Normativa nº 1/1989) é incluir o **sábado** e excluir **domingos e feriados**, inclusive os municipais. Convenções e acordos coletivos podem prever uma data de pagamento mais favorável ao trabalhador, então vale conferir as regras da sua categoria.
+Para essa contagem, a orientação do Ministério do Trabalho (Instrução Normativa MTP nº 2/2021, art. 14) é incluir o **sábado** e excluir **domingos e feriados**, inclusive os municipais. Convenções e acordos coletivos podem prever uma data de pagamento mais favorável ao trabalhador, então vale conferir as regras da sua categoria.
 
 ## Como calcular o quinto dia útil, passo a passo
 
