@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { formatBRL, inssContribution, irrf, parseMoney, vacationPay } from "../lib/vacation";
+import { blockedStart, formatBRL, inssContribution, irrf, parseMoney, vacationPay } from "../lib/vacation";
+import { fromCivil } from "../lib/dates";
 
 describe("INSS 2026", () => {
   it("progressivo por faixa", () => {
@@ -83,5 +84,25 @@ describe("dinheiro", () => {
   it("formata", () => {
     expect(formatBRL(123456789)).toBe("R$ 1.234.567,89");
     expect(formatBRL(5)).toBe("R$ 0,05");
+  });
+});
+
+describe("início das férias nos 2 dias antes do descanso ou de feriado", () => {
+  it("quinta e sexta são bloqueadas para quem descansa no sábado e no domingo", () => {
+    expect(blockedStart(fromCivil(2027, 3, 10))).toBeNull(); // quarta
+    expect(blockedStart(fromCivil(2027, 3, 11))).toEqual({ kind: "repouso", text: "do sábado, 13/03/2027" });
+    expect(blockedStart(fromCivil(2027, 3, 12))?.text).toBe("do sábado, 13/03/2027");
+    expect(blockedStart(fromCivil(2027, 3, 13))?.text).toBe("do domingo, 14/03/2027");
+    expect(blockedStart(fromCivil(2027, 3, 15))).toBeNull(); // segunda
+  });
+
+  it("feriado tem prioridade e bloqueia em qualquer dia da semana", () => {
+    expect(blockedStart(fromCivil(2027, 9, 6))?.kind).toBe("feriado"); // segunda, véspera de 7 de setembro
+    expect(blockedStart(fromCivil(2027, 12, 23))?.kind).toBe("feriado"); // Natal no sábado
+  });
+
+  it("antes de 16/12/2026, o sábado não era repouso semanal", () => {
+    expect(blockedStart(fromCivil(2026, 12, 3))).toBeNull(); // quinta
+    expect(blockedStart(fromCivil(2026, 12, 4))?.text).toBe("do domingo, 06/12/2026");
   });
 });

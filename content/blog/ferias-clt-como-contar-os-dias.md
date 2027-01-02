@@ -2,9 +2,9 @@
 title: "Férias CLT Contam Sábado e Domingo? Dias e Data de Volta"
 description: "Férias contam sábados, domingos e feriados. Veja a tabela de 2027 com a data de volta para 10, 15, 20 e 30 dias, o prazo de pagamento e os dias proibidos."
 date: 2026-12-02
-updated: 2026-12-28
+updated: 2027-01-02
 tool: ferias
-sources: clt, constituicao
+sources: clt, constituicao, portariaJornada
 coverLabel: Férias CLT
 coverMonth: 2027-01
 coverAlt: Capa “Férias CLT”: calendário de janeiro de 2027, com o feriado do dia 1º em destaque.
@@ -98,7 +98,7 @@ Exemplos válidos para 30 dias: 14 + 10 + 6, 15 + 15, ou 20 + 5 + 5. Já 10 + 10
 
 ## Os dias em que as férias não podem começar
 
-A CLT proíbe que as férias comecem nos **2 dias que antecedem um feriado ou o dia de descanso semanal remunerado** (art. 134, § 3º). Para quem descansa aos domingos, isso significa que as férias não podem começar na **sexta-feira nem no sábado**.
+A CLT proíbe que as férias comecem nos **2 dias que antecedem um feriado ou o dia de descanso semanal remunerado** (art. 134, § 3º). A Portaria MTE nº 2.041/2026 (art. 4º, § 5º) repete a regra com os dois dias de repouso semanal que valem desde 16/12/2026. Para quem descansa no sábado e no domingo, isso significa que as férias não podem começar na **quinta-feira nem na sexta-feira**.
 
 Em dezembro de 2027, por exemplo, o Natal cai em um sábado. Por isso, as férias não podem começar na **quinta-feira, 23/12**, nem na **sexta-feira, 24/12**. O mesmo vale para **30 e 31/12**, por causa do Ano Novo de 2028, que também cai em um sábado. Veja todos os feriados do próximo ano em [Feriados 2027: calendário completo e feriados prolongados](/blog/feriados-2027/).
 
@@ -134,7 +134,7 @@ Some a quantidade de dias de férias à data de início. Férias de 30 dias que 
 
 ### Férias podem começar na sexta-feira?
 
-Para quem tem o domingo como dia de descanso semanal, não: as férias não podem começar nos 2 dias antes do descanso semanal ou de um feriado, ou seja, na sexta e no sábado.
+Para quem descansa no sábado e no domingo, não: as férias não podem começar nos 2 dias antes do descanso semanal ou de um feriado, ou seja, na quinta e na sexta-feira.
 
 ### Quando a empresa deve pagar as férias?
 

@@ -5,7 +5,9 @@
  *
  * Regras usadas:
  * - Mensalista: valor do dia = salário ÷ 30 e valor da hora = salário ÷ (30 × jornada diária) — art. 64 da CLT.
- *   Na prática, o divisor da hora é a jornada semanal × 5 (44 h → 220, 40 h → 200, 36 h → 180, 30 h → 150).
+ *   Na prática, o divisor da hora é a jornada semanal × 5 (42 h → 210, 40 h → 200, 36 h → 180, 30 h → 150).
+ *   Desde 16/12/2026 o limite é de 42 h (EC 141/2026, art. 6º; Decreto 13.173/2026, art. 5º); 44 h → 220 vale até 15/12/2026.
+ *   Em 16/12/2027 o limite passa a 40 h: trocar DEFAULT_WEEKLY_HOURS.
  * - "Mês de 30 dias" (padrão da folha): mês completo = 30 dias pagos, mesmo em fevereiro ou em meses de 31 dias.
  *   Admissão no meio do mês: 30 − (dia de entrada − 1), mínimo 1. Saída no meio do mês: dias até a saída, máximo 30.
  * - "Dias reais": salário ÷ dias do mês × dias corridos trabalhados (algumas empresas usam esta forma).
@@ -18,10 +20,12 @@ import { inssContribution, irrf, type IrrfResult } from "./vacation";
 export type CountMethod = "comercial" | "real";
 export type WorkedSituation = "mes-inteiro" | "admissao" | "saida" | "periodo";
 
-export const WEEKLY_HOURS = [44, 40, 36, 30] as const;
+export const WEEKLY_HOURS = [44, 42, 40, 36, 30] as const;
 export type WeeklyHours = (typeof WEEKLY_HOURS)[number];
+/** Limite semanal em vigor de 16/12/2026 a 15/12/2027. */
+export const DEFAULT_WEEKLY_HOURS: WeeklyHours = 42;
 
-/** Divisor do salário-hora do mensalista: jornada semanal × 5 (44 h → 220). */
+/** Divisor do salário-hora do mensalista: jornada semanal × 5 (42 h → 210). */
 export function hourDivisor(weeklyHours: number): number {
   return weeklyHours * 5;
 }
@@ -72,7 +76,7 @@ export type WorkedDaysOutcome = { ok: true; result: WorkedDaysResult } | { ok: f
 export function workedDays(input: WorkedDaysInput): WorkedDaysOutcome {
   const { salary, start, end } = input;
   const method = input.method ?? "comercial";
-  const weeklyHours = input.weeklyHours ?? 44;
+  const weeklyHours = input.weeklyHours ?? DEFAULT_WEEKLY_HOURS;
   if (end < start) return { ok: false, error: "A data final precisa ser igual ou posterior à data inicial." };
   const a = toCivil(start);
   const b = toCivil(end);

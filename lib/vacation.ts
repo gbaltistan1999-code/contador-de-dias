@@ -6,6 +6,8 @@
  * - INSS: Portaria Interministerial MPS/MF nº 13, de 9 de janeiro de 2026.
  * - IRRF: tabela progressiva mensal vigente desde maio de 2025 + redução da Lei 15.270/2025 (art. 3º-A da Lei 9.250/1995).
  */
+import { formatBR, fromCivil, toCivil, weekday, type DayNumber } from "./dates";
+import { holidayMap, isHolidayYearSupported } from "./holidays";
 
 export const TAX_YEAR = 2026;
 
@@ -167,4 +169,25 @@ export function parseMoney(value: string | null | undefined): number | null {
   else if (/^\d{1,3}(\.\d{3})+$/.test(text)) text = text.replace(/\./g, "");
   if (!/^\d+(\.\d{1,2})?$/.test(text)) return null;
   return Math.round(Number(text) * 100);
+}
+
+/** Desde 16/12/2026 são dois repousos semanais (EC 141/2026); na semana de segunda a sexta, sábado e domingo. */
+const TWO_REST_DAYS_FROM = fromCivil(2026, 12, 16);
+
+/**
+ * Feriado nacional ou repouso semanal nos 2 dias seguintes ao início: as férias não podem começar aí
+ * (CLT, art. 134, § 3º; Portaria MTE 2.041/2026, art. 4º, § 5º). O feriado vem primeiro porque vale para qualquer escala.
+ */
+export function blockedStart(start: DayNumber): { kind: "feriado" | "repouso"; text: string } | null {
+  const next = [start + 1, start + 2];
+  for (const day of next) {
+    if (!isHolidayYearSupported(toCivil(day).year)) continue;
+    const holiday = (holidayMap(day, day).get(day) ?? []).find((h) => h.kind === "feriado");
+    if (holiday) return { kind: "feriado", text: `do feriado de ${holiday.name}, em ${formatBR(day)}` };
+  }
+  for (const day of next) {
+    if (weekday(day) === 6 && day >= TWO_REST_DAYS_FROM) return { kind: "repouso", text: `do sábado, ${formatBR(day)}` };
+    if (weekday(day) === 0) return { kind: "repouso", text: `do domingo, ${formatBR(day)}` };
+  }
+  return null;
 }

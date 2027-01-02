@@ -206,7 +206,7 @@ function WorkedHours({ params }: { params: URLSearchParams }) {
           onChange={set("jornada")}
           error={jornada && !jornada.ok && !jornada.empty ? jornada.error : null}
           placeholder="8:00"
-          hint="Ex.: 8:00, 6:00 ou 8:48. Deixe em branco se não quiser comparar."
+          hint="Ex.: 8:00, 6:00 ou 8:24. Deixe em branco se não quiser comparar."
         />
         <ShowResultButton target={resultRef} onClick={() => setShowEmptyErrors(true)} />
       </InputCard>

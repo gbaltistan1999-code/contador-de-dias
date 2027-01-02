@@ -507,7 +507,7 @@ export const HORAS_FAQS: FaqItem[] = [
   {
     question: "Como calcular horas trabalhadas?",
     answer:
-      "Subtraia o horário de entrada do horário de saída e depois desconte o intervalo. Exemplo: entrada às 8:00, almoço das 12:00 às 13:00 e saída às 17:48 dão 9:48 entre entrada e saída, menos 1:00 de intervalo, ou seja, 8:48 trabalhadas. Na calculadora, basta preencher os quatro horários.",
+      "Subtraia o horário de entrada do horário de saída e depois desconte o intervalo. Exemplo: entrada às 8:00, almoço das 12:00 às 13:00 e saída às 17:24 dão 9:24 entre entrada e saída, menos 1:00 de intervalo, ou seja, 8:24 trabalhadas. Na calculadora, basta preencher os quatro horários.",
   },
   {
     question: "Como somar horas e minutos?",
@@ -535,9 +535,9 @@ export const HORAS_FAQS: FaqItem[] = [
       "Para jornadas acima de 6 horas, o intervalo deve ser de no mínimo 1 hora e no máximo 2 horas (art. 71). Para jornadas de mais de 4 até 6 horas, são 15 minutos. Desde a Reforma Trabalhista, acordo ou convenção coletiva pode reduzir o intervalo para até 30 minutos nas jornadas acima de 6 horas.",
   },
   {
-    question: "Por que a jornada de 44 horas dá 8:48 por dia?",
+    question: "Por que a jornada de 42 horas dá 8:24 por dia?",
     answer:
-      "Porque 44 horas divididas por 5 dias úteis (segunda a sexta) dão 8,8 horas por dia, e 0,8 hora são 48 minutos. Quem trabalha de segunda a sábado costuma fazer 8 horas de segunda a sexta e 4 horas no sábado.",
+      "Porque 42 horas divididas por 5 dias de trabalho dão 8,4 horas por dia, e 0,4 hora são 24 minutos. O limite de 42 horas semanais vale de 16/12/2026 a 15/12/2027. A partir de 16/12/2027, a semana passa a ter 40 horas, ou 8:00 por dia em 5 dias.",
   },
   {
     question: "A calculadora funciona para turnos que passam da meia-noite?",
@@ -751,7 +751,7 @@ export const DIAS_TRABALHADOS_FAQS: FaqItem[] = [
   {
     question: "Como calcular o valor da hora de trabalho?",
     answer:
-      "Divida o salário mensal pelo divisor da sua jornada: 220 para 44 horas semanais, 200 para 40 horas, 180 para 36 horas e 150 para 30 horas. Com salário de R$ 3.000,00 e jornada de 44 horas, a hora vale cerca de R$ 13,64.",
+      "Divida o salário mensal pelo divisor da sua jornada: 210 para 42 horas semanais, 200 para 40 horas, 180 para 36 horas e 150 para 30 horas. Com salário de R$ 3.000,00 e jornada de 42 horas, a hora vale cerca de R$ 14,29. Nos contratos de 44 horas, o divisor usado até 15/12/2026 era 220.",
   },
   {
     question: "Sábados e domingos entram nos dias trabalhados?",

@@ -360,7 +360,7 @@ export default function CalculadoraDeFeriasPage() {
           <h2>As datas das férias</h2>
           <p>
             As férias são contadas em dias corridos, incluindo sábados, domingos e feriados, e não podem começar nos 2 dias antes de um
-            feriado ou do descanso semanal. Para os períodos aquisitivo e concessivo, a divisão em até 3 partes e os exemplos de datas,
+            feriado ou do descanso semanal. Para quem descansa no sábado e no domingo, isso exclui a quinta e a sexta-feira. Para os períodos aquisitivo e concessivo, a divisão em até 3 partes e os exemplos de datas,
             veja o guia <Link href="/blog/ferias-clt-como-contar-os-dias/">férias CLT: como contar os dias</Link>. Para contar outros
             prazos, use a <Link href={PAGES.somar.path}>calculadora de somar dias</Link>.
           </p>

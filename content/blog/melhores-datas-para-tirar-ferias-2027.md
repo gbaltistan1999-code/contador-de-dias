@@ -2,8 +2,9 @@
 title: "Melhores Datas para Tirar Férias em 2027 (CLT)"
 description: "Veja as melhores datas para tirar férias em 2027: 10 dias podem virar 14 de descanso. Tabelas para 5 a 30 dias, com a data de volta e o prazo do aviso."
 date: 2027-01-01
+updated: 2027-01-02
 tool: ferias
-sources: clt, feriados, conscienciaNegra
+sources: clt, portariaJornada, feriados, conscienciaNegra
 coverLabel: Quando tirar férias
 coverMonth: 2027-11
 coverCaption: Novembro de 2027 tem a melhor combinação do ano para 10 dias de férias, entre Finados (dia 2) e a Proclamação da República (dia 15).
@@ -110,22 +111,16 @@ O aviso para começar em 1º de fevereiro precisa sair até **2 de janeiro**, en
 
 ## Quem trabalha aos sábados
 
-Quem trabalha de segunda a sábado tem só o domingo colado às férias, e o resultado muda:
+Trabalhar de segunda a sábado deixou de ser a regra geral: desde 16/12/2026, todo empregado tem direito a **dois dias de repouso por semana**. Quem trabalha no sábado descansa em outro dia, e o melhor período depende da escala.
 
-| Férias | Descanso total | Dias seguidos |
-| --- | --- | --- |
-| 6 dias: 08/11 (seg) a 13/11 (sáb) | 07/11 a 15/11 | 9 |
-| 10 dias: 03/11 (qua) a 12/11 (sex) | 02/11 a 12/11 | 11 |
-| 15 dias: 27/09 (seg) a 11/10 (seg) | 26/09 a 12/10 | 17 |
-| 20 dias: 25/10 (seg) a 13/11 (sáb) | 24/10 a 15/11 | 23 |
-| 30 dias: 22/03 (seg) a 20/04 (ter) | 21/03 a 21/04 | 32 |
-
-Nessa jornada, prefira períodos que terminem no sábado, para emendar com o domingo.
+- **Conte as suas folgas.** As tabelas acima supõem descanso no sábado e no domingo. Se as suas folgas são outras, o descanso total pode mudar.
+- **Comece logo depois das folgas e termine na véspera delas.** Assim, os dias de repouso dos dois lados se somam às férias.
+- **Confira os dias proibidos.** Quem descansa no domingo e na segunda, por exemplo, não deve começar as férias na sexta-feira nem no sábado.
 
 ## Regras para conferir antes de marcar
 
 - **Quem define a data é a empresa.** A época das férias é a que melhor atende aos interesses do empregador (art. 136 da CLT). Use as tabelas como sugestão para negociar.
-- **Dias proibidos:** as férias não podem começar nos 2 dias antes de um feriado ou do descanso semanal (art. 134, § 3º). Para quem descansa no domingo, isso exclui a sexta-feira e o sábado.
+- **Dias proibidos:** as férias não podem começar nos 2 dias antes de um feriado ou do descanso semanal (art. 134, § 3º, da CLT; Portaria MTE nº 2.041/2026, art. 4º, § 5º). Para quem descansa no sábado e no domingo, as férias não devem começar na **quinta-feira nem na sexta-feira**.
 - **Aviso:** a empresa deve comunicar as férias por escrito com pelo menos 30 dias de antecedência (art. 135). Quando a data da tabela cair no fim de semana, combine antes.
 - **Pagamento:** até 2 dias antes do início (art. 145).
 - **Feriados da sua cidade e do seu estado** podem melhorar ou impedir uma data. Confira também a convenção coletiva da sua categoria.

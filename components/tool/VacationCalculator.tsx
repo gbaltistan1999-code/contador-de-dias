@@ -1,11 +1,11 @@
 "use client";
 
 import { useId, useMemo, useRef, useState, type ReactNode } from "react";
-import { formatBR, formatLong, toCivil, toISO, weekday, weekdayName, type DayNumber } from "@/lib/dates";
-import { holidayMap, isHolidayYearSupported } from "@/lib/holidays";
+import { formatBR, formatLong, toISO, weekdayName, type DayNumber } from "@/lib/dates";
 import { formatInt, plural } from "@/lib/format";
 import { validateDate } from "@/lib/validation";
 import {
+  blockedStart,
   ABSENCE_BANDS,
   MAX_SALARY,
   TAX_YEAR,
@@ -96,18 +96,6 @@ export function MoneyField({
       <FieldError id={`${id}-erro`} message={error} />
     </div>
   );
-}
-
-/** Feriado nacional ou domingo nos 2 dias seguintes ao início: as férias não podem começar aí (art. 134, § 3º, da CLT). */
-function blockedStart(start: DayNumber): string | null {
-  for (const day of [start + 1, start + 2]) {
-    if (weekday(day) === 0) return `o domingo, ${formatBR(day)}`;
-    if (isHolidayYearSupported(toCivil(day).year)) {
-      const feriado = (holidayMap(day, day).get(day) ?? []).find((h) => h.kind === "feriado");
-      if (feriado) return `o feriado de ${feriado.name}, em ${formatBR(day)}`;
-    }
-  }
-  return null;
 }
 
 /** Calculadora de férias: valor bruto e líquido (1/3, abono, INSS e IRRF) e as datas do período. */
@@ -245,7 +233,10 @@ export function VacationCalculator({ buildDay }: { buildDay: DayNumber }) {
           {blocked && (
             <Notice>
               As férias não podem começar nos 2 dias antes de um feriado ou do descanso semanal (art. 134, § 3º, da CLT). Este início
-              fica a 2 dias ou menos de {blocked}. Para quem descansa aos domingos, escolha outra data.
+              fica a 2 dias ou menos {blocked.text}.{" "}
+              {blocked.kind === "feriado"
+                ? "Escolha outra data."
+                : "Para quem descansa no sábado e no domingo, escolha outra data. Se as suas folgas são em outros dias, conte os 2 dias antes delas."}
             </Notice>
           )}
           {result.restDays < result.maxRestDays && (

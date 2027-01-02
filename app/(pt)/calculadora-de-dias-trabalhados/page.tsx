@@ -5,7 +5,7 @@ import { getBuildDay } from "@/lib/build-date";
 import { fromCivil } from "@/lib/dates";
 import { pageMetadata, webApplicationSchema, webPageSchema } from "@/lib/seo";
 import { TAX_YEAR, formatBRL } from "@/lib/vacation";
-import { workedDays, type WorkedDaysInput, type WorkedDaysResult } from "@/lib/worked-days";
+import { WEEKLY_HOURS, workedDays, type WorkedDaysInput, type WorkedDaysResult } from "@/lib/worked-days";
 import { WorkedDaysCalculator } from "@/components/tool/WorkedDaysCalculator";
 import { AdSlot, Faq, JsonLd, NextStep, Prose, RelatedPages, Section } from "@/components/content/blocks";
 import { Hero, ToolOverlap } from "@/components/content/visuals";
@@ -37,7 +37,7 @@ export default function CalculadoraDeDiasTrabalhadosPage() {
   const absence = calc({ salary, start: fromCivil(2027, 3, 1), end: fromCivil(2027, 3, 31), absences: 1, dsrWeeks: 1 });
 
   const link = (q: string) => `${page.path}?salario=3000&${q}#contador`;
-  const divisors = [44, 40, 36, 30].map((h) => ({ h, divisor: h * 5, hour: formatBRL(salary / (h * 5)) }));
+  const divisors = WEEKLY_HOURS.map((h) => ({ h, divisor: h * 5, hour: formatBRL(salary / (h * 5)) }));
 
   return (
     <>
@@ -216,7 +216,8 @@ export default function CalculadoraDeDiasTrabalhadosPage() {
         <Prose>
           <p>
             O valor da hora do mensalista é o salário dividido pelo <strong>divisor</strong> da jornada. O divisor é a jornada semanal ×
-            5, que equivale a 30 dias de jornada diária (art. 64 da CLT). Com salário de {formatBRL(salary)}:
+            5, que equivale a 30 dias de jornada diária (art. 64 da CLT). Desde 16/12/2026, o limite geral é de 42 horas por semana, com
+            divisor <strong>210</strong> (Decreto 13.173/2026, art. 5º). Com salário de {formatBRL(salary)}:
           </p>
         </Prose>
         <div className={`${tableWrap} mt-6`}>
@@ -232,7 +233,7 @@ export default function CalculadoraDeDiasTrabalhadosPage() {
             <tbody>
               {divisors.map((d) => (
                 <tr key={d.h} className="border-t border-line">
-                  <th scope="row" className="px-4 py-3 font-semibold">{d.h} horas</th>
+                  <th scope="row" className="px-4 py-3 font-semibold">{d.h} horas{d.h === 44 && " (até 15/12/2026)"}</th>
                   <td className={td}>{d.divisor}</td>
                   <td className={`${td} text-right`}>{d.hour}</td>
                 </tr>

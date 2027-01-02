@@ -13,7 +13,7 @@ export const metadata = pageMetadata("horas");
 const DECIMAL_MINUTES = [6, 10, 12, 15, 20, 30, 40, 45, 50];
 
 const CLT_RULES: { rule: string; what: string; basis: string }[] = [
-  { rule: "Jornada normal", what: "Até 8 horas por dia e 44 horas por semana", basis: "Constituição, art. 7º, XIII; CLT, art. 58" },
+  { rule: "Jornada normal", what: "Até 8 horas por dia e 42 horas por semana até 15/12/2027; 40 horas por semana a partir de 16/12/2027", basis: "Constituição, art. 7º, XIII; Emenda Constitucional 141/2026, art. 6º" },
   { rule: "Hora extra", what: "Até 2 por dia, com adicional de no mínimo 50%", basis: "Constituição, art. 7º, XVI; CLT, art. 59" },
   { rule: "Intervalo para refeição", what: "1 a 2 horas na jornada acima de 6 horas; 15 minutos de 4 a 6 horas", basis: "CLT, art. 71" },
   { rule: "Descanso entre jornadas", what: "No mínimo 11 horas seguidas entre o fim de um dia e o início do outro", basis: "CLT, art. 66" },
@@ -25,7 +25,7 @@ export default function CalculadoraDeHorasPage() {
   const page = PAGES.horas;
 
   // Exemplos calculados com as mesmas funções da ferramenta.
-  const day = workedTime(8 * 60, 17 * 60 + 48, 12 * 60, 13 * 60);
+  const day = workedTime(8 * 60, 17 * 60 + 24, 12 * 60, 13 * 60);
   const dayWorked = day.ok ? day.value.worked : 0;
   const week = sumDurations(Array.from({ length: 5 }, () => ({ minutes: dayWorked, sign: 1 as const })));
   // Exemplos da calculadora de tempo, em segundos.
@@ -88,11 +88,12 @@ export default function CalculadoraDeHorasPage() {
             <figcaption>Um dia de trabalho em três partes: manhã, intervalo e tarde. As horas trabalhadas são o total menos o intervalo.</figcaption>
           </figure>
           <p>
-            Quem entra às <strong>8:00</strong>, almoça das <strong>12:00 às 13:00</strong> e sai às <strong>17:48</strong> fica 9:48
+            Quem entra às <strong>8:00</strong>, almoça das <strong>12:00 às 13:00</strong> e sai às <strong>17:24</strong> fica 9:24
             na empresa e trabalha <strong>{formatHM(dayWorked)}</strong>, ou {formatDecimalHours(dayWorked)} horas em decimal. Em cinco
-            dias, de segunda a sexta, são <strong>{formatHM(week)}</strong>: exatamente a jornada máxima semanal da CLT. Por isso, 8:48
-            é um horário tão comum nos contratos de quem não trabalha aos sábados.{" "}
-            <a href={`${page.path}?modo=trabalhadas&entrada=08:00&ini=12:00&fim=13:00&saida=17:48&jornada=8:48#contador`}>
+            dias, de segunda a sexta, são <strong>{formatHM(week)}</strong>: exatamente o limite semanal em vigor até
+            15/12/2027. Veja no guia de <Link href="/blog/hora-extra-como-calcular/">hora extra</Link> quando os 24 minutos acima de 8
+            horas contam como extra.{" "}
+            <a href={`${page.path}?modo=trabalhadas&entrada=08:00&ini=12:00&fim=13:00&saida=17:24&jornada=8:24#contador`}>
               Abrir esse exemplo na calculadora
             </a>
             .
@@ -249,13 +250,13 @@ export default function CalculadoraDeHorasPage() {
         <Prose>
           <h2 className="!mt-0">Quanto vale uma hora extra?</h2>
           <p>
-            Primeiro, descubra o valor da hora normal. Para quem trabalha 44 horas por semana, a referência usada na folha de
-            pagamento é dividir o salário mensal por <strong>220</strong>, que é o número de horas mensais dessa jornada contando o
+            Primeiro, descubra o valor da hora normal. Para quem trabalha 42 horas por semana, o limite geral desde 16/12/2026,
+            divida o salário mensal por <strong>210</strong>, que é o número de horas mensais dessa jornada contando o
             descanso semanal remunerado. Depois, aplique o adicional:
           </p>
           <ul>
             <li>
-              Salário de <strong>R$ 2.200</strong> ÷ 220 = <strong>R$ 10</strong> por hora normal;
+              Salário de <strong>R$ 2.100</strong> ÷ 210 = <strong>R$ 10</strong> por hora normal;
             </li>
             <li>
               Hora extra com 50%: R$ 10 × 1,5 = <strong>R$ 15</strong>;
@@ -269,7 +270,7 @@ export default function CalculadoraDeHorasPage() {
             isso a calculadora mostra os dois formatos.
           </p>
           <p>
-            Para o cálculo completo, com adicional de 100% em domingos e feriados, divisores de outras jornadas, reflexo no DSR e
+            Para o cálculo completo, com adicional de 100% em dias de repouso e feriados, divisores de outras jornadas, reflexo no DSR e
             hora extra noturna, veja o guia <Link href="/blog/hora-extra-como-calcular/">hora extra: como calcular o valor</Link>.
           </p>
 

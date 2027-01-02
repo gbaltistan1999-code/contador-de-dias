@@ -18,16 +18,16 @@ const td = "px-4 py-3 tabular-nums";
 /** Valores mais procurados na conversão de minutos em horas. */
 const TABLE_MINUTES = [
   5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 70, 75, 80, 90, 100, 105, 110, 120, 135, 150, 165, 180, 200, 210, 240, 270, 300,
-  360, 420, 480, 500, 528, 600, 720, 900, 1000, 1200, 1440,
+  360, 420, 480, 500, 504, 600, 720, 900, 1000, 1200, 1440,
 ];
 
 /** Quantos minutos têm as durações do dia a dia. */
 const MINUTES_IN: { what: string; minutes: number; how: string }[] = [
   { what: "1 hora", minutes: 60, how: "60" },
   { what: "Jornada de 8 horas", minutes: 480, how: "8 × 60" },
-  { what: "Jornada de 8h48 (44 horas em 5 dias)", minutes: 528, how: "8 × 60 + 48" },
+  { what: "Jornada de 8h24 (42 horas em 5 dias)", minutes: 504, how: "8 × 60 + 24" },
   { what: "1 dia", minutes: 1440, how: "24 × 60" },
-  { what: "Semana de 44 horas (limite da CLT)", minutes: 2640, how: "44 × 60" },
+  { what: "Semana de 42 horas (limite até 15/12/2027)", minutes: 2520, how: "42 × 60" },
   { what: "1 semana", minutes: 10080, how: "7 × 1.440" },
   { what: "Mês de 30 dias", minutes: 43200, how: "30 × 1.440" },
   { what: "Ano de 365 dias", minutes: 525600, how: "365 × 1.440" },

@@ -183,7 +183,7 @@ export const PAGES = {
     group: "ferramenta",
     hasTool: true,
     priority: 0.8,
-    updated: "2026-12-26",
+    updated: "2027-01-02",
   },
   minutos: {
     path: "/calculadora-de-minutos/",
@@ -195,7 +195,7 @@ export const PAGES = {
     group: "ferramenta",
     hasTool: true,
     priority: 0.8,
-    updated: "2026-12-28",
+    updated: "2027-01-02",
   },
   ferias: {
     path: "/calculadora-de-ferias/",
@@ -207,7 +207,7 @@ export const PAGES = {
     group: "ferramenta",
     hasTool: true,
     priority: 0.8,
-    updated: "2026-12-22",
+    updated: "2027-01-02",
   },
   gravidez: {
     path: "/calculadora-de-gravidez/",
@@ -231,7 +231,7 @@ export const PAGES = {
     group: "ferramenta",
     hasTool: true,
     priority: 0.8,
-    updated: "2026-12-28",
+    updated: "2027-01-02",
   },
   corridosUteis: {
     path: "/dias-corridos-e-dias-uteis/",

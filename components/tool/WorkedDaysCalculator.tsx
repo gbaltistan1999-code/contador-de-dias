@@ -5,7 +5,7 @@ import { daysInMonth, formatBR, fromCivil, toCivil, toISO, type DayNumber } from
 import { plural } from "@/lib/format";
 import { validateDate } from "@/lib/validation";
 import { TAX_YEAR, formatBRL } from "@/lib/vacation";
-import { WEEKLY_HOURS, workedDays, type CountMethod, type WorkedSituation } from "@/lib/worked-days";
+import { DEFAULT_WEEKLY_HOURS, WEEKLY_HOURS, workedDays, type CountMethod, type WorkedSituation } from "@/lib/worked-days";
 import {
   DateField,
   EmptyState,
@@ -27,6 +27,7 @@ import {
 import { MoneyField, checkMoney } from "./VacationCalculator";
 import { useSearch, useToday } from "./useToday";
 
+const DEFAULT_HOURS = String(DEFAULT_WEEKLY_HOURS);
 const DEPENDENTS = ["0", "1", "2", "3", "4", "5"] as const;
 
 const SITUATION_TEXT: Record<WorkedSituation, string> = {
@@ -76,8 +77,8 @@ export function WorkedDaysCalculator({ buildDay }: { buildDay: DayNumber }) {
   const absencesText = absencesInput ?? params.get("faltas") ?? "";
   const dsr = dsrInput ?? params.get("dsr") !== "0";
   const weeksText = weeksInput ?? params.get("semanas") ?? "";
-  const urlHours = params.get("jornada") ?? "44";
-  const hours = hoursInput ?? ((WEEKLY_HOURS as readonly number[]).map(String).includes(urlHours) ? urlHours : "44");
+  const urlHours = params.get("jornada") ?? DEFAULT_HOURS;
+  const hours = hoursInput ?? ((WEEKLY_HOURS as readonly number[]).map(String).includes(urlHours) ? urlHours : DEFAULT_HOURS);
   const urlDep = params.get("dep") ?? "0";
   const dep = depInput ?? ((DEPENDENTS as readonly string[]).includes(urlDep) ? urlDep : "0");
 
@@ -126,7 +127,7 @@ export function WorkedDaysCalculator({ buildDay }: { buildDay: DayNumber }) {
     faltas: absencesText || undefined,
     dsr: absences.value > 0 && !dsr ? "0" : undefined,
     semanas: weeksText || undefined,
-    jornada: hours !== "44" ? hours : undefined,
+    jornada: hours !== DEFAULT_HOURS ? hours : undefined,
     dep: dep !== "0" ? dep : undefined,
   };
 
@@ -293,12 +294,15 @@ export function WorkedDaysCalculator({ buildDay }: { buildDay: DayNumber }) {
               />
               <FieldError id={`${absencesId}-erro`} message={absences.error} />
             </div>
-            <Segmented
-              label="Jornada semanal"
-              value={hours}
-              onChange={setHours}
-              options={WEEKLY_HOURS.map((h) => ({ value: String(h), label: `${h} h` }))}
-            />
+            <div>
+              <Segmented
+                label="Jornada semanal"
+                value={hours}
+                onChange={setHours}
+                options={WEEKLY_HOURS.map((h) => ({ value: String(h), label: `${h} h` }))}
+              />
+              <p className="mt-1.5 text-xs text-muted">44 h: até 15/12/2026. Desde 16/12/2026, o limite geral é de 42 h.</p>
+            </div>
           </div>
           {absences.value > 0 && (
             <div className="space-y-4 rounded-xl border border-line p-4">

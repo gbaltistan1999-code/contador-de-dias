@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { fromCivil } from "../lib/dates";
-import { hourDivisor, workedDays } from "../lib/worked-days";
+import { DEFAULT_WEEKLY_HOURS, WEEKLY_HOURS, hourDivisor, workedDays } from "../lib/worked-days";
 
 const run = (input: Parameters<typeof workedDays>[0]) => {
   const out = workedDays(input);
@@ -49,12 +49,24 @@ describe("dias trabalhados", () => {
   it("valor da hora, INSS, IR e líquido", () => {
     const r = run({ salary: 300000, start: fromCivil(2027, 3, 1), end: fromCivil(2027, 3, 31) });
     expect(hourDivisor(44)).toBe(220);
+    expect(hourDivisor(42)).toBe(210);
     expect(hourDivisor(40)).toBe(200);
-    expect(Math.round(r.hourlyValue)).toBe(1364);
     expect(r.inss).toBe(24860);
     expect(r.ir.tax).toBe(0);
     expect(r.net).toBe(275140);
     expect(r.businessDays).toBe(22); // março de 2027: 23 dias de seg. a sex., menos a Sexta-feira Santa
+  });
+
+  it("a jornada padrão é de 42 horas (divisor 210); 44 horas continua disponível (220)", () => {
+    const month = { salary: 300000, start: fromCivil(2027, 3, 1), end: fromCivil(2027, 3, 31) };
+    expect(DEFAULT_WEEKLY_HOURS).toBe(42);
+    expect(WEEKLY_HOURS).toEqual([44, 42, 40, 36, 30]);
+    const padrao = run(month);
+    expect(padrao.divisor).toBe(210);
+    expect(Math.round(padrao.hourlyValue)).toBe(1429);
+    const antiga = run({ ...month, weeklyHours: 44 });
+    expect(antiga.divisor).toBe(220);
+    expect(Math.round(antiga.hourlyValue)).toBe(1364);
   });
 
   it("recusa datas de meses diferentes ou invertidas", () => {
